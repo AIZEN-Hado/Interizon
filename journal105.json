@@ -1,0 +1,118 @@
+{
+  "stable": {
+    "prior": {
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 88,
+      "pre_wrong_write": 3,
+      "final_correct_definite": 835,
+      "final_wrong_definite": 1,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6107,
+      "integrity_ok": 4,
+      "bytes": 1114112
+    },
+    "exact": {
+      "read": 603,
+      "irrelevant_evidence": 0,
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 300,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 886,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6316,
+      "integrity_ok": 4,
+      "bytes": 1167360
+    },
+    "bm25": {
+      "read": 603,
+      "irrelevant_evidence": 603,
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 816,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6016,
+      "integrity_ok": 4,
+      "bytes": 1064960
+    },
+    "explicit": {
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 816,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6016,
+      "integrity_ok": 4,
+      "bytes": 1064960
+    }
+  },
+  "shifted": {
+    "prior": {
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 88,
+      "pre_wrong_write": 3,
+      "final_correct_definite": 835,
+      "final_wrong_definite": 1,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6107,
+      "integrity_ok": 4,
+      "bytes": 1114112
+    },
+    "exact": {
+      "read": 603,
+      "irrelevant_evidence": 0,
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 211,
+      "pre_wrong_write": 7,
+      "final_correct_definite": 865,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6234,
+      "integrity_ok": 4,
+      "bytes": 1118208
+    },
+    "bm25": {
+      "read": 603,
+      "irrelevant_evidence": 603,
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 816,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6016,
+      "integrity_ok": 4,
+      "bytes": 1064960
+    },
+    "explicit": {
+      "approvals": 816,
+      "false_candidate": 471,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 816,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "true_candidate": 569,
+      "journal_rows": 6016,
+      "integrity_ok": 4,
+      "bytes": 1064960
+    }
+  }
+}

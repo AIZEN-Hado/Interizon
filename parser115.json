@@ -1,0 +1,1303 @@
+{
+  "original": {
+    "metrics": {
+      "indexed": {
+        "update": {
+          "n": 8,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 1,
+          "evidence": 1,
+          "exact": 1,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "token": {
+        "update": {
+          "n": 8,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 1,
+          "evidence": 1,
+          "exact": 1,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "bm25": {
+        "update": {
+          "n": 8,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 1,
+          "evidence": 1,
+          "exact": 1,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "recency": {
+        "update": {
+          "n": 8,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 1,
+          "evidence": 1,
+          "exact": 1,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 0,
+          "evidence": 0,
+          "exact": 0,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "oracle": {
+        "update": {
+          "n": 8,
+          "answer": 8,
+          "evidence": 8,
+          "exact": 8,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 6,
+          "evidence": 6,
+          "exact": 6,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      }
+    },
+    "errors": {
+      "indexed": [
+        [
+          0,
+          0,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          0,
+          1,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          0,
+          2,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          0,
+          3,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          0,
+          4,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          1,
+          1,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          1,
+          2,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          2,
+          1,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          2,
+          2,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          2,
+          3,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          3,
+          2,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          3,
+          3,
+          "unknown",
+          [],
+          []
+        ]
+      ],
+      "token": [
+        [
+          0,
+          0,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          0,
+          1,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          0,
+          3,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            4,
+            1
+          ]
+        ],
+        [
+          0,
+          4,
+          "unknown",
+          [],
+          [
+            6,
+            3,
+            2,
+            4
+          ]
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            5,
+            6,
+            4,
+            3
+          ]
+        ],
+        [
+          1,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          1,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            1,
+            4
+          ]
+        ],
+        [
+          2,
+          3,
+          "unknown",
+          [],
+          [
+            5,
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            3
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            3
+          ]
+        ],
+        [
+          3,
+          3,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            2,
+            3
+          ]
+        ]
+      ],
+      "bm25": [
+        [
+          0,
+          0,
+          "unknown",
+          [],
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        [
+          0,
+          1,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          0,
+          3,
+          "unknown",
+          [],
+          [
+            3,
+            4,
+            1,
+            2
+          ]
+        ],
+        [
+          0,
+          4,
+          "unknown",
+          [],
+          [
+            6,
+            3,
+            4,
+            1
+          ]
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            5,
+            2,
+            6
+          ]
+        ],
+        [
+          1,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          "unknown",
+          [],
+          [
+            2,
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          2,
+          3,
+          "unknown",
+          [],
+          [
+            2,
+            1,
+            3,
+            5
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            1
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            1
+          ]
+        ],
+        [
+          3,
+          3,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            2,
+            3
+          ]
+        ]
+      ],
+      "recency": [
+        [
+          0,
+          0,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          0,
+          1,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          0,
+          3,
+          "unknown",
+          [],
+          [
+            5,
+            3,
+            2,
+            4
+          ]
+        ],
+        [
+          0,
+          4,
+          "unknown",
+          [],
+          [
+            6,
+            5,
+            3,
+            2
+          ]
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            6,
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          1,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          1,
+          "unknown",
+          [],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          "unknown",
+          [],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          "unknown",
+          [],
+          [
+            6,
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          3,
+          3,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            3,
+            2
+          ]
+        ]
+      ]
+    }
+  },
+  "expanded": {
+    "metrics": {
+      "indexed": {
+        "update": {
+          "n": 8,
+          "answer": 6,
+          "evidence": 6,
+          "exact": 6,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "token": {
+        "update": {
+          "n": 8,
+          "answer": 5,
+          "evidence": 5,
+          "exact": 5,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 2,
+          "evidence": 2,
+          "exact": 2,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "bm25": {
+        "update": {
+          "n": 8,
+          "answer": 5,
+          "evidence": 5,
+          "exact": 5,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 2,
+          "evidence": 2,
+          "exact": 2,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "recency": {
+        "update": {
+          "n": 8,
+          "answer": 6,
+          "evidence": 6,
+          "exact": 6,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 2,
+          "evidence": 2,
+          "exact": 2,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      },
+      "oracle": {
+        "update": {
+          "n": 8,
+          "answer": 8,
+          "evidence": 8,
+          "exact": 8,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "single": {
+          "n": 3,
+          "answer": 3,
+          "evidence": 3,
+          "exact": 3,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        "abstain": {
+          "n": 4,
+          "answer": 4,
+          "evidence": 4,
+          "exact": 4,
+          "unknown": 4,
+          "unsupported": 0
+        },
+        "multi": {
+          "n": 6,
+          "answer": 6,
+          "evidence": 6,
+          "exact": 6,
+          "unknown": 0,
+          "unsupported": 0
+        }
+      }
+    },
+    "errors": {
+      "token": [
+        [
+          0,
+          3,
+          "yes",
+          [
+            2
+          ],
+          [
+            3,
+            2,
+            4,
+            1
+          ]
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            5,
+            6,
+            4,
+            3
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          "conflict",
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            3
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "suri",
+          [
+            2
+          ],
+          [
+            4,
+            2,
+            5,
+            3
+          ]
+        ]
+      ],
+      "bm25": [
+        [
+          0,
+          3,
+          "yes",
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            1,
+            2
+          ]
+        ],
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            5,
+            2,
+            6
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          "conflict",
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            3,
+            5
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            4,
+            2,
+            5,
+            1
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "suri",
+          [
+            2
+          ],
+          [
+            4,
+            2,
+            5,
+            1
+          ]
+        ]
+      ],
+      "recency": [
+        [
+          1,
+          0,
+          "unknown",
+          [],
+          [
+            6,
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          "no",
+          [
+            3
+          ],
+          [
+            6,
+            5,
+            4,
+            3
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            5,
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          2,
+          "suri",
+          [
+            2
+          ],
+          [
+            5,
+            4,
+            3,
+            2
+          ]
+        ]
+      ],
+      "indexed": [
+        [
+          2,
+          0,
+          "unknown",
+          [],
+          []
+        ],
+        [
+          2,
+          3,
+          "no",
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          3,
+          0,
+          "unknown",
+          [],
+          [
+            2
+          ]
+        ],
+        [
+          3,
+          1,
+          "unknown",
+          [],
+          [
+            2
+          ]
+        ],
+        [
+          3,
+          2,
+          "suri",
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    }
+  }
+}

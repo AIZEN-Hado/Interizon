@@ -1,0 +1,394 @@
+{
+  "no_read": {
+    "threshold": 0.955,
+    "dev": [
+      {
+        "n": 24000,
+        "true": 12913,
+        "false": 11087,
+        "writes": 1972,
+        "wrong": 42,
+        "reads": 0,
+        "missed": 527,
+        "deferred": 15949,
+        "fpr": 0.003788,
+        "recall": 0.152714,
+        "cost": 0.795333
+      },
+      {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 2029,
+        "wrong": 34,
+        "reads": 0,
+        "missed": 556,
+        "deferred": 15777,
+        "fpr": 0.003058,
+        "recall": 0.157519,
+        "cost": 0.790208
+      },
+      {
+        "n": 24000,
+        "true": 12897,
+        "false": 11103,
+        "writes": 1992,
+        "wrong": 41,
+        "reads": 0,
+        "missed": 548,
+        "deferred": 16052,
+        "fpr": 0.003693,
+        "recall": 0.154455,
+        "cost": 0.8035
+      }
+    ],
+    "test": {
+      "(0.93, 0.07)": {
+        "n": 24000,
+        "true": 12852,
+        "false": 11148,
+        "writes": 1909,
+        "wrong": 40,
+        "reads": 0,
+        "missed": 531,
+        "deferred": 16018,
+        "fpr": 0.003588,
+        "recall": 0.148537,
+        "cost": 0.798042
+      },
+      "(0.79, 0.17)": {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 1969,
+        "wrong": 36,
+        "reads": 0,
+        "missed": 519,
+        "deferred": 16081,
+        "fpr": 0.003238,
+        "recall": 0.152861,
+        "cost": 0.796167
+      },
+      "(0.68, 0.27)": {
+        "n": 24000,
+        "true": 12808,
+        "false": 11192,
+        "writes": 2024,
+        "wrong": 27,
+        "reads": 0,
+        "missed": 519,
+        "deferred": 15984,
+        "fpr": 0.002412,
+        "recall": 0.158026,
+        "cost": 0.787625
+      },
+      "(0.58, 0.39)": {
+        "n": 24000,
+        "true": 12807,
+        "false": 11193,
+        "writes": 2019,
+        "wrong": 40,
+        "reads": 0,
+        "missed": 523,
+        "deferred": 15840,
+        "fpr": 0.003574,
+        "recall": 0.157648,
+        "cost": 0.788958
+      }
+    }
+  },
+  "always": {
+    "threshold": 0.995,
+    "dev": [
+      {
+        "n": 24000,
+        "true": 12913,
+        "false": 11087,
+        "writes": 3767,
+        "wrong": 11,
+        "reads": 24000,
+        "missed": 280,
+        "deferred": 10066,
+        "fpr": 0.000992,
+        "recall": 0.291722,
+        "cost": 0.88325
+      },
+      {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3136,
+        "wrong": 23,
+        "reads": 24000,
+        "missed": 1155,
+        "deferred": 10809,
+        "fpr": 0.002069,
+        "recall": 0.243459,
+        "cost": 1.1025
+      },
+      {
+        "n": 24000,
+        "true": 12897,
+        "false": 11103,
+        "writes": 2528,
+        "wrong": 44,
+        "reads": 24000,
+        "missed": 1950,
+        "deferred": 12148,
+        "fpr": 0.003963,
+        "recall": 0.196015,
+        "cost": 1.334417
+      }
+    ],
+    "test": {
+      "(0.93, 0.07)": {
+        "n": 24000,
+        "true": 12852,
+        "false": 11148,
+        "writes": 3561,
+        "wrong": 13,
+        "reads": 24000,
+        "missed": 356,
+        "deferred": 10305,
+        "fpr": 0.001166,
+        "recall": 0.277077,
+        "cost": 0.910042
+      },
+      "(0.79, 0.17)": {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3037,
+        "wrong": 31,
+        "reads": 24000,
+        "missed": 1121,
+        "deferred": 11113,
+        "fpr": 0.002788,
+        "recall": 0.235774,
+        "cost": 1.112083
+      },
+      "(0.68, 0.27)": {
+        "n": 24000,
+        "true": 12808,
+        "false": 11192,
+        "writes": 2662,
+        "wrong": 39,
+        "reads": 24000,
+        "missed": 1749,
+        "deferred": 11786,
+        "fpr": 0.003485,
+        "recall": 0.207839,
+        "cost": 1.274958
+      },
+      "(0.58, 0.39)": {
+        "n": 24000,
+        "true": 12807,
+        "false": 11193,
+        "writes": 2212,
+        "wrong": 50,
+        "reads": 24000,
+        "missed": 2335,
+        "deferred": 12864,
+        "fpr": 0.004467,
+        "recall": 0.172718,
+        "cost": 1.447458
+      }
+    }
+  },
+  "nominal": {
+    "threshold": 0.995,
+    "dev": [
+      {
+        "n": 24000,
+        "true": 12913,
+        "false": 11087,
+        "writes": 3767,
+        "wrong": 11,
+        "reads": 10090,
+        "missed": 293,
+        "deferred": 12038,
+        "fpr": 0.000992,
+        "recall": 0.291722,
+        "cost": 0.736292
+      },
+      {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3136,
+        "wrong": 23,
+        "reads": 10019,
+        "missed": 604,
+        "deferred": 12644,
+        "fpr": 0.002069,
+        "recall": 0.243459,
+        "cost": 0.83115
+      },
+      {
+        "n": 24000,
+        "true": 12897,
+        "false": 11103,
+        "writes": 2528,
+        "wrong": 44,
+        "reads": 10025,
+        "missed": 765,
+        "deferred": 13931,
+        "fpr": 0.003963,
+        "recall": 0.196015,
+        "cost": 0.928917
+      }
+    ],
+    "test": {
+      "(0.93, 0.07)": {
+        "n": 24000,
+        "true": 12852,
+        "false": 11148,
+        "writes": 3561,
+        "wrong": 13,
+        "reads": 9961,
+        "missed": 325,
+        "deferred": 12309,
+        "fpr": 0.001166,
+        "recall": 0.277077,
+        "cost": 0.7531
+      },
+      "(0.79, 0.17)": {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3037,
+        "wrong": 31,
+        "reads": 9986,
+        "missed": 534,
+        "deferred": 13013,
+        "fpr": 0.002788,
+        "recall": 0.235774,
+        "cost": 0.835392
+      },
+      "(0.68, 0.27)": {
+        "n": 24000,
+        "true": 12808,
+        "false": 11192,
+        "writes": 2662,
+        "wrong": 39,
+        "reads": 9997,
+        "missed": 731,
+        "deferred": 13591,
+        "fpr": 0.003485,
+        "recall": 0.207839,
+        "cost": 0.9047
+      },
+      "(0.58, 0.39)": {
+        "n": 24000,
+        "true": 12807,
+        "false": 11193,
+        "writes": 2212,
+        "wrong": 50,
+        "reads": 10043,
+        "missed": 896,
+        "deferred": 14256,
+        "fpr": 0.004467,
+        "recall": 0.172718,
+        "cost": 0.97305
+      }
+    }
+  },
+  "robust": {
+    "threshold": 0.955,
+    "dev": [
+      {
+        "n": 24000,
+        "true": 12913,
+        "false": 11087,
+        "writes": 3862,
+        "wrong": 52,
+        "reads": 2102,
+        "missed": 527,
+        "deferred": 14049,
+        "fpr": 0.00469,
+        "recall": 0.299078,
+        "cost": 0.7562
+      },
+      {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3537,
+        "wrong": 54,
+        "reads": 1982,
+        "missed": 556,
+        "deferred": 14249,
+        "fpr": 0.004857,
+        "recall": 0.27459,
+        "cost": 0.769575
+      },
+      {
+        "n": 24000,
+        "true": 12897,
+        "false": 11103,
+        "writes": 3216,
+        "wrong": 70,
+        "reads": 2037,
+        "missed": 548,
+        "deferred": 14799,
+        "fpr": 0.006305,
+        "recall": 0.24936,
+        "cost": 0.799742
+      }
+    ],
+    "test": {
+      "(0.93, 0.07)": {
+        "n": 24000,
+        "true": 12852,
+        "false": 11148,
+        "writes": 3679,
+        "wrong": 46,
+        "reads": 1991,
+        "missed": 531,
+        "deferred": 14242,
+        "fpr": 0.004126,
+        "recall": 0.286259,
+        "cost": 0.760225
+      },
+      "(0.79, 0.17)": {
+        "n": 24000,
+        "true": 12881,
+        "false": 11119,
+        "writes": 3440,
+        "wrong": 54,
+        "reads": 1990,
+        "missed": 519,
+        "deferred": 14592,
+        "fpr": 0.004857,
+        "recall": 0.26706,
+        "cost": 0.776292
+      },
+      "(0.68, 0.27)": {
+        "n": 24000,
+        "true": 12808,
+        "false": 11192,
+        "writes": 3336,
+        "wrong": 59,
+        "reads": 2035,
+        "missed": 519,
+        "deferred": 14640,
+        "fpr": 0.005272,
+        "recall": 0.260462,
+        "cost": 0.781542
+      },
+      "(0.58, 0.39)": {
+        "n": 24000,
+        "true": 12807,
+        "false": 11193,
+        "writes": 3067,
+        "wrong": 76,
+        "reads": 1947,
+        "missed": 523,
+        "deferred": 14756,
+        "fpr": 0.00679,
+        "recall": 0.239478,
+        "cost": 0.794242
+      }
+    }
+  }
+}

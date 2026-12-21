@@ -1,0 +1,96 @@
+{
+  "False": {
+    "exact": {
+      "read": 602,
+      "irrelevant_evidence": 0,
+      "true_candidate": 525,
+      "pre_true_write": 273,
+      "pre_wrong_write": 4,
+      "final_correct_definite": 889,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6310,
+      "integrity_ok": 4,
+      "bytes": 1142784
+    },
+    "original": {
+      "read": 602,
+      "irrelevant_evidence": 602,
+      "true_candidate": 525,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 833,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6033,
+      "integrity_ok": 4,
+      "bytes": 1081344
+    },
+    "strengthened": {
+      "read": 602,
+      "irrelevant_evidence": 312,
+      "true_candidate": 525,
+      "pre_true_write": 276,
+      "pre_wrong_write": 13,
+      "final_correct_definite": 892,
+      "final_wrong_definite": 2,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6322,
+      "integrity_ok": 4,
+      "bytes": 1155072
+    }
+  },
+  "True": {
+    "exact": {
+      "read": 602,
+      "irrelevant_evidence": 0,
+      "true_candidate": 525,
+      "pre_true_write": 273,
+      "pre_wrong_write": 4,
+      "final_correct_definite": 889,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6310,
+      "integrity_ok": 4,
+      "bytes": 1155072
+    },
+    "original": {
+      "read": 602,
+      "irrelevant_evidence": 602,
+      "true_candidate": 525,
+      "pre_true_write": 0,
+      "pre_wrong_write": 0,
+      "final_correct_definite": 833,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6033,
+      "integrity_ok": 4,
+      "bytes": 1089536
+    },
+    "strengthened": {
+      "read": 602,
+      "irrelevant_evidence": 0,
+      "true_candidate": 525,
+      "pre_true_write": 273,
+      "pre_wrong_write": 4,
+      "final_correct_definite": 889,
+      "final_wrong_definite": 0,
+      "historical_checks": 1040,
+      "approvals": 833,
+      "false_candidate": 515,
+      "journal_rows": 6310,
+      "integrity_ok": 4,
+      "bytes": 1155072
+    }
+  }
+}

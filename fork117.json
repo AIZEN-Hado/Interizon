@@ -1,0 +1,66 @@
+{
+  "plain": {
+    "conflict": {
+      "n": 144,
+      "answer": 0,
+      "evidence": 0,
+      "unsupported": 144
+    },
+    "ingestion_cutoff": {
+      "n": 144,
+      "answer": 0,
+      "evidence": 0,
+      "unsupported": 144
+    },
+    "effective_cutoff": {
+      "n": 144,
+      "answer": 0,
+      "evidence": 0,
+      "unsupported": 144
+    },
+    "corrected": {
+      "n": 144,
+      "answer": 70,
+      "evidence": 0,
+      "unsupported": 0
+    },
+    "revisited": {
+      "n": 144,
+      "answer": 70,
+      "evidence": 0,
+      "unsupported": 0
+    }
+  },
+  "guarded": {
+    "conflict": {
+      "n": 144,
+      "answer": 144,
+      "evidence": 144,
+      "unsupported": 0
+    },
+    "ingestion_cutoff": {
+      "n": 144,
+      "answer": 144,
+      "evidence": 144,
+      "unsupported": 0
+    },
+    "effective_cutoff": {
+      "n": 144,
+      "answer": 144,
+      "evidence": 144,
+      "unsupported": 0
+    },
+    "corrected": {
+      "n": 144,
+      "answer": 144,
+      "evidence": 144,
+      "unsupported": 0
+    },
+    "revisited": {
+      "n": 144,
+      "answer": 144,
+      "evidence": 144,
+      "unsupported": 0
+    }
+  }
+}

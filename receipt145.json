@@ -1,0 +1,23 @@
+{
+  "checked_receipts": 1584,
+  "performance": {
+    "projected": {
+      "n_events": 14400,
+      "n_queries": 960,
+      "sum_values": 124118249,
+      "ms_write": 165.382,
+      "disk": 1507328,
+      "median_us": 255.195,
+      "expansion_median_us": null
+    },
+    "rollup": {
+      "n_events": 14400,
+      "n_queries": 960,
+      "sum_values": 124118249,
+      "ms_write": 330.318,
+      "disk": 1642496,
+      "median_us": 5.758,
+      "expansion_median_us": 587.561
+    }
+  }
+}

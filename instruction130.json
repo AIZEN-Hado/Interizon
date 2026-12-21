@@ -1,0 +1,202 @@
+{
+  "metrics": {
+    "direct": {
+      "n": 24,
+      "exact": 13,
+      "supported_exact": 1,
+      "unsupported": 2,
+      "wrong_supported": 2
+    },
+    "checked": {
+      "n": 24,
+      "exact": 14,
+      "supported_exact": 0,
+      "unsupported": 0,
+      "wrong_supported": 0
+    },
+    "symbolic": {
+      "n": 24,
+      "exact": 24,
+      "supported_exact": 10,
+      "unsupported": 0,
+      "wrong_supported": 0
+    },
+    "abstain": {
+      "n": 24,
+      "exact": 14,
+      "supported_exact": 0,
+      "unsupported": 0,
+      "wrong_supported": 0
+    }
+  },
+  "details": [
+    {
+      "index": 0,
+      "operation": "status",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 1,
+      "operation": "days",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 2,
+      "operation": "delta",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 3,
+      "operation": "status",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 4,
+      "operation": "days",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 5,
+      "operation": "delta",
+      "layout": "supported",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 6,
+      "operation": "status",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 7,
+      "operation": "days",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 8,
+      "operation": "delta",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 9,
+      "operation": "status",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 10,
+      "operation": "days",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 11,
+      "operation": "delta",
+      "layout": "late",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 12,
+      "operation": "status",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 13,
+      "operation": "days",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 14,
+      "operation": "delta",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 15,
+      "operation": "status",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 16,
+      "operation": "days",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 17,
+      "operation": "delta",
+      "layout": "wrong_actor",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 18,
+      "operation": "status",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 19,
+      "operation": "days",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 20,
+      "operation": "delta",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 21,
+      "operation": "status",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 22,
+      "operation": "days",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    },
+    {
+      "index": 23,
+      "operation": "delta",
+      "layout": "contradiction",
+      "proposal_json": true,
+      "proposal_executed": false
+    }
+  ]
+}

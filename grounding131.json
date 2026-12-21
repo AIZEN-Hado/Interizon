@@ -1,0 +1,278 @@
+{
+  "metrics": {
+    "all": {
+      "direct": {
+        "n": 7,
+        "exact": 2,
+        "answered": 3,
+        "f1": 0.298901,
+        "unsupported_unknown": 1
+      },
+      "checked": {
+        "n": 7,
+        "exact": 3,
+        "answered": 0,
+        "f1": 0.428571,
+        "unsupported_unknown": 0
+      },
+      "span": {
+        "n": 7,
+        "exact": 3,
+        "answered": 6,
+        "f1": 0.547619,
+        "unsupported_unknown": 2
+      }
+    },
+    "answerable": {
+      "direct": {
+        "n": 4,
+        "exact": 0,
+        "answered": 2,
+        "f1": 0.023077,
+        "unsupported_unknown": 0
+      },
+      "checked": {
+        "n": 4,
+        "exact": 0,
+        "answered": 0,
+        "f1": 0.0,
+        "unsupported_unknown": 0
+      },
+      "span": {
+        "n": 4,
+        "exact": 2,
+        "answered": 4,
+        "f1": 0.708333,
+        "unsupported_unknown": 0
+      }
+    },
+    "unknown": {
+      "direct": {
+        "n": 3,
+        "exact": 2,
+        "answered": 1,
+        "f1": 0.666667,
+        "unsupported_unknown": 1
+      },
+      "checked": {
+        "n": 3,
+        "exact": 3,
+        "answered": 0,
+        "f1": 1.0,
+        "unsupported_unknown": 0
+      },
+      "span": {
+        "n": 3,
+        "exact": 1,
+        "answered": 2,
+        "f1": 0.333333,
+        "unsupported_unknown": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "184da446",
+      "unknown": false,
+      "metrics": {
+        "direct": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": true,
+          "unsupported_unknown": false
+        }
+      },
+      "proposed": false,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "945e3d21",
+      "unknown": false,
+      "metrics": {
+        "direct": {
+          "exact": 0,
+          "f1": 0.092308,
+          "answered": true,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": true,
+          "unsupported_unknown": false
+        }
+      },
+      "proposed": false,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "7a87bd0c",
+      "unknown": false,
+      "metrics": {
+        "direct": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 0,
+          "f1": 0.5,
+          "answered": true,
+          "unsupported_unknown": false
+        }
+      },
+      "proposed": true,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "e493bb7c",
+      "unknown": false,
+      "metrics": {
+        "direct": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": true,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 0,
+          "f1": 0.333333,
+          "answered": true,
+          "unsupported_unknown": false
+        }
+      },
+      "proposed": false,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "6aeb4375_abs",
+      "unknown": true,
+      "metrics": {
+        "direct": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": true,
+          "unsupported_unknown": true
+        }
+      },
+      "proposed": true,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "2698e78f_abs",
+      "unknown": true,
+      "metrics": {
+        "direct": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "checked": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        }
+      },
+      "proposed": true,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    },
+    {
+      "id": "0ddfec37_abs",
+      "unknown": true,
+      "metrics": {
+        "direct": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": true,
+          "unsupported_unknown": true
+        },
+        "checked": {
+          "exact": 1,
+          "f1": 1.0,
+          "answered": false,
+          "unsupported_unknown": false
+        },
+        "span": {
+          "exact": 0,
+          "f1": 0.0,
+          "answered": true,
+          "unsupported_unknown": true
+        }
+      },
+      "proposed": true,
+      "valid_ref": false,
+      "proposal_exact": false,
+      "copied_match": false,
+      "checked_gold_session": false
+    }
+  ]
+}

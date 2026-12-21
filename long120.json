@@ -1,0 +1,1656 @@
+{
+  "metrics": {
+    "knowledge-update": {
+      "recency": {
+        "n": 12,
+        "full": 0,
+        "hit": 3,
+        "recall": 0.125
+      },
+      "bm25": {
+        "n": 12,
+        "full": 12,
+        "hit": 12,
+        "recall": 1.0
+      },
+      "temporal": {
+        "n": 12,
+        "full": 12,
+        "hit": 12,
+        "recall": 1.0
+      },
+      "dense": {
+        "n": 12,
+        "full": 12,
+        "hit": 12,
+        "recall": 1.0
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "multi-session": {
+      "recency": {
+        "n": 20,
+        "full": 0,
+        "hit": 2,
+        "recall": 0.025
+      },
+      "bm25": {
+        "n": 20,
+        "full": 12,
+        "hit": 20,
+        "recall": 0.8125
+      },
+      "temporal": {
+        "n": 20,
+        "full": 11,
+        "hit": 20,
+        "recall": 0.770833
+      },
+      "dense": {
+        "n": 20,
+        "full": 13,
+        "hit": 20,
+        "recall": 0.829167
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        -15.0,
+        35.0
+      ]
+    },
+    "overall": {
+      "recency": {
+        "n": 87,
+        "full": 3,
+        "hit": 14,
+        "recall": 0.08659
+      },
+      "bm25": {
+        "n": 87,
+        "full": 58,
+        "hit": 77,
+        "recall": 0.778544
+      },
+      "temporal": {
+        "n": 87,
+        "full": 57,
+        "hit": 77,
+        "recall": 0.763793
+      },
+      "dense": {
+        "n": 87,
+        "full": 60,
+        "hit": 80,
+        "recall": 0.80613
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        -3.448,
+        10.345
+      ]
+    },
+    "single-session-assistant": {
+      "recency": {
+        "n": 10,
+        "full": 1,
+        "hit": 1,
+        "recall": 0.1
+      },
+      "bm25": {
+        "n": 10,
+        "full": 10,
+        "hit": 10,
+        "recall": 1.0
+      },
+      "temporal": {
+        "n": 10,
+        "full": 10,
+        "hit": 10,
+        "recall": 1.0
+      },
+      "dense": {
+        "n": 10,
+        "full": 10,
+        "hit": 10,
+        "recall": 1.0
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "single-session-preference": {
+      "recency": {
+        "n": 5,
+        "full": 0,
+        "hit": 0,
+        "recall": 0.0
+      },
+      "bm25": {
+        "n": 5,
+        "full": 1,
+        "hit": 1,
+        "recall": 0.2
+      },
+      "temporal": {
+        "n": 5,
+        "full": 1,
+        "hit": 1,
+        "recall": 0.2
+      },
+      "dense": {
+        "n": 5,
+        "full": 3,
+        "hit": 3,
+        "recall": 0.6
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        0.0,
+        80.0
+      ]
+    },
+    "single-session-user": {
+      "recency": {
+        "n": 13,
+        "full": 1,
+        "hit": 1,
+        "recall": 0.076923
+      },
+      "bm25": {
+        "n": 13,
+        "full": 13,
+        "hit": 13,
+        "recall": 1.0
+      },
+      "temporal": {
+        "n": 13,
+        "full": 13,
+        "hit": 13,
+        "recall": 1.0
+      },
+      "dense": {
+        "n": 13,
+        "full": 13,
+        "hit": 13,
+        "recall": 1.0
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "temporal-reasoning": {
+      "recency": {
+        "n": 27,
+        "full": 1,
+        "hit": 7,
+        "recall": 0.130864
+      },
+      "bm25": {
+        "n": 27,
+        "full": 10,
+        "hit": 21,
+        "recall": 0.573457
+      },
+      "temporal": {
+        "n": 27,
+        "full": 10,
+        "hit": 21,
+        "recall": 0.55679
+      },
+      "dense": {
+        "n": 27,
+        "full": 9,
+        "hit": 22,
+        "recall": 0.575926
+      },
+      "dense_minus_temporal_full_pp_ci": [
+        -11.111,
+        0.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "split": "dev",
+      "id": "bf659f65",
+      "group": "multi-session",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "157a136e",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "1e043500",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "2318644b",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "gpt4_76048e76",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "dev",
+      "id": "25e5aa4f",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "0f05491a",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "edced276_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "ba358f49_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "3fe836c9",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "gpt4_d9af6064",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "dev",
+      "id": "8cf51dda",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "cc539528",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "gpt4_78cf46a3",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "dev",
+      "id": "a06e4cfe",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "55241a1f",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "1903aded",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "311778f1",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "031748ae_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "e4e14d04",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "6d550036",
+      "group": "multi-session",
+      "n_gold": 4,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 0
+      }
+    },
+    {
+      "split": "dev",
+      "id": "577d4d32",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "dev",
+      "id": "0ea62687",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "dev",
+      "id": "81507db6",
+      "group": "multi-session",
+      "n_gold": 5,
+      "hits": {
+        "recency": 0,
+        "bm25": 3,
+        "temporal": 3,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "f685340e",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "982b5123",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "b9cfe692",
+      "group": "temporal-reasoning",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "61f8c8f8",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "0db4c65d",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "cc6d1ec1",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_2655b836",
+      "group": "temporal-reasoning",
+      "n_gold": 3,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "71017276",
+      "group": "temporal-reasoning",
+      "n_gold": 1,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_68e94288",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_a2d1d1f6",
+      "group": "temporal-reasoning",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "8fb83627",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_2ba83207",
+      "group": "multi-session",
+      "n_gold": 4,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "2311e44b_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "86f00804",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "87f22b4a",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 1,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "b01defab",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "75f70248",
+      "group": "single-session-preference",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "b46e15ee",
+      "group": "temporal-reasoning",
+      "n_gold": 4,
+      "hits": {
+        "recency": 0,
+        "bm25": 3,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "8a2466db",
+      "group": "single-session-preference",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "2133c1b5_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "51b23612",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "58ef2f1c",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "09d032c9",
+      "group": "single-session-preference",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "9d25d4e0",
+      "group": "multi-session",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 3
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_b4a80587",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_8c8961ae",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "e9327a54",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "ed4ddc30",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_372c3eed_abs",
+      "group": "abstention",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 1,
+        "dense": 3
+      }
+    },
+    {
+      "split": "test",
+      "id": "d6233ab6",
+      "group": "single-session-preference",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_d6585ce8",
+      "group": "temporal-reasoning",
+      "n_gold": 5,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 1,
+        "dense": 4
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_a1b77f9c",
+      "group": "temporal-reasoning",
+      "n_gold": 6,
+      "hits": {
+        "recency": 0,
+        "bm25": 3,
+        "temporal": 3,
+        "dense": 4
+      }
+    },
+    {
+      "split": "test",
+      "id": "06f04340",
+      "group": "single-session-preference",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "80ec1f4f_abs",
+      "group": "abstention",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 3,
+        "temporal": 3,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "7405e8b1",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "6b168ec8",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "e61a7584",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "91b15a6e",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "7e00a6cb",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "8ebdbe50",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "ad7109d1",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "d01c6aa8",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "0bb5a684",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "15745da0",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "2ebe6c90",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "37d43f65",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "1f2b8d4f",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_70e84552_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "6cb6f249",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "8550ddae",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "618f13b2",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_4fc4f797",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "fca762bc",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "c7cf7dfd",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_e072b769",
+      "group": "temporal-reasoning",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "3e321797",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "2e6d26dc",
+      "group": "multi-session",
+      "n_gold": 4,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 3
+      }
+    },
+    {
+      "split": "test",
+      "id": "edced276",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "f4f1d8a4_abs",
+      "group": "abstention",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "db467c8c",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "8b9d4367",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "8752c811",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "3d86fd0a",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "58bf7951",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_1e4a8aec",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_4929293a",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "59524333",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "f685340e_abs",
+      "group": "abstention",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "85fa3a3f",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_21adecb5",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "7a8d0b71",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "b46e15ed",
+      "group": "temporal-reasoning",
+      "n_gold": 4,
+      "hits": {
+        "recency": 2,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "f9e8c073",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "2788b940",
+      "group": "multi-session",
+      "n_gold": 4,
+      "hits": {
+        "recency": 1,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "d52b4f67",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "6c49646a",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "e25c3b8d",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "50635ada",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "a9f6b44c",
+      "group": "multi-session",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 3
+      }
+    },
+    {
+      "split": "test",
+      "id": "1192316e",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "dd2973ad",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "6e984301",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "c960da58",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "6071bd76",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "af8d2e46",
+      "group": "single-session-user",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "0862e8bf_abs",
+      "group": "abstention",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_5dcc0aab",
+      "group": "temporal-reasoning",
+      "n_gold": 5,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "2bf43736",
+      "group": "single-session-assistant",
+      "n_gold": 1,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_b5700ca0",
+      "group": "temporal-reasoning",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "a1eacc2a",
+      "group": "knowledge-update",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "c9f37c46",
+      "group": "temporal-reasoning",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "19b5f2b3_abs",
+      "group": "abstention",
+      "n_gold": 1,
+      "hits": {
+        "recency": 0,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 1
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_2f56ae70",
+      "group": "temporal-reasoning",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 0,
+        "temporal": 0,
+        "dense": 0
+      }
+    },
+    {
+      "split": "test",
+      "id": "gpt4_15e38248",
+      "group": "multi-session",
+      "n_gold": 4,
+      "hits": {
+        "recency": 1,
+        "bm25": 1,
+        "temporal": 1,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "67e0d0f2",
+      "group": "multi-session",
+      "n_gold": 2,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 2,
+        "dense": 2
+      }
+    },
+    {
+      "split": "test",
+      "id": "00ca467f",
+      "group": "multi-session",
+      "n_gold": 3,
+      "hits": {
+        "recency": 0,
+        "bm25": 2,
+        "temporal": 1,
+        "dense": 1
+      }
+    }
+  ]
+}

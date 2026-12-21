@@ -1,0 +1,94 @@
+{
+  "indexed": {
+    "within_budget": {
+      "n": 168,
+      "answer": 8,
+      "evidence": 8,
+      "abstained": 160,
+      "unsupported": 0
+    },
+    "unknown": {
+      "n": 141,
+      "answer": 141,
+      "evidence": 141,
+      "abstained": 141,
+      "unsupported": 0
+    },
+    "over_budget": {
+      "n": 51,
+      "answer": 0,
+      "evidence": 0,
+      "abstained": 51,
+      "unsupported": 0
+    }
+  },
+  "bm25": {
+    "within_budget": {
+      "n": 168,
+      "answer": 5,
+      "evidence": 5,
+      "abstained": 163,
+      "unsupported": 0
+    },
+    "unknown": {
+      "n": 141,
+      "answer": 141,
+      "evidence": 141,
+      "abstained": 141,
+      "unsupported": 0
+    },
+    "over_budget": {
+      "n": 51,
+      "answer": 0,
+      "evidence": 0,
+      "abstained": 51,
+      "unsupported": 0
+    }
+  },
+  "recency": {
+    "within_budget": {
+      "n": 168,
+      "answer": 8,
+      "evidence": 8,
+      "abstained": 160,
+      "unsupported": 0
+    },
+    "unknown": {
+      "n": 141,
+      "answer": 141,
+      "evidence": 141,
+      "abstained": 141,
+      "unsupported": 0
+    },
+    "over_budget": {
+      "n": 51,
+      "answer": 0,
+      "evidence": 0,
+      "abstained": 51,
+      "unsupported": 0
+    }
+  },
+  "chain": {
+    "within_budget": {
+      "n": 168,
+      "answer": 168,
+      "evidence": 168,
+      "abstained": 0,
+      "unsupported": 0
+    },
+    "unknown": {
+      "n": 141,
+      "answer": 141,
+      "evidence": 141,
+      "abstained": 141,
+      "unsupported": 0
+    },
+    "over_budget": {
+      "n": 51,
+      "answer": 0,
+      "evidence": 0,
+      "abstained": 51,
+      "unsupported": 0
+    }
+  }
+}

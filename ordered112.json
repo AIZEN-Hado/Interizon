@@ -1,0 +1,136 @@
+{
+  "plans": {
+    "Batched": [
+      "SEARCH a USING COVERING INDEX lookup (actor=?)",
+      "CORRELATED SCALAR SUBQUERY 1",
+      "SEARCH w USING INDEX revoke (retract=? AND id<?)",
+      "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ],
+    "Ordered": [
+      "SEARCH r USING INDEX clarification_ref (ref=?)",
+      "SEARCH a USING INTEGER PRIMARY KEY (rowid=?)",
+      "CORRELATED SCALAR SUBQUERY 1",
+      "SEARCH w USING INDEX revoke (retract=? AND id<?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  },
+  "timings": {
+    "sparse": [
+      {
+        "probes": 160,
+        "digest": "5888891e01e6dd5284717cba14410eff324252f3b9cbc26cdf36979ca56a2744",
+        "bytes": 405504,
+        "seconds": [
+          0.001267,
+          0.001269
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "390f376be73cced01f3321f07e676bae42088cc5e0995d6f5b817b14e2f13e37",
+        "bytes": 761856,
+        "seconds": [
+          0.001275,
+          0.001061
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "582763d3df5be8c368cbaf58c3bcbf58744ac7b82a9badc080068553bcf74e15",
+        "bytes": 761856,
+        "seconds": [
+          0.001261,
+          0.00123
+        ]
+      }
+    ],
+    "shared": [
+      {
+        "probes": 160,
+        "digest": "14cc8f8a4adfbf8ae455bdd954fa006526416a80f59030e0b64a1c3937fdaa03",
+        "bytes": 401408,
+        "seconds": [
+          0.013483,
+          0.014695
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "762c6e3503f907b85519f8f08ac8d118ecf4c4908928a8e7fb8749b59b144372",
+        "bytes": 753664,
+        "seconds": [
+          0.024922,
+          0.027171
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "f468df833727b4548d0fbefa9ec08db31d075b8928e90f1d649138f26a81069b",
+        "bytes": 753664,
+        "seconds": [
+          0.028776,
+          0.03087
+        ]
+      }
+    ],
+    "revised": [
+      {
+        "probes": 160,
+        "digest": "3f8d4eebc37fbc623eae874f676455ef2c19e3f9ffece0f3daec6777445b5aba",
+        "bytes": 479232,
+        "seconds": [
+          0.077019,
+          0.055228
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "b18896813a27e3cf48e678be610b8c25f2ffd2b82e963b28b38ac54941c5cea9",
+        "bytes": 925696,
+        "seconds": [
+          0.128171,
+          0.095535
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "460f2b5c34dffe48e5cceebcd7e0411fc34a5c991898fc30c0f2facd86b063f2",
+        "bytes": 917504,
+        "seconds": [
+          0.167968,
+          0.120869
+        ]
+      }
+    ],
+    "all_pending": [
+      {
+        "probes": 160,
+        "digest": "6a79358a61570c3b55a50416d3caae961404717f4746d02b6b1b420346df98c0",
+        "bytes": 364544,
+        "seconds": [
+          0.07993,
+          0.109196
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "a5cf41b797b488a9837a9fbee87c7475ebca9870ef4058f01bfa1054e941b195",
+        "bytes": 688128,
+        "seconds": [
+          0.158367,
+          0.233051
+        ]
+      },
+      {
+        "probes": 160,
+        "digest": "bece9e7751a2a4273020c67f4c1ddf87309ce17a9d2515714398adb18f50311c",
+        "bytes": 692224,
+        "seconds": [
+          0.174394,
+          0.212768
+        ]
+      }
+    ]
+  }
+}

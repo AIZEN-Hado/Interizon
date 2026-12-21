@@ -1,0 +1,30 @@
+{
+  "1000": [
+    {
+      "probes": 402,
+      "bytes": 196608,
+      "baseline_s": 0.003948,
+      "target_first_s": 0.003804
+    },
+    {
+      "probes": 402,
+      "bytes": 196608,
+      "baseline_s": 0.00348,
+      "target_first_s": 0.003478
+    }
+  ],
+  "5000": [
+    {
+      "probes": 402,
+      "bytes": 782336,
+      "baseline_s": 0.003914,
+      "target_first_s": 0.004089
+    },
+    {
+      "probes": 402,
+      "bytes": 786432,
+      "baseline_s": 0.01259,
+      "target_first_s": 0.013911
+    }
+  ]
+}

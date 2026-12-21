@@ -1,0 +1,1106 @@
+{
+  "metrics": {
+    "knowledge-update": {
+      "n": 12,
+      "any_marked": 12,
+      "literal_contained": 7,
+      "oracle_exact": 4,
+      "oracle_f1": 0.333333,
+      "dense_exact": 3
+    },
+    "multi-session": {
+      "n": 20,
+      "any_marked": 20,
+      "literal_contained": 2,
+      "oracle_exact": 1,
+      "oracle_f1": 0.116667,
+      "dense_exact": 1
+    },
+    "overall": {
+      "n": 87,
+      "any_marked": 82,
+      "literal_contained": 31,
+      "oracle_exact": 14,
+      "oracle_f1": 0.198649,
+      "dense_exact": 11
+    },
+    "single-session-assistant": {
+      "n": 10,
+      "any_marked": 10,
+      "literal_contained": 7,
+      "oracle_exact": 0,
+      "oracle_f1": 0.0,
+      "dense_exact": 0
+    },
+    "single-session-preference": {
+      "n": 5,
+      "any_marked": 5,
+      "literal_contained": 0,
+      "oracle_exact": 0,
+      "oracle_f1": 0.025532,
+      "dense_exact": 0
+    },
+    "single-session-user": {
+      "n": 13,
+      "any_marked": 13,
+      "literal_contained": 12,
+      "oracle_exact": 9,
+      "oracle_f1": 0.692308,
+      "dense_exact": 7
+    },
+    "temporal-reasoning": {
+      "n": 27,
+      "any_marked": 22,
+      "literal_contained": 3,
+      "oracle_exact": 0,
+      "oracle_f1": 0.06746,
+      "dense_exact": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "f685340e",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "982b5123",
+      "group": "temporal-reasoning",
+      "selected": 0,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "b9cfe692",
+      "group": "temporal-reasoning",
+      "selected": 0,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "61f8c8f8",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.5,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "0db4c65d",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "cc6d1ec1",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.5,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_2655b836",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.571429,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "71017276",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_68e94288",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_a2d1d1f6",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8fb83627",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_2ba83207",
+      "group": "multi-session",
+      "selected": 4,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "86f00804",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "87f22b4a",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "b01defab",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "75f70248",
+      "group": "single-session-preference",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "b46e15ee",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.75,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8a2466db",
+      "group": "single-session-preference",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "51b23612",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "58ef2f1c",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "09d032c9",
+      "group": "single-session-preference",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "9d25d4e0",
+      "group": "multi-session",
+      "selected": 3,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_b4a80587",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_8c8961ae",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "e9327a54",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "ed4ddc30",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "d6233ab6",
+      "group": "single-session-preference",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_d6585ce8",
+      "group": "temporal-reasoning",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_a1b77f9c",
+      "group": "temporal-reasoning",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "06f04340",
+      "group": "single-session-preference",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.12766,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "7405e8b1",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "6b168ec8",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "e61a7584",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "91b15a6e",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.5,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "7e00a6cb",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8ebdbe50",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "ad7109d1",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "d01c6aa8",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "0bb5a684",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "15745da0",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "2ebe6c90",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "37d43f65",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "1f2b8d4f",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "6cb6f249",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8550ddae",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "618f13b2",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_4fc4f797",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "fca762bc",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "c7cf7dfd",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_e072b769",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "3e321797",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "2e6d26dc",
+      "group": "multi-session",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "edced276",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "db467c8c",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8b9d4367",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "8752c811",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "3d86fd0a",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "58bf7951",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_1e4a8aec",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_4929293a",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "59524333",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "85fa3a3f",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_21adecb5",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "7a8d0b71",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "b46e15ed",
+      "group": "temporal-reasoning",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "f9e8c073",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "2788b940",
+      "group": "multi-session",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "d52b4f67",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "6c49646a",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.333333,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "e25c3b8d",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "50635ada",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "a9f6b44c",
+      "group": "multi-session",
+      "selected": 3,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "1192316e",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "dd2973ad",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "6e984301",
+      "group": "temporal-reasoning",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "c960da58",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "6071bd76",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "af8d2e46",
+      "group": "single-session-user",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 1,
+        "f1": 1.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_5dcc0aab",
+      "group": "temporal-reasoning",
+      "selected": 0,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "2bf43736",
+      "group": "single-session-assistant",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_b5700ca0",
+      "group": "temporal-reasoning",
+      "selected": 1,
+      "literal_contained": true,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "a1eacc2a",
+      "group": "knowledge-update",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "c9f37c46",
+      "group": "temporal-reasoning",
+      "selected": 0,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_2f56ae70",
+      "group": "temporal-reasoning",
+      "selected": 0,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "gpt4_15e38248",
+      "group": "multi-session",
+      "selected": 4,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "67e0d0f2",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 0,
+        "answered_unknown": 0
+      }
+    },
+    {
+      "id": "00ca467f",
+      "group": "multi-session",
+      "selected": 2,
+      "literal_contained": false,
+      "metrics": {
+        "exact": 0,
+        "f1": 0.0,
+        "no_answer": 1,
+        "answered_unknown": 0
+      }
+    }
+  ]
+}

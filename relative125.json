@@ -1,0 +1,2198 @@
+{
+  "adaptation": {
+    "total": 160,
+    "typed": 10,
+    "metrics": {
+      "temporal_session": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "temporal_source": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "dense_session": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "dense_source": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "rrf_session": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "rrf_source": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 1,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "oracle_session": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 2,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "oracle_source": {
+        "unknown": 1,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 2,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "gpt4_5438fa52",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_ec93e27f",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          }
+        }
+      },
+      {
+        "id": "gpt4_d31cdae3",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_0b2f1d21",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_213fd887",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_1a1dc16d",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_c27434e8",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_c27434e8_abs",
+        "metrics": {
+          "temporal_session": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": true,
+            "answer_mappable": false,
+            "emitted": false,
+            "correct": true,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2f584639",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_70e84552",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      }
+    ]
+  },
+  "fresh": {
+    "total": 156,
+    "typed": 9,
+    "metrics": {
+      "temporal_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "temporal_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "dense_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "dense_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "rrf_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "rrf_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "oracle_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 2,
+        "correct": 2,
+        "session_support": 2,
+        "turn_support": 2,
+        "answered_unknown": 0,
+        "answerable_exact": 2
+      },
+      "oracle_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 2,
+        "correct": 2,
+        "session_support": 2,
+        "turn_support": 2,
+        "answered_unknown": 0,
+        "answerable_exact": 2
+      }
+    },
+    "rows": [
+      {
+        "id": "gpt4_483dd43c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2d58bcd6",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_6ed717ea",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2487a7cb",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2312f94c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_68e94287",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          }
+        }
+      },
+      {
+        "id": "gpt4_7de946e7",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_98f46fc6",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_93f6379c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          }
+        }
+      }
+    ]
+  },
+  "fresh_control": {
+    "total": 156,
+    "typed": 9,
+    "metrics": {
+      "temporal_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "temporal_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "dense_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "dense_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "rrf_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 1,
+        "correct": 1,
+        "session_support": 1,
+        "turn_support": 1,
+        "answered_unknown": 0,
+        "answerable_exact": 1
+      },
+      "rrf_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      },
+      "oracle_session": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 2,
+        "correct": 2,
+        "session_support": 2,
+        "turn_support": 2,
+        "answered_unknown": 0,
+        "answerable_exact": 2
+      },
+      "oracle_source": {
+        "unknown": 0,
+        "answer_mappable": 9,
+        "emitted": 0,
+        "correct": 0,
+        "session_support": 0,
+        "turn_support": 0,
+        "answered_unknown": 0,
+        "answerable_exact": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "gpt4_483dd43c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2d58bcd6",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_6ed717ea",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2487a7cb",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_2312f94c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_68e94287",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_7de946e7",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_98f46fc6",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": true,
+            "correct": true,
+            "session_support": true,
+            "turn_support": true
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      },
+      {
+        "id": "gpt4_93f6379c",
+        "metrics": {
+          "temporal_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "temporal_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "dense_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "rrf_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_session": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          },
+          "oracle_source": {
+            "unknown": false,
+            "answer_mappable": true,
+            "emitted": false,
+            "correct": false,
+            "session_support": false,
+            "turn_support": false
+          }
+        }
+      }
+    ]
+  }
+}

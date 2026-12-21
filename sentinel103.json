@@ -1,0 +1,28 @@
+{
+  "abrupt": {
+    "alarms": 48,
+    "n": 128,
+    "wrong_periods": 0,
+    "cost": 0.77745752,
+    "recall": 0.24578079
+  },
+  "gradual": {
+    "alarms": 84,
+    "n": 128,
+    "wrong_periods": 0,
+    "cost": 0.79418745,
+    "recall": 0.20574537
+  },
+  "stable": {
+    "alarms": 0,
+    "n": 128,
+    "wrong_periods": 0,
+    "cost": 0.73426451,
+    "recall": 0.35998228
+  },
+  "hidden": {
+    "alarms": 0,
+    "cost": 0.99459318,
+    "fpr": 0.01638609
+  }
+}

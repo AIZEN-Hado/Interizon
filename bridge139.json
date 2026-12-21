@@ -1,0 +1,1008 @@
+{
+  "threshold": 20.0,
+  "rows": [
+    {
+      "id": "88432d0a_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_fe651585_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "09ba9854_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "29f2956b_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_372c3eed",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "6456829e_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_f2262a51",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "37f165cf",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "a1cc6108",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "d6062bb9",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.5,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_31ff4165",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": true
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "c8090214_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "0a995998",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": true
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_59c863d7",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "gpt4_d84a3211",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "b5ef892d",
+      "group": "multi-session",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "a96c20ee_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 0,
+          "answered_unknown": 1,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "60bf93ed_abs",
+      "group": "abstention",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "0e4e4c46",
+      "group": "knowledge-update",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 1,
+          "f1": 1.0,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": true
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.5,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": true
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.5,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": true
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.5,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": true
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.5,
+          "no_answer": 0,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": true
+        }
+      }
+    },
+    {
+      "id": "c4ea545c",
+      "group": "knowledge-update",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": false,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    },
+    {
+      "id": "c6853660",
+      "group": "knowledge-update",
+      "scores": {
+        "temporal_bm25": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "dense_session": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "lexical": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "neighbor": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": false,
+          "literal_gold": false
+        },
+        "marked_oracle": {
+          "exact": 0,
+          "f1": 0.0,
+          "no_answer": 1,
+          "answered_unknown": 0,
+          "full_session": true,
+          "full_marked": true,
+          "literal_gold": false
+        }
+      }
+    }
+  ],
+  "mean_ms": [
+    1405.67,
+    78.61
+  ]
+}

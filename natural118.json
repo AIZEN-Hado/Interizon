@@ -1,0 +1,84 @@
+{
+  "scores": {
+    "bilateral": {
+      "n": 36,
+      "gold": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "abstain": 35
+    },
+    "bound": {
+      "n": 36,
+      "gold": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "abstain": 35
+    },
+    "span": {
+      "n": 36,
+      "gold": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "abstain": 35
+    }
+  },
+  "failures": {
+    "bilateral": [
+      [
+        1233,
+        null,
+        [
+          "how video games can really spark your imagination",
+          1
+        ]
+      ],
+      [
+        1234,
+        null,
+        [
+          "when you give me movie reccomendations",
+          1
+        ]
+      ]
+    ],
+    "bound": [
+      [
+        1233,
+        null,
+        [
+          "how video games can really spark your imagination",
+          1
+        ]
+      ],
+      [
+        1234,
+        null,
+        [
+          "when you give me movie reccomendations",
+          1
+        ]
+      ]
+    ],
+    "span": [
+      [
+        1233,
+        null,
+        [
+          "how video games can really spark your imagination",
+          1
+        ]
+      ],
+      [
+        1234,
+        null,
+        [
+          "when you give me movie reccomendations",
+          1
+        ]
+      ]
+    ]
+  }
+}

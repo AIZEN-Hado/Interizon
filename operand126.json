@@ -1,0 +1,41 @@
+{
+  "whole": {
+    "n": 19,
+    "both_names": 3,
+    "both_dates": 1,
+    "unknown": 1,
+    "answer_mappable": 18,
+    "emitted": 1,
+    "correct": 2,
+    "session_support": 1,
+    "turn_support": 1,
+    "unsupported": 0,
+    "answerable_exact": 1
+  },
+  "operand": {
+    "n": 19,
+    "both_names": 3,
+    "both_dates": 1,
+    "unknown": 1,
+    "answer_mappable": 18,
+    "emitted": 1,
+    "correct": 2,
+    "session_support": 1,
+    "turn_support": 1,
+    "unsupported": 0,
+    "answerable_exact": 1
+  },
+  "dated": {
+    "n": 19,
+    "both_names": 3,
+    "both_dates": 1,
+    "unknown": 1,
+    "answer_mappable": 18,
+    "emitted": 1,
+    "correct": 2,
+    "session_support": 1,
+    "turn_support": 1,
+    "unsupported": 0,
+    "answerable_exact": 1
+  }
+}

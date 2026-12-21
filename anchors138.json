@@ -1,0 +1,3632 @@
+{
+  "rows": [
+    {
+      "id": "a11281a2",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 210,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_c69ee1f9_2",
+            0,
+            0
+          ],
+          [
+            "answer_c69ee1f9_1",
+            0,
+            0
+          ],
+          [
+            "bb2180e9_3",
+            5,
+            168
+          ],
+          [
+            "18bd780b_1",
+            2,
+            56
+          ]
+        ],
+        "dense": [
+          [
+            "answer_c69ee1f9_2",
+            1,
+            336
+          ],
+          [
+            "answer_c69ee1f9_1",
+            8,
+            0
+          ],
+          [
+            "bb2180e9_3",
+            1,
+            336
+          ],
+          [
+            "18bd780b_1",
+            2,
+            56
+          ]
+        ],
+        "role": [
+          [
+            "answer_c69ee1f9_2",
+            0,
+            0
+          ],
+          [
+            "answer_c69ee1f9_1",
+            0,
+            0
+          ],
+          [
+            "bb2180e9_3",
+            5,
+            168
+          ],
+          [
+            "18bd780b_1",
+            2,
+            56
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_c69ee1f9_2",
+            0,
+            0
+          ],
+          [
+            "answer_c69ee1f9_1",
+            0,
+            0
+          ],
+          [
+            "bb2180e9_3",
+            5,
+            168
+          ],
+          [
+            "18bd780b_1",
+            2,
+            56
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_c69ee1f9_2",
+            0,
+            0
+          ],
+          [
+            "answer_c69ee1f9_1",
+            0,
+            0
+          ],
+          [
+            "bb2180e9_3",
+            5,
+            168
+          ],
+          [
+            "18bd780b_1",
+            2,
+            56
+          ]
+        ]
+      }
+    },
+    {
+      "id": "0100672e",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 165,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_35c9798c_2",
+            4,
+            0
+          ],
+          [
+            "07313722_2",
+            4,
+            0
+          ],
+          [
+            "answer_35c9798c_1",
+            6,
+            0
+          ],
+          [
+            "a4b223a7_1",
+            10,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_35c9798c_2",
+            1,
+            336
+          ],
+          [
+            "07313722_2",
+            4,
+            0
+          ],
+          [
+            "answer_35c9798c_1",
+            0,
+            0
+          ],
+          [
+            "a4b223a7_1",
+            11,
+            168
+          ]
+        ],
+        "role": [
+          [
+            "answer_35c9798c_2",
+            4,
+            0
+          ],
+          [
+            "07313722_2",
+            4,
+            0
+          ],
+          [
+            "answer_35c9798c_1",
+            6,
+            0
+          ],
+          [
+            "a4b223a7_1",
+            10,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_35c9798c_2",
+            4,
+            0
+          ],
+          [
+            "07313722_2",
+            4,
+            0
+          ],
+          [
+            "answer_35c9798c_1",
+            6,
+            0
+          ],
+          [
+            "a4b223a7_1",
+            10,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_35c9798c_2",
+            4,
+            0
+          ],
+          [
+            "07313722_2",
+            4,
+            0
+          ],
+          [
+            "answer_35c9798c_1",
+            6,
+            0
+          ],
+          [
+            "a4b223a7_1",
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "77eafa52",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 108,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_33c251f0_2",
+            8,
+            0
+          ],
+          [
+            "answer_33c251f0_1",
+            10,
+            0
+          ],
+          [
+            "sharegpt_qEukY6n_14",
+            9,
+            0
+          ],
+          [
+            "sharegpt_FlvsHKg_4",
+            0,
+            672
+          ]
+        ],
+        "dense": [
+          [
+            "answer_33c251f0_2",
+            10,
+            0
+          ],
+          [
+            "answer_33c251f0_1",
+            11,
+            0
+          ],
+          [
+            "sharegpt_qEukY6n_14",
+            8,
+            0
+          ],
+          [
+            "sharegpt_FlvsHKg_4",
+            0,
+            56
+          ]
+        ],
+        "role": [
+          [
+            "answer_33c251f0_2",
+            8,
+            0
+          ],
+          [
+            "answer_33c251f0_1",
+            10,
+            0
+          ],
+          [
+            "sharegpt_qEukY6n_14",
+            9,
+            0
+          ],
+          [
+            "sharegpt_FlvsHKg_4",
+            0,
+            672
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_33c251f0_2",
+            8,
+            0
+          ],
+          [
+            "answer_33c251f0_1",
+            10,
+            0
+          ],
+          [
+            "sharegpt_qEukY6n_14",
+            9,
+            0
+          ],
+          [
+            "sharegpt_FlvsHKg_4",
+            0,
+            672
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_33c251f0_2",
+            8,
+            0
+          ],
+          [
+            "answer_33c251f0_1",
+            10,
+            0
+          ],
+          [
+            "sharegpt_qEukY6n_14",
+            9,
+            0
+          ],
+          [
+            "sharegpt_FlvsHKg_4",
+            0,
+            672
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3c15d39",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 133,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_05d808e6_2",
+            10,
+            0
+          ],
+          [
+            "answer_05d808e6_1",
+            0,
+            56
+          ],
+          [
+            "7bb01253",
+            11,
+            56
+          ],
+          [
+            "sharegpt_mmw2BKO_0",
+            1,
+            224
+          ]
+        ],
+        "dense": [
+          [
+            "answer_05d808e6_2",
+            10,
+            0
+          ],
+          [
+            "answer_05d808e6_1",
+            0,
+            56
+          ],
+          [
+            "7bb01253",
+            3,
+            224
+          ],
+          [
+            "sharegpt_mmw2BKO_0",
+            5,
+            56
+          ]
+        ],
+        "role": [
+          [
+            "answer_05d808e6_2",
+            10,
+            0
+          ],
+          [
+            "answer_05d808e6_1",
+            0,
+            56
+          ],
+          [
+            "7bb01253",
+            11,
+            56
+          ],
+          [
+            "sharegpt_mmw2BKO_0",
+            1,
+            224
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_05d808e6_2",
+            10,
+            0
+          ],
+          [
+            "answer_05d808e6_1",
+            10,
+            0
+          ],
+          [
+            "7bb01253",
+            11,
+            56
+          ],
+          [
+            "sharegpt_mmw2BKO_0",
+            1,
+            224
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_05d808e6_2",
+            10,
+            0
+          ],
+          [
+            "answer_05d808e6_1",
+            10,
+            0
+          ],
+          [
+            "7bb01253",
+            11,
+            56
+          ],
+          [
+            "sharegpt_mmw2BKO_0",
+            1,
+            224
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cc06de0d",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 155,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_4fb01417_1",
+            0,
+            0
+          ],
+          [
+            "answer_4fb01417_2",
+            10,
+            0
+          ],
+          [
+            "01551a39_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_104440",
+            5,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_4fb01417_1",
+            1,
+            168
+          ],
+          [
+            "answer_4fb01417_2",
+            10,
+            0
+          ],
+          [
+            "01551a39_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_104440",
+            4,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_4fb01417_1",
+            0,
+            0
+          ],
+          [
+            "answer_4fb01417_2",
+            10,
+            0
+          ],
+          [
+            "01551a39_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_104440",
+            5,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_4fb01417_1",
+            0,
+            0
+          ],
+          [
+            "answer_4fb01417_2",
+            10,
+            0
+          ],
+          [
+            "01551a39_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_104440",
+            5,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_4fb01417_1",
+            0,
+            0
+          ],
+          [
+            "answer_4fb01417_2",
+            10,
+            0
+          ],
+          [
+            "01551a39_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_104440",
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "73d42213",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 130,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_1881e7db_2",
+            5,
+            112
+          ],
+          [
+            "answer_1881e7db_1",
+            4,
+            0
+          ],
+          [
+            "sharegpt_ab6IEma_0",
+            5,
+            56
+          ],
+          [
+            "sharegpt_ndynIbS_0",
+            10,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_1881e7db_2",
+            2,
+            0
+          ],
+          [
+            "answer_1881e7db_1",
+            4,
+            0
+          ],
+          [
+            "sharegpt_ab6IEma_0",
+            0,
+            1120
+          ],
+          [
+            "sharegpt_ndynIbS_0",
+            19,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_1881e7db_2",
+            5,
+            112
+          ],
+          [
+            "answer_1881e7db_1",
+            4,
+            0
+          ],
+          [
+            "sharegpt_ab6IEma_0",
+            5,
+            56
+          ],
+          [
+            "sharegpt_ndynIbS_0",
+            10,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_1881e7db_2",
+            5,
+            112
+          ],
+          [
+            "answer_1881e7db_1",
+            4,
+            0
+          ],
+          [
+            "sharegpt_ab6IEma_0",
+            5,
+            56
+          ],
+          [
+            "sharegpt_ndynIbS_0",
+            10,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_1881e7db_2",
+            5,
+            112
+          ],
+          [
+            "answer_1881e7db_1",
+            4,
+            0
+          ],
+          [
+            "sharegpt_ab6IEma_0",
+            5,
+            56
+          ],
+          [
+            "sharegpt_ndynIbS_0",
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "d851d5ba",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 177,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_5cdf9bd2_1",
+            7,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_4",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_3",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_2",
+            6,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_5cdf9bd2_1",
+            7,
+            224
+          ],
+          [
+            "answer_5cdf9bd2_4",
+            5,
+            392
+          ],
+          [
+            "answer_5cdf9bd2_3",
+            11,
+            56
+          ],
+          [
+            "answer_5cdf9bd2_2",
+            7,
+            280
+          ]
+        ],
+        "role": [
+          [
+            "answer_5cdf9bd2_1",
+            7,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_4",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_3",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_2",
+            6,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_5cdf9bd2_1",
+            7,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_4",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_3",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_2",
+            6,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_5cdf9bd2_1",
+            7,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_4",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_3",
+            0,
+            0
+          ],
+          [
+            "answer_5cdf9bd2_2",
+            6,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c4a1ceb8",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": false,
+      "candidates": 177,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_56d02cab_3",
+            0,
+            0
+          ],
+          [
+            "ba9f938b_2",
+            2,
+            0
+          ],
+          [
+            "answer_56d02cab_1",
+            8,
+            0
+          ],
+          [
+            "answer_56d02cab_2",
+            6,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_56d02cab_3",
+            9,
+            56
+          ],
+          [
+            "ba9f938b_2",
+            9,
+            168
+          ],
+          [
+            "answer_56d02cab_1",
+            9,
+            224
+          ],
+          [
+            "answer_56d02cab_2",
+            5,
+            168
+          ]
+        ],
+        "role": [
+          [
+            "answer_56d02cab_3",
+            0,
+            0
+          ],
+          [
+            "ba9f938b_2",
+            2,
+            0
+          ],
+          [
+            "answer_56d02cab_1",
+            8,
+            0
+          ],
+          [
+            "answer_56d02cab_2",
+            6,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_56d02cab_3",
+            0,
+            0
+          ],
+          [
+            "ba9f938b_2",
+            2,
+            0
+          ],
+          [
+            "answer_56d02cab_1",
+            1,
+            0
+          ],
+          [
+            "answer_56d02cab_2",
+            6,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_56d02cab_3",
+            0,
+            0
+          ],
+          [
+            "ba9f938b_2",
+            2,
+            0
+          ],
+          [
+            "answer_56d02cab_1",
+            1,
+            0
+          ],
+          [
+            "answer_56d02cab_2",
+            6,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gpt4_731e37d7",
+      "group": "multi-session",
+      "oracle": false,
+      "fixed_ceiling": false,
+      "candidates": 130,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": false,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_826d51da_1",
+            0,
+            0
+          ],
+          [
+            "answer_826d51da_3",
+            4,
+            0
+          ],
+          [
+            "sharegpt_Yuw2LhQ_25",
+            10,
+            56
+          ],
+          [
+            "ultrachat_109542",
+            2,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_826d51da_1",
+            9,
+            0
+          ],
+          [
+            "answer_826d51da_3",
+            6,
+            0
+          ],
+          [
+            "sharegpt_Yuw2LhQ_25",
+            12,
+            280
+          ],
+          [
+            "ultrachat_109542",
+            2,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_826d51da_1",
+            0,
+            0
+          ],
+          [
+            "answer_826d51da_3",
+            4,
+            0
+          ],
+          [
+            "sharegpt_Yuw2LhQ_25",
+            10,
+            56
+          ],
+          [
+            "ultrachat_109542",
+            2,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_826d51da_1",
+            3,
+            224
+          ],
+          [
+            "answer_826d51da_3",
+            4,
+            0
+          ],
+          [
+            "sharegpt_Yuw2LhQ_25",
+            10,
+            56
+          ],
+          [
+            "ultrachat_109542",
+            2,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_826d51da_1",
+            3,
+            224
+          ],
+          [
+            "answer_826d51da_3",
+            4,
+            0
+          ],
+          [
+            "sharegpt_Yuw2LhQ_25",
+            10,
+            56
+          ],
+          [
+            "ultrachat_109542",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ef9cf60a",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 166,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_87e3a1cb_2",
+            7,
+            168
+          ],
+          [
+            "answer_87e3a1cb_1",
+            0,
+            0
+          ],
+          [
+            "7b88c38b_1",
+            11,
+            56
+          ],
+          [
+            "71027306_1",
+            5,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_87e3a1cb_2",
+            3,
+            336
+          ],
+          [
+            "answer_87e3a1cb_1",
+            1,
+            0
+          ],
+          [
+            "7b88c38b_1",
+            6,
+            0
+          ],
+          [
+            "71027306_1",
+            5,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_87e3a1cb_2",
+            7,
+            168
+          ],
+          [
+            "answer_87e3a1cb_1",
+            0,
+            0
+          ],
+          [
+            "7b88c38b_1",
+            11,
+            56
+          ],
+          [
+            "71027306_1",
+            5,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_87e3a1cb_2",
+            7,
+            168
+          ],
+          [
+            "answer_87e3a1cb_1",
+            0,
+            0
+          ],
+          [
+            "7b88c38b_1",
+            11,
+            56
+          ],
+          [
+            "71027306_1",
+            5,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_87e3a1cb_2",
+            7,
+            168
+          ],
+          [
+            "answer_87e3a1cb_1",
+            0,
+            0
+          ],
+          [
+            "7b88c38b_1",
+            11,
+            56
+          ],
+          [
+            "71027306_1",
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9ee3ecd6",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 174,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_66c23110_2",
+            5,
+            0
+          ],
+          [
+            "answer_66c23110_1",
+            0,
+            0
+          ],
+          [
+            "fa0fa74d_2",
+            4,
+            0
+          ],
+          [
+            "fd56c5bd_2",
+            5,
+            168
+          ]
+        ],
+        "dense": [
+          [
+            "answer_66c23110_2",
+            6,
+            0
+          ],
+          [
+            "answer_66c23110_1",
+            0,
+            0
+          ],
+          [
+            "fa0fa74d_2",
+            7,
+            392
+          ],
+          [
+            "fd56c5bd_2",
+            3,
+            112
+          ]
+        ],
+        "role": [
+          [
+            "answer_66c23110_2",
+            5,
+            0
+          ],
+          [
+            "answer_66c23110_1",
+            0,
+            0
+          ],
+          [
+            "fa0fa74d_2",
+            4,
+            0
+          ],
+          [
+            "fd56c5bd_2",
+            5,
+            168
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_66c23110_2",
+            5,
+            0
+          ],
+          [
+            "answer_66c23110_1",
+            1,
+            0
+          ],
+          [
+            "fa0fa74d_2",
+            4,
+            0
+          ],
+          [
+            "fd56c5bd_2",
+            5,
+            168
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_66c23110_2",
+            5,
+            0
+          ],
+          [
+            "answer_66c23110_1",
+            1,
+            0
+          ],
+          [
+            "fa0fa74d_2",
+            4,
+            0
+          ],
+          [
+            "fd56c5bd_2",
+            5,
+            168
+          ]
+        ]
+      }
+    },
+    {
+      "id": "09ba9854",
+      "group": "multi-session",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 154,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_96c743d0_1",
+            6,
+            0
+          ],
+          [
+            "answer_96c743d0_2",
+            4,
+            0
+          ],
+          [
+            "e760dc71_1",
+            6,
+            0
+          ],
+          [
+            "8682e696_2",
+            4,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_96c743d0_1",
+            6,
+            0
+          ],
+          [
+            "answer_96c743d0_2",
+            4,
+            0
+          ],
+          [
+            "e760dc71_1",
+            9,
+            56
+          ],
+          [
+            "8682e696_2",
+            10,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_96c743d0_1",
+            6,
+            0
+          ],
+          [
+            "answer_96c743d0_2",
+            4,
+            0
+          ],
+          [
+            "e760dc71_1",
+            6,
+            0
+          ],
+          [
+            "8682e696_2",
+            4,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_96c743d0_1",
+            6,
+            0
+          ],
+          [
+            "answer_96c743d0_2",
+            4,
+            0
+          ],
+          [
+            "e760dc71_1",
+            6,
+            0
+          ],
+          [
+            "8682e696_2",
+            4,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_96c743d0_1",
+            6,
+            0
+          ],
+          [
+            "answer_96c743d0_2",
+            4,
+            0
+          ],
+          [
+            "e760dc71_1",
+            6,
+            0
+          ],
+          [
+            "8682e696_2",
+            4,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c7dc5443",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 175,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_0cdbca92_2",
+            0,
+            0
+          ],
+          [
+            "answer_0cdbca92_1",
+            6,
+            0
+          ],
+          [
+            "sharegpt_6cz1Sq6_264",
+            0,
+            840
+          ],
+          [
+            "e6b6353d",
+            10,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_0cdbca92_2",
+            1,
+            112
+          ],
+          [
+            "answer_0cdbca92_1",
+            0,
+            0
+          ],
+          [
+            "sharegpt_6cz1Sq6_264",
+            0,
+            840
+          ],
+          [
+            "e6b6353d",
+            1,
+            336
+          ]
+        ],
+        "role": [
+          [
+            "answer_0cdbca92_2",
+            0,
+            0
+          ],
+          [
+            "answer_0cdbca92_1",
+            6,
+            0
+          ],
+          [
+            "sharegpt_6cz1Sq6_264",
+            0,
+            840
+          ],
+          [
+            "e6b6353d",
+            10,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_0cdbca92_2",
+            0,
+            0
+          ],
+          [
+            "answer_0cdbca92_1",
+            6,
+            0
+          ],
+          [
+            "sharegpt_6cz1Sq6_264",
+            0,
+            840
+          ],
+          [
+            "e6b6353d",
+            10,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_0cdbca92_2",
+            0,
+            0
+          ],
+          [
+            "answer_0cdbca92_1",
+            6,
+            0
+          ],
+          [
+            "sharegpt_6cz1Sq6_264",
+            0,
+            840
+          ],
+          [
+            "e6b6353d",
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "10e09553",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 169,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_67be2c38_2",
+            8,
+            0
+          ],
+          [
+            "answer_67be2c38_1",
+            2,
+            0
+          ],
+          [
+            "918c4788_1",
+            9,
+            112
+          ],
+          [
+            "8ed1f402",
+            1,
+            56
+          ]
+        ],
+        "dense": [
+          [
+            "answer_67be2c38_2",
+            3,
+            224
+          ],
+          [
+            "answer_67be2c38_1",
+            9,
+            0
+          ],
+          [
+            "918c4788_1",
+            4,
+            0
+          ],
+          [
+            "8ed1f402",
+            9,
+            112
+          ]
+        ],
+        "role": [
+          [
+            "answer_67be2c38_2",
+            8,
+            0
+          ],
+          [
+            "answer_67be2c38_1",
+            2,
+            0
+          ],
+          [
+            "918c4788_1",
+            9,
+            112
+          ],
+          [
+            "8ed1f402",
+            1,
+            56
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_67be2c38_2",
+            8,
+            0
+          ],
+          [
+            "answer_67be2c38_1",
+            2,
+            0
+          ],
+          [
+            "918c4788_1",
+            9,
+            112
+          ],
+          [
+            "8ed1f402",
+            1,
+            56
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_67be2c38_2",
+            8,
+            0
+          ],
+          [
+            "answer_67be2c38_1",
+            2,
+            0
+          ],
+          [
+            "918c4788_1",
+            9,
+            112
+          ],
+          [
+            "8ed1f402",
+            1,
+            56
+          ]
+        ]
+      }
+    },
+    {
+      "id": "6a1eabeb",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 197,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_a25d4a91_2",
+            10,
+            0
+          ],
+          [
+            "answer_a25d4a91_1",
+            4,
+            0
+          ],
+          [
+            "4aaf678f_3",
+            0,
+            0
+          ],
+          [
+            "9b3a7f2c_1",
+            5,
+            168
+          ]
+        ],
+        "dense": [
+          [
+            "answer_a25d4a91_2",
+            1,
+            0
+          ],
+          [
+            "answer_a25d4a91_1",
+            4,
+            0
+          ],
+          [
+            "4aaf678f_3",
+            1,
+            0
+          ],
+          [
+            "9b3a7f2c_1",
+            5,
+            168
+          ]
+        ],
+        "role": [
+          [
+            "answer_a25d4a91_2",
+            10,
+            0
+          ],
+          [
+            "answer_a25d4a91_1",
+            4,
+            0
+          ],
+          [
+            "4aaf678f_3",
+            0,
+            0
+          ],
+          [
+            "9b3a7f2c_1",
+            5,
+            168
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_a25d4a91_2",
+            10,
+            0
+          ],
+          [
+            "answer_a25d4a91_1",
+            4,
+            0
+          ],
+          [
+            "4aaf678f_3",
+            0,
+            0
+          ],
+          [
+            "9b3a7f2c_1",
+            5,
+            168
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_a25d4a91_2",
+            10,
+            0
+          ],
+          [
+            "answer_a25d4a91_1",
+            4,
+            0
+          ],
+          [
+            "4aaf678f_3",
+            0,
+            0
+          ],
+          [
+            "9b3a7f2c_1",
+            5,
+            168
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9bbe84a2",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 137,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_c6a0c6c2_2",
+            2,
+            0
+          ],
+          [
+            "answer_c6a0c6c2_1",
+            0,
+            0
+          ],
+          [
+            "e697b2dd_3",
+            7,
+            112
+          ],
+          [
+            "ultrachat_480170",
+            4,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_c6a0c6c2_2",
+            3,
+            280
+          ],
+          [
+            "answer_c6a0c6c2_1",
+            11,
+            280
+          ],
+          [
+            "e697b2dd_3",
+            7,
+            112
+          ],
+          [
+            "ultrachat_480170",
+            6,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_c6a0c6c2_2",
+            2,
+            0
+          ],
+          [
+            "answer_c6a0c6c2_1",
+            0,
+            0
+          ],
+          [
+            "e697b2dd_3",
+            0,
+            0
+          ],
+          [
+            "ultrachat_480170",
+            4,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_c6a0c6c2_2",
+            2,
+            0
+          ],
+          [
+            "answer_c6a0c6c2_1",
+            0,
+            0
+          ],
+          [
+            "e697b2dd_3",
+            7,
+            112
+          ],
+          [
+            "ultrachat_480170",
+            4,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_c6a0c6c2_2",
+            2,
+            0
+          ],
+          [
+            "answer_c6a0c6c2_1",
+            0,
+            0
+          ],
+          [
+            "e697b2dd_3",
+            7,
+            112
+          ],
+          [
+            "ultrachat_480170",
+            4,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "01493427",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 180,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_a7b44747_2",
+            6,
+            0
+          ],
+          [
+            "answer_a7b44747_1",
+            6,
+            0
+          ],
+          [
+            "d8e33f5c_1",
+            11,
+            168
+          ],
+          [
+            "ca896bdc_1",
+            0,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_a7b44747_2",
+            6,
+            0
+          ],
+          [
+            "answer_a7b44747_1",
+            8,
+            0
+          ],
+          [
+            "d8e33f5c_1",
+            11,
+            168
+          ],
+          [
+            "ca896bdc_1",
+            0,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_a7b44747_2",
+            6,
+            0
+          ],
+          [
+            "answer_a7b44747_1",
+            6,
+            0
+          ],
+          [
+            "d8e33f5c_1",
+            11,
+            168
+          ],
+          [
+            "ca896bdc_1",
+            0,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_a7b44747_2",
+            6,
+            0
+          ],
+          [
+            "answer_a7b44747_1",
+            6,
+            0
+          ],
+          [
+            "d8e33f5c_1",
+            11,
+            168
+          ],
+          [
+            "ca896bdc_1",
+            0,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_a7b44747_2",
+            6,
+            0
+          ],
+          [
+            "answer_a7b44747_1",
+            6,
+            0
+          ],
+          [
+            "d8e33f5c_1",
+            11,
+            168
+          ],
+          [
+            "ca896bdc_1",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "22d2cb42",
+      "group": "knowledge-update",
+      "oracle": false,
+      "fixed_ceiling": false,
+      "candidates": 161,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_bcce0b73_1",
+            8,
+            0
+          ],
+          [
+            "answer_bcce0b73_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_546429",
+            6,
+            0
+          ],
+          [
+            "d1e4ee27_1",
+            0,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_bcce0b73_1",
+            9,
+            168
+          ],
+          [
+            "answer_bcce0b73_2",
+            5,
+            56
+          ],
+          [
+            "ultrachat_546429",
+            13,
+            168
+          ],
+          [
+            "d1e4ee27_1",
+            1,
+            280
+          ]
+        ],
+        "role": [
+          [
+            "answer_bcce0b73_1",
+            8,
+            0
+          ],
+          [
+            "answer_bcce0b73_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_546429",
+            6,
+            0
+          ],
+          [
+            "d1e4ee27_1",
+            0,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_bcce0b73_1",
+            8,
+            0
+          ],
+          [
+            "answer_bcce0b73_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_546429",
+            6,
+            0
+          ],
+          [
+            "d1e4ee27_1",
+            0,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_bcce0b73_1",
+            8,
+            0
+          ],
+          [
+            "answer_bcce0b73_2",
+            4,
+            0
+          ],
+          [
+            "ultrachat_546429",
+            6,
+            0
+          ],
+          [
+            "d1e4ee27_1",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7401057b",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 197,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_94650bfa_1",
+            2,
+            0
+          ],
+          [
+            "answer_94650bfa_2",
+            0,
+            0
+          ],
+          [
+            "42e69993_1",
+            10,
+            0
+          ],
+          [
+            "307ada00",
+            2,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_94650bfa_1",
+            2,
+            0
+          ],
+          [
+            "answer_94650bfa_2",
+            5,
+            168
+          ],
+          [
+            "42e69993_1",
+            1,
+            336
+          ],
+          [
+            "307ada00",
+            1,
+            336
+          ]
+        ],
+        "role": [
+          [
+            "answer_94650bfa_1",
+            2,
+            0
+          ],
+          [
+            "answer_94650bfa_2",
+            0,
+            0
+          ],
+          [
+            "42e69993_1",
+            10,
+            0
+          ],
+          [
+            "307ada00",
+            2,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_94650bfa_1",
+            2,
+            0
+          ],
+          [
+            "answer_94650bfa_2",
+            0,
+            0
+          ],
+          [
+            "42e69993_1",
+            10,
+            0
+          ],
+          [
+            "307ada00",
+            2,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_94650bfa_1",
+            2,
+            0
+          ],
+          [
+            "answer_94650bfa_2",
+            0,
+            0
+          ],
+          [
+            "42e69993_1",
+            10,
+            0
+          ],
+          [
+            "307ada00",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "d7c942c3",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 117,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_eecb10d9_2",
+            4,
+            0
+          ],
+          [
+            "answer_eecb10d9_1",
+            8,
+            0
+          ],
+          [
+            "35955958_2",
+            7,
+            224
+          ],
+          [
+            "f0b803b0_2",
+            0,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_eecb10d9_2",
+            4,
+            0
+          ],
+          [
+            "answer_eecb10d9_1",
+            5,
+            280
+          ],
+          [
+            "35955958_2",
+            7,
+            168
+          ],
+          [
+            "f0b803b0_2",
+            10,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_eecb10d9_2",
+            4,
+            0
+          ],
+          [
+            "answer_eecb10d9_1",
+            8,
+            0
+          ],
+          [
+            "35955958_2",
+            7,
+            224
+          ],
+          [
+            "f0b803b0_2",
+            0,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_eecb10d9_2",
+            4,
+            0
+          ],
+          [
+            "answer_eecb10d9_1",
+            8,
+            0
+          ],
+          [
+            "35955958_2",
+            7,
+            224
+          ],
+          [
+            "f0b803b0_2",
+            0,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_eecb10d9_2",
+            4,
+            0
+          ],
+          [
+            "answer_eecb10d9_1",
+            8,
+            0
+          ],
+          [
+            "35955958_2",
+            7,
+            224
+          ],
+          [
+            "f0b803b0_2",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cc5ded98",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 137,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_a5b68517_2",
+            7,
+            0
+          ],
+          [
+            "answer_a5b68517_1",
+            1,
+            56
+          ],
+          [
+            "ultrachat_176513",
+            4,
+            0
+          ],
+          [
+            "sharegpt_CLjyR25_0",
+            8,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_a5b68517_2",
+            7,
+            0
+          ],
+          [
+            "answer_a5b68517_1",
+            1,
+            0
+          ],
+          [
+            "ultrachat_176513",
+            4,
+            0
+          ],
+          [
+            "sharegpt_CLjyR25_0",
+            9,
+            112
+          ]
+        ],
+        "role": [
+          [
+            "answer_a5b68517_2",
+            7,
+            0
+          ],
+          [
+            "answer_a5b68517_1",
+            4,
+            0
+          ],
+          [
+            "ultrachat_176513",
+            4,
+            0
+          ],
+          [
+            "sharegpt_CLjyR25_0",
+            8,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_a5b68517_2",
+            7,
+            0
+          ],
+          [
+            "answer_a5b68517_1",
+            4,
+            0
+          ],
+          [
+            "ultrachat_176513",
+            4,
+            0
+          ],
+          [
+            "sharegpt_CLjyR25_0",
+            8,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_a5b68517_2",
+            7,
+            0
+          ],
+          [
+            "answer_a5b68517_1",
+            4,
+            0
+          ],
+          [
+            "ultrachat_176513",
+            4,
+            0
+          ],
+          [
+            "sharegpt_CLjyR25_0",
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "07741c44",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 153,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": false,
+          "full_marked": false
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_7e9ad7b4_2",
+            2,
+            0
+          ],
+          [
+            "answer_7e9ad7b4_1",
+            4,
+            0
+          ],
+          [
+            "d1d6b55b_1",
+            6,
+            0
+          ],
+          [
+            "61fc1d85",
+            0,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_7e9ad7b4_2",
+            1,
+            280
+          ],
+          [
+            "answer_7e9ad7b4_1",
+            3,
+            112
+          ],
+          [
+            "d1d6b55b_1",
+            6,
+            0
+          ],
+          [
+            "61fc1d85",
+            3,
+            336
+          ]
+        ],
+        "role": [
+          [
+            "answer_7e9ad7b4_2",
+            2,
+            0
+          ],
+          [
+            "answer_7e9ad7b4_1",
+            4,
+            0
+          ],
+          [
+            "d1d6b55b_1",
+            6,
+            0
+          ],
+          [
+            "61fc1d85",
+            0,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_7e9ad7b4_2",
+            2,
+            0
+          ],
+          [
+            "answer_7e9ad7b4_1",
+            4,
+            0
+          ],
+          [
+            "d1d6b55b_1",
+            6,
+            0
+          ],
+          [
+            "61fc1d85",
+            0,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_7e9ad7b4_2",
+            2,
+            0
+          ],
+          [
+            "answer_7e9ad7b4_1",
+            4,
+            0
+          ],
+          [
+            "d1d6b55b_1",
+            6,
+            0
+          ],
+          [
+            "61fc1d85",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cf22b7bf",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 181,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_ae3a122b_2",
+            2,
+            0
+          ],
+          [
+            "answer_ae3a122b_1",
+            8,
+            56
+          ],
+          [
+            "36d5bbde_1",
+            1,
+            0
+          ],
+          [
+            "8064b6ca",
+            0,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_ae3a122b_2",
+            2,
+            0
+          ],
+          [
+            "answer_ae3a122b_1",
+            2,
+            112
+          ],
+          [
+            "36d5bbde_1",
+            11,
+            168
+          ],
+          [
+            "8064b6ca",
+            1,
+            280
+          ]
+        ],
+        "role": [
+          [
+            "answer_ae3a122b_2",
+            2,
+            0
+          ],
+          [
+            "answer_ae3a122b_1",
+            8,
+            56
+          ],
+          [
+            "36d5bbde_1",
+            1,
+            0
+          ],
+          [
+            "8064b6ca",
+            0,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_ae3a122b_2",
+            2,
+            0
+          ],
+          [
+            "answer_ae3a122b_1",
+            8,
+            56
+          ],
+          [
+            "36d5bbde_1",
+            1,
+            0
+          ],
+          [
+            "8064b6ca",
+            0,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_ae3a122b_2",
+            2,
+            0
+          ],
+          [
+            "answer_ae3a122b_1",
+            8,
+            56
+          ],
+          [
+            "36d5bbde_1",
+            1,
+            0
+          ],
+          [
+            "8064b6ca",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "4b24c848",
+      "group": "knowledge-update",
+      "oracle": true,
+      "fixed_ceiling": true,
+      "candidates": 156,
+      "scores": {
+        "lexical": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "dense": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": false
+        },
+        "role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        },
+        "anchors_role": {
+          "hit_session": true,
+          "full_session": true,
+          "hit_marked": true,
+          "full_marked": true
+        }
+      },
+      "refs": {
+        "lexical": [
+          [
+            "answer_2cec623b_2",
+            0,
+            0
+          ],
+          [
+            "answer_2cec623b_1",
+            4,
+            0
+          ],
+          [
+            "b0855671_2",
+            8,
+            0
+          ],
+          [
+            "1815d1b7",
+            10,
+            0
+          ]
+        ],
+        "dense": [
+          [
+            "answer_2cec623b_2",
+            0,
+            0
+          ],
+          [
+            "answer_2cec623b_1",
+            2,
+            0
+          ],
+          [
+            "b0855671_2",
+            6,
+            0
+          ],
+          [
+            "1815d1b7",
+            4,
+            0
+          ]
+        ],
+        "role": [
+          [
+            "answer_2cec623b_2",
+            0,
+            0
+          ],
+          [
+            "answer_2cec623b_1",
+            4,
+            0
+          ],
+          [
+            "b0855671_2",
+            8,
+            0
+          ],
+          [
+            "1815d1b7",
+            10,
+            0
+          ]
+        ],
+        "anchors": [
+          [
+            "answer_2cec623b_2",
+            0,
+            0
+          ],
+          [
+            "answer_2cec623b_1",
+            4,
+            0
+          ],
+          [
+            "b0855671_2",
+            8,
+            0
+          ],
+          [
+            "1815d1b7",
+            10,
+            0
+          ]
+        ],
+        "anchors_role": [
+          [
+            "answer_2cec623b_2",
+            0,
+            0
+          ],
+          [
+            "answer_2cec623b_1",
+            4,
+            0
+          ],
+          [
+            "b0855671_2",
+            8,
+            0
+          ],
+          [
+            "1815d1b7",
+            10,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "mean_ms": [
+    200.414,
+    5927.709
+  ]
+}

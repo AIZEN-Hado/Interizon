@@ -24,10 +24,8 @@ class Clarified(Journal):
             self.db.execute('INSERT INTO clarification VALUES(?,?,?,?)',(event,ref,offset,decision))
         return event
 
-    def view(self,actor,target,time,known,policy='linked'):
-        if policy not in ('linked','immediate','prior','original'):
-            raise ValueError('Unknown policy')
-        rows=self.db.execute("""WITH active AS (
+    def _evidence_rows(self,actor,target,time,known):
+        return self.db.execute("""WITH active AS (
             SELECT id,t FROM journal j WHERE j.actor=:actor AND j.t<=:time AND j.id<=:known
             AND NOT EXISTS (SELECT 1 FROM journal w WHERE w.retract=j.id AND w.t<=:time AND w.id<=:known)
             )
@@ -39,6 +37,11 @@ class Clarified(Journal):
             )
             WHERE m.target=:target ORDER BY a.t DESC,a.id DESC,m.lo DESC""",
             dict(actor=actor,target=target,time=time,known=known))
+
+    def view(self,actor,target,time,known,policy='linked'):
+        if policy not in ('linked','immediate','prior','original'):
+            raise ValueError('Unknown policy')
+        rows=self._evidence_rows(actor,target,time,known)
         pending=[]
         for event,offset,sign,kind,correction,decision in rows:
             if kind in ('quote','cancel'):

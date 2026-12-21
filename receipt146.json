@@ -1,0 +1,46 @@
+{
+  "1-False": {
+    "n": 1835,
+    "write_batch_us": 317.139,
+    "total_write_ms": 933.876,
+    "read_us": 9.735,
+    "bytes": 790528,
+    "reason": {
+      "resolved": 1491,
+      "unresolved_operand": 344
+    }
+  },
+  "1-True": {
+    "n": 1835,
+    "write_batch_us": 54.592,
+    "total_write_ms": 182.04,
+    "read_us": 6.911,
+    "bytes": 909312,
+    "reason": {
+      "resolved": 1491,
+      "unresolved_operand": 344
+    }
+  },
+  "32-False": {
+    "n": 58,
+    "write_batch_us": 7860.796,
+    "total_write_ms": 561.73,
+    "read_us": 32.424,
+    "bytes": 790528,
+    "reason": {
+      "resolved": 46,
+      "unresolved_operand": 12
+    }
+  },
+  "32-True": {
+    "n": 58,
+    "write_batch_us": 1353.782,
+    "total_write_ms": 196.229,
+    "read_us": 16.916,
+    "bytes": 909312,
+    "reason": {
+      "resolved": 46,
+      "unresolved_operand": 12
+    }
+  }
+}

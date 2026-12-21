@@ -1,0 +1,27 @@
+{
+  "oracle": {
+    "open_scope": 673,
+    "resolved": 465,
+    "conflicting_operand": 142,
+    "missing_operand": 553,
+    "conflicting_manifest": 111
+  },
+  "performance": {
+    "indexed": {
+      "events": 12000,
+      "queries": 3000,
+      "ms_write": 94.748,
+      "median_us": 73.371,
+      "bytes": 1032192,
+      "checksum": 28324973
+    },
+    "projected": {
+      "events": 12000,
+      "queries": 3000,
+      "ms_write": 234.13,
+      "median_us": 38.658,
+      "bytes": 1097728,
+      "checksum": 28324973
+    }
+  }
+}

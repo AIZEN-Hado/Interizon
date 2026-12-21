@@ -1,0 +1,89 @@
+{
+  "sparse": [
+    {
+      "probes": 160,
+      "digest": "55afb35a91d94313cbaac23d95a077efcd4daeda4c33322c0401c04dc9c6d90c",
+      "bytes": 405504,
+      "seconds": [
+        0.001321,
+        0.00132
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "6f071c929f06f70f8818cabb01f1c59754d7ae72703b53a5a383e2a1281553d2",
+      "bytes": 405504,
+      "seconds": [
+        0.001253,
+        0.001279
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "8a0e7cb0f22c139897c6aa72bc0a68b8abeae611eadf5eb636648cede2fe551a",
+      "bytes": 409600,
+      "seconds": [
+        0.001284,
+        0.001227
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "probes": 160,
+      "digest": "cd982f20621469186c5908e589a9d1fea0ab098b4d1c6733e5af5c69b06e8068",
+      "bytes": 401408,
+      "seconds": [
+        0.013376,
+        0.013278
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "10bbbdbb2377b7f6652e44237c784d28f351cd62efbfff8d6074da643191973c",
+      "bytes": 401408,
+      "seconds": [
+        0.012586,
+        0.012417
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "9c8924f218b47a526b0674318be613a539a0370356826701cd64bd774bfe294c",
+      "bytes": 401408,
+      "seconds": [
+        0.016421,
+        0.01655
+      ]
+    }
+  ],
+  "revised": [
+    {
+      "probes": 160,
+      "digest": "0b8737eaef53c4e194ae6cadfd843ab4646819c69c58646eaac3a8880bf20e30",
+      "bytes": 483328,
+      "seconds": [
+        0.076271,
+        0.078583
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "5bbfde1d9fb37a9bde29dbedf0f3c91831b65bc4f58e742af64eced1941bbc87",
+      "bytes": 479232,
+      "seconds": [
+        0.087543,
+        0.086125
+      ]
+    },
+    {
+      "probes": 160,
+      "digest": "3ad948cb98b5d34444317b387d4164a55c044cb23b797291aa87ab01ee0806ff",
+      "bytes": 479232,
+      "seconds": [
+        0.080204,
+        0.082268
+      ]
+    }
+  ]
+}

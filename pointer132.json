@@ -1,0 +1,128 @@
+{
+  "metrics": {
+    "json": {
+      "n": 6,
+      "decoded": 6,
+      "operation_ok": 2,
+      "width_ok": 4,
+      "exact": 0
+    },
+    "pointer": {
+      "n": 6,
+      "decoded": 6,
+      "operation_ok": 6,
+      "width_ok": 0,
+      "exact": 0
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "operation": "status",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": false,
+          "width_ok": false,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "index": 1,
+      "operation": "days",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": true,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "index": 2,
+      "operation": "delta",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": false,
+          "width_ok": true,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "index": 3,
+      "operation": "status",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": false,
+          "width_ok": false,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "index": 4,
+      "operation": "days",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": true,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "index": 5,
+      "operation": "delta",
+      "results": {
+        "json": {
+          "decoded": true,
+          "operation_ok": false,
+          "width_ok": true,
+          "exact": false
+        },
+        "pointer": {
+          "decoded": true,
+          "operation_ok": true,
+          "width_ok": false,
+          "exact": false
+        }
+      }
+    }
+  ]
+}

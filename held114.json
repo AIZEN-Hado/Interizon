@@ -1,0 +1,86 @@
+[
+  {"events":[
+    [1,"Mara likes cedar.",["pref","mara","cedar","yes"]],
+    [8,"Mara hates cedar.",["pref","mara","cedar","no"]],
+    [4,"Mara dislikes cedar.",["pref","mara","cedar","no"]],
+    [9,"Jules likes cedar.",["pref","jules","cedar","yes"]],
+    [11,"Withdraw report 2.",["retract","","",2]],
+    [12,"Mara told Jules to bring a cedar box.",["","","",null]]
+  ],"questions":[
+    ["update",["pref","mara","cedar",5,2],"yes",[1]],
+    ["update",["pref","mara","cedar",5,3],"no",[3]],
+    ["update",["pref","mara","cedar",9,4],"no",[2]],
+    ["update",["pref","mara","cedar",12,6],"no",[3,5]],
+    ["single",["pref","jules","cedar",12,6],"yes",[4]],
+    ["abstain",["pref","jules","cedar",8,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Lena gave compass to Tariq.",["give","lena","compass","tariq"]],
+    [2,"Tariq gave compass to Uma.",["give","tariq","compass","uma"]],
+    [3,"Uma gave compass to Bo.",["give","uma","compass","bo"]],
+    [3,"Tariq gave backpack to Bo.",["give","tariq","backpack","bo"]],
+    [7,"Lena gave map to Uma.",["give","lena","map","uma"]],
+    [5,"Uma wondered who had the compass.",["","","",null]],
+    [8,"Bo and Lena argued about the compass.",["","","",null]]
+  ],"questions":[
+    ["multi",["give","lena","compass",8,7],"bo",[1,2,3]],
+    ["multi",["give","lena","compass",8,2],"uma",[1,2]],
+    ["multi",["give","lena","compass",2,7],"uma",[1,2]],
+    ["single",["give","tariq","backpack",8,7],"bo",[4]],
+    ["abstain",["give","uma","map",8,7],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Dina likes tea.",["pref","dina","tea","yes"]],
+    [5,"Dina hates tea.",["pref","dina","tea","no"]],
+    [5,"Dina likes tea.",["pref","dina","tea","yes"]],
+    [6,"Mo said Dina hates tea.",["","","",null]],
+    [7,"Dina proposed that Mo likes tea.",["","","",null]],
+    [8,"Withdraw report 3.",["retract","","",3]]
+  ],"questions":[
+    ["update",["pref","dina","tea",5,2],"no",[2]],
+    ["update",["pref","dina","tea",5,3],"conflict",[2,3]],
+    ["update",["pref","dina","tea",9,6],"no",[2,6]],
+    ["abstain",["pref","mo","tea",9,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Niko can't stand olives.",["pref","niko","olives","no"]],
+    [5,"Olives are now Niko's favorite.",["pref","niko","olives","yes"]],
+    [6,"Elif likes olives.",["pref","elif","olives","yes"]],
+    [7,"Niko never told Elif what to put on the olives.",["","","",null]],
+    [8,"Elif hates olives.",["pref","elif","olives","no"]]
+  ],"questions":[
+    ["update",["pref","niko","olives",3,5],"no",[1]],
+    ["update",["pref","niko","olives",7,5],"yes",[2]],
+    ["update",["pref","elif","olives",8,5],"no",[5]],
+    ["single",["pref","elif","olives",6,5],"yes",[3]],
+    ["abstain",["pref","niko","tea",8,5],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Jo gave radio to Lin.",["give","jo","radio","lin"]],
+    [2,"Lin handed the radio to Val.",["give","lin","radio","val"]],
+    [3,"Val gave radio to Paz.",["give","val","radio","paz"]],
+    [4,"Paz described how Val had given someone a radio.",["","","",null]],
+    [5,"Val gave battery to Jo.",["give","val","battery","jo"]],
+    [6,"Lin gave camera to Paz.",["give","lin","camera","paz"]]
+  ],"questions":[
+    ["multi",["give","jo","radio",6,6],"paz",[1,2,3]],
+    ["multi",["give","jo","radio",2,6],"val",[1,2]],
+    ["multi",["give","lin","radio",6,6],"paz",[2,3]],
+    ["single",["give","val","battery",6,6],"jo",[5]],
+    ["abstain",["give","lin","battery",6,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Iris likes plum.",["pref","iris","plum","yes"]],
+    [3,"Iris dislikes plum.",["pref","iris","plum","no"]],
+    [4,"Iris likes pears.",["pref","iris","pears","yes"]],
+    [5,"Iris discussed plum desserts with Reed.",["","","",null]],
+    [6,"Iris told Reed the plum tasting is cancelled.",["","","",null]],
+    [7,"Iris reviewed the plum menu again.",["","","",null]],
+    [8,"Withdraw report 2.",["retract","","",2]]
+  ],"questions":[
+    ["update",["pref","iris","plum",8,6],"no",[2]],
+    ["update",["pref","iris","plum",8,7],"yes",[1,7]],
+    ["single",["pref","iris","pears",9,7],"yes",[3]],
+    ["abstain",["pref","reed","plum",9,7],"unknown",[]]
+  ]}
+]

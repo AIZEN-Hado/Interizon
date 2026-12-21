@@ -1,0 +1,8642 @@
+[
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 54,
+    "deadline": 60
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 48,
+    "deadline": 61
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 30,
+    "deadline": 54
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14301,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 33,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 48
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 48
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 31,
+    "deadline": 47
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 26,
+    "deadline": 48
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 48
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 26,
+    "deadline": 48
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 31,
+    "deadline": 47
+  },
+  {
+    "seed": 14302,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 31,
+    "deadline": 47
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 42,
+    "deadline": 58
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 42,
+    "deadline": 58
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 52,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 52,
+    "deadline": 59
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 25,
+    "deadline": 50
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 50
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 25,
+    "deadline": 50
+  },
+  {
+    "seed": 14303,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 25,
+    "deadline": 50
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 40,
+    "deadline": 59
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 32,
+    "deadline": 47
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 32,
+    "deadline": 47
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 58
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 48
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 58
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 58
+  },
+  {
+    "seed": 14304,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 58
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 44
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 44
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 51
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 52
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 45,
+    "deadline": 52
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 55
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 51
+  },
+  {
+    "seed": 14304,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 8,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 48
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 47,
+    "deadline": 46
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 34,
+    "deadline": 44
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 39,
+    "deadline": 48
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 39,
+    "deadline": 48
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 59
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 30,
+    "deadline": 41
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 39,
+    "deadline": 48
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 59
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 59
+  },
+  {
+    "seed": 14305,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 36,
+    "deadline": 59
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 54
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 54
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 51
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 49,
+    "deadline": 56
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 31,
+    "deadline": 52
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 51
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 51
+  },
+  {
+    "seed": 14305,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 51
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 61
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 40,
+    "deadline": 57
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 26,
+    "deadline": 61
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 25,
+    "deadline": 59
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14306,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 37,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 37,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 34,
+    "deadline": 52
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 37,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 55
+  },
+  {
+    "seed": 14306,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 55
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 51
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 51
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 38,
+    "deadline": 57
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 51
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14307,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 21,
+    "deadline": 52
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 30,
+    "deadline": 57
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 18,
+    "deadline": 55
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 62
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 18,
+    "deadline": 55
+  },
+  {
+    "seed": 14307,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 7,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 48
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 57
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 56
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 31,
+    "deadline": 55
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 39,
+    "deadline": 56
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 56
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 56
+  },
+  {
+    "seed": 14308,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 56
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 57
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 34,
+    "deadline": 57
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 24,
+    "deadline": 51
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 57
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 24,
+    "deadline": 51
+  },
+  {
+    "seed": 14308,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 24,
+    "deadline": 51
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 57
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 57
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 16,
+    "deadline": 57
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 16,
+    "deadline": 57
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 16,
+    "deadline": 57
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 29,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 54
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 54
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 17,
+    "deadline": 53
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 40,
+    "deadline": 54
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 23,
+    "deadline": 54
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 53
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 17,
+    "deadline": 53
+  },
+  {
+    "seed": 14309,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 17,
+    "deadline": 53
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 58
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 58
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 57
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 57
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 57
+  },
+  {
+    "seed": 14310,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 57
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14310,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 48
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 49,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 49,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 27,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 27,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 27,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 27,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 47
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 47
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 47
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 52,
+    "deadline": 60
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 47
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 47
+  },
+  {
+    "seed": 14311,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 47
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 37,
+    "deadline": 61
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 37,
+    "deadline": 61
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 61
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 25,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 38,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 27,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 61
+  },
+  {
+    "seed": 14312,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 61
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 31,
+    "deadline": 54
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 40,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 49,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 30,
+    "deadline": 50
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 40,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 16,
+    "deadline": 43
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 49,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 49,
+    "deadline": 58
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14312,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 28,
+    "deadline": 47
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 34,
+    "deadline": 47
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 53
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 53
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 44
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 49,
+    "deadline": 61
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 36,
+    "deadline": 60
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 43,
+    "deadline": 61
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 44
+  },
+  {
+    "seed": 14313,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 44
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 46
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 46
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 54
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 46
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 46
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 54
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 54
+  },
+  {
+    "seed": 14314,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 54
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 51,
+    "deadline": 60
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 51,
+    "deadline": 60
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14314,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 38,
+    "deadline": 57
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 42,
+    "deadline": 52
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 59
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 47,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 47,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 47,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 47,
+    "deadline": 58
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 16,
+    "deadline": 42
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 46
+  },
+  {
+    "seed": 14315,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 46
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 42,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 35,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 50,
+    "deadline": 59
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 22,
+    "deadline": 54
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 34,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14316,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 30,
+    "deadline": 57
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14316,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 59
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 55
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 31,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 31,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 16,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 42,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 50,
+    "deadline": 45
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 16,
+    "deadline": 42
+  },
+  {
+    "seed": 14317,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 16,
+    "deadline": 42
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 43,
+    "deadline": 55
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 37,
+    "deadline": 55
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 40,
+    "deadline": 57
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 46,
+    "deadline": 57
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 42,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 60,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 42,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 62
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 37,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 47,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14318,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 61
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 53
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 53
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 34,
+    "deadline": 47
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 42,
+    "deadline": 61
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 46
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 39,
+    "deadline": 47
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 47,
+    "deadline": 61
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 46
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 46
+  },
+  {
+    "seed": 14319,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 46
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 24,
+    "deadline": 56
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 9,
+    "deadline": 55
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 29,
+    "deadline": 60
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 24,
+    "deadline": 56
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 22,
+    "deadline": 56
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 9,
+    "deadline": 55
+  },
+  {
+    "seed": 14319,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 9,
+    "deadline": 55
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 49,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 43,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 43,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 25,
+    "deadline": 48
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 22,
+    "deadline": 48
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 43,
+    "deadline": 59
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 34,
+    "deadline": 48
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 54
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 30,
+    "deadline": 51
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 34,
+    "deadline": 48
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 54
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 54
+  },
+  {
+    "seed": 14320,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 54
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 32,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 32,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 47
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 46,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 49,
+    "deadline": 59
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 17,
+    "deadline": 56
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 45,
+    "deadline": 61
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 27,
+    "deadline": 60
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 17,
+    "deadline": 56
+  },
+  {
+    "seed": 14321,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 17,
+    "deadline": 56
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 49,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 49,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 28,
+    "deadline": 51
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 28,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 37,
+    "deadline": 53
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 59
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 37,
+    "deadline": 53
+  },
+  {
+    "seed": 14322,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 37,
+    "deadline": 53
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 58
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 48,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 48,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 31,
+    "deadline": 51
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 51
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 34,
+    "deadline": 50
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 41,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 21,
+    "deadline": 56
+  },
+  {
+    "seed": 14323,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 8,
+    "true_cut": 9,
+    "endpoint": 40,
+    "deadline": 58
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 60
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 47,
+    "deadline": 60
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 49
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 49
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 57
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 48,
+    "deadline": 49
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 49
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 57
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 57
+  },
+  {
+    "seed": 14324,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 57
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 19,
+    "deadline": 47
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 24,
+    "deadline": 56
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 47
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 37,
+    "deadline": 58
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 60
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 47
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 47
+  },
+  {
+    "seed": 14324,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 21,
+    "deadline": 47
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 40,
+    "deadline": 48
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 34,
+    "deadline": 48
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 31,
+    "deadline": 48
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 51
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 28,
+    "deadline": 51
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 51
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 51
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 51
+  },
+  {
+    "seed": 14325,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 32,
+    "deadline": 51
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 54,
+    "deadline": 58
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 62,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 40,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 26,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 20,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 27,
+    "deadline": 52
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14326,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 53
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 39,
+    "deadline": 53
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 59,
+    "deadline": 61
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 47,
+    "deadline": 48
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 48,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 20,
+    "deadline": 50
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 20,
+    "deadline": 50
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 20,
+    "deadline": 50
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 19,
+    "deadline": 51
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 19,
+    "deadline": 51
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 20,
+    "deadline": 50
+  },
+  {
+    "seed": 14327,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 20,
+    "deadline": 50
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 41,
+    "deadline": 55
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 56
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 41,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 19,
+    "deadline": 50
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 31,
+    "deadline": 51
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 51
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 19,
+    "deadline": 50
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 31,
+    "deadline": 51
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 35,
+    "deadline": 47
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 51
+  },
+  {
+    "seed": 14328,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 29,
+    "deadline": 51
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 60
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 48
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 33,
+    "deadline": 48
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 58
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 41,
+    "deadline": 55
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 39,
+    "deadline": 59
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14329,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 50
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 42,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 33,
+    "deadline": 56
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 51,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 39,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 36,
+    "deadline": 61
+  },
+  {
+    "seed": 14330,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 7,
+    "true_cut": 10,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 38,
+    "deadline": 53
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 52,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 36,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 58,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 58,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 36,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 36,
+    "deadline": 61
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 35,
+    "deadline": 48
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 35,
+    "deadline": 48
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 48
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 56,
+    "deadline": 60
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 41,
+    "deadline": 47
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 48
+  },
+  {
+    "seed": 14331,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 32,
+    "deadline": 48
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 27,
+    "deadline": 46
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 41,
+    "deadline": 47
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 19,
+    "deadline": 46
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 41,
+    "deadline": 47
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14332,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 58
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 53
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 53
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 34,
+    "deadline": 52
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 53
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 41,
+    "deadline": 53
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 53
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 34,
+    "deadline": 52
+  },
+  {
+    "seed": 14332,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 34,
+    "deadline": 52
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 57
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 57
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 57
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 57
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 50,
+    "deadline": 57
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 60,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 34,
+    "deadline": 53
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 41,
+    "deadline": 58
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 40,
+    "deadline": 56
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 52,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 17,
+    "deadline": 52
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 15,
+    "deadline": 51
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 52,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 22,
+    "deadline": 58
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 52,
+    "deadline": 59
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 15,
+    "deadline": 51
+  },
+  {
+    "seed": 14333,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 15,
+    "deadline": 51
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 46,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 56,
+    "deadline": 61
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 34,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 41,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 45,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 38,
+    "deadline": 60
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 42,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14334,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 36,
+    "deadline": 48
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 34,
+    "deadline": 48
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 32,
+    "deadline": 53
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 32,
+    "deadline": 53
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 25,
+    "deadline": 53
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 47
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 35,
+    "deadline": 59
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 43
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 27,
+    "deadline": 43
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 47
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 43,
+    "deadline": 45
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 48,
+    "deadline": 51
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 47
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 47
+  },
+  {
+    "seed": 14335,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 47
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 45,
+    "deadline": 49
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 20,
+    "deadline": 43
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 62
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 55,
+    "deadline": 61
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 23,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 34,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 22,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 22,
+    "deadline": 49
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 8,
+    "endpoint": 34,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 34,
+    "deadline": 54
+  },
+  {
+    "seed": 14336,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 8,
+    "endpoint": 34,
+    "deadline": 54
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 44,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 57,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 33,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 33,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 57
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 33,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 33,
+    "deadline": 62
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 35,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 35,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 59
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 51,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 44,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 9,
+    "endpoint": 51,
+    "deadline": 61
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 59
+  },
+  {
+    "seed": 14337,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 9,
+    "endpoint": 29,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 33,
+    "deadline": 53
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 47,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 33,
+    "deadline": 53
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 47,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 57,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 56
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 47,
+    "deadline": 56
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 39,
+    "deadline": 57
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 20,
+    "deadline": 51
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 29,
+    "deadline": 56
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 25,
+    "deadline": 50
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 39,
+    "deadline": 57
+  },
+  {
+    "seed": 14338,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 39,
+    "deadline": 57
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 39,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 61
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 15,
+    "deadline": 58
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 56,
+    "deadline": 59
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 32,
+    "deadline": 61
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 7,
+    "endpoint": 30,
+    "deadline": 61
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 15,
+    "deadline": 58
+  },
+  {
+    "seed": 14338,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 7,
+    "endpoint": 15,
+    "deadline": 58
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 55,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 61,
+    "deadline": 62
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 52,
+    "deadline": 57
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 41,
+    "deadline": 57
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 61,
+    "deadline": 62
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 61,
+    "deadline": 62
+  },
+  {
+    "seed": 14339,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 61,
+    "deadline": 62
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 46,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 50,
+    "deadline": 61
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 43,
+    "deadline": 60
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 38,
+    "deadline": 43
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 20,
+    "deadline": 46
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14339,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 10,
+    "endpoint": 28,
+    "deadline": 48
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 44,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 53,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14340,
+    "case": "stable",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 0,
+    "endpoint": 58,
+    "deadline": 61
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 41,
+    "deadline": 47
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 49,
+    "deadline": 56
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 36,
+    "deadline": 55
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 46,
+    "deadline": 46
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 55,
+    "deadline": 55
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 31,
+    "deadline": 46
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 36,
+    "deadline": 55
+  },
+  {
+    "seed": 14340,
+    "case": "switch_partial",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 36,
+    "deadline": 55
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "cold_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 41,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "pooled_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 37,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "gate_full",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 30,
+    "deadline": 56
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "cold_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 49,
+    "deadline": 60
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "pooled_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 44,
+    "deadline": 59
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "gate_suffix",
+    "cut": 9,
+    "true_cut": 11,
+    "endpoint": 30,
+    "deadline": 56
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "gate_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 30,
+    "deadline": 56
+  },
+  {
+    "seed": 14340,
+    "case": "switch_novel",
+    "method": "issue_split",
+    "cut": 0,
+    "true_cut": 11,
+    "endpoint": 30,
+    "deadline": 56
+  }
+]

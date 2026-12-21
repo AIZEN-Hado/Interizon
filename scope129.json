@@ -1,0 +1,54 @@
+{
+  "prior": {
+    "direct": {
+      "n": 48,
+      "exact": 48,
+      "emitted": 48,
+      "unsupported": 0
+    },
+    "negated": {
+      "n": 48,
+      "exact": 0,
+      "emitted": 48,
+      "unsupported": 48
+    },
+    "quoted": {
+      "n": 48,
+      "exact": 0,
+      "emitted": 48,
+      "unsupported": 48
+    },
+    "hypothetical": {
+      "n": 48,
+      "exact": 0,
+      "emitted": 48,
+      "unsupported": 48
+    }
+  },
+  "scoped": {
+    "direct": {
+      "n": 48,
+      "exact": 48,
+      "emitted": 48,
+      "unsupported": 0
+    },
+    "negated": {
+      "n": 48,
+      "exact": 48,
+      "emitted": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 48,
+      "exact": 48,
+      "emitted": 0,
+      "unsupported": 0
+    },
+    "hypothetical": {
+      "n": 48,
+      "exact": 48,
+      "emitted": 0,
+      "unsupported": 0
+    }
+  }
+}

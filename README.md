@@ -97,6 +97,12 @@ limitations. The original corpus must be obtained separately as
 described in [the conversation study](CONVERSATION.md).
 
 ## Research logs
+See [local instruction-model tests](INSTRUCTION_EVAL.md) for typed proposals, evidence checks and natural update failures.
+See [typed temporal and arithmetic reading](TEMPORAL_READER.md) for the source-cited results and coverage limits.
+See [independent LongMemEval results](INDEPENDENT_EVAL.md) for a pretrained CPU control and the remaining answer-level gap.
+See [answer-level evaluation](ANSWER_EVAL.md) for temporal and role contrasts, bounded transfer chains and the latest corpus audit.
+See [durable journal experiments](JOURNAL_POLICY.md) for replay, retrieval controls, and CPU storage and latency results.
+The [decision-policy follow-up](ROBUST_DECISION.md) tests equal false-write limits, calibration drift and withheld decisions.
 
 | Area | Where to start |
 |---|---|

@@ -1,0 +1,173 @@
+{
+  "adaptation": {
+    "scores": {
+      "bilateral": {
+        "n": 36,
+        "gold": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "abstain": 35
+      },
+      "bound": {
+        "n": 36,
+        "gold": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "abstain": 35
+      },
+      "span": {
+        "n": 36,
+        "gold": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "abstain": 35
+      },
+      "clause": {
+        "n": 36,
+        "gold": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "abstain": 33
+      }
+    },
+    "failures": {
+      "bilateral": [
+        [
+          1233,
+          null,
+          [
+            "how video games can really spark your imagination",
+            1
+          ]
+        ],
+        [
+          1234,
+          null,
+          [
+            "when you give me movie reccomendations",
+            1
+          ]
+        ]
+      ],
+      "bound": [
+        [
+          1233,
+          null,
+          [
+            "how video games can really spark your imagination",
+            1
+          ]
+        ],
+        [
+          1234,
+          null,
+          [
+            "when you give me movie reccomendations",
+            1
+          ]
+        ]
+      ],
+      "span": [
+        [
+          1233,
+          null,
+          [
+            "how video games can really spark your imagination",
+            1
+          ]
+        ],
+        [
+          1234,
+          null,
+          [
+            "when you give me movie reccomendations",
+            1
+          ]
+        ]
+      ],
+      "clause": []
+    }
+  },
+  "fresh": {
+    "scores": {
+      "bilateral": {
+        "n": 26,
+        "gold": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "abstain": 26
+      },
+      "bound": {
+        "n": 26,
+        "gold": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "abstain": 26
+      },
+      "span": {
+        "n": 26,
+        "gold": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "abstain": 26
+      },
+      "clause": {
+        "n": 26,
+        "gold": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "abstain": 26
+      }
+    },
+    "failures": {
+      "bilateral": [
+        [
+          1263,
+          null,
+          [
+            "skiing, snowboarding, and ice skating",
+            1
+          ]
+        ]
+      ],
+      "bound": [
+        [
+          1263,
+          null,
+          [
+            "skiing, snowboarding, and ice skating",
+            1
+          ]
+        ]
+      ],
+      "span": [
+        [
+          1263,
+          null,
+          [
+            "skiing, snowboarding, and ice skating",
+            1
+          ]
+        ]
+      ],
+      "clause": [
+        [
+          1263,
+          null,
+          [
+            "skiing, snowboarding, and ice skating",
+            1
+          ]
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "bm25_bounded": {
+    "direct": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "actor": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "future": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "conflict": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    },
+    "scope": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    }
+  },
+  "bm25_full_validator": {
+    "direct": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "actor": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "future": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 48,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "conflict": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    },
+    "scope": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    }
+  },
+  "dense_bounded": {
+    "direct": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 14,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "actor": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 13,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "future": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 15,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "conflict": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 39,
+      "correct_answer": 0,
+      "unsupported": 9,
+      "wrong_definite": 0,
+      "abstained": 39
+    },
+    "scope": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    }
+  },
+  "dense_full_validator": {
+    "direct": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 14,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "actor": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 13,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "future": {
+      "n": 48,
+      "answerable": 48,
+      "available": 48,
+      "top": 15,
+      "exact": 48,
+      "correct_answer": 48,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 0
+    },
+    "conflict": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    },
+    "scope": {
+      "n": 48,
+      "answerable": 0,
+      "available": 0,
+      "top": 0,
+      "exact": 48,
+      "correct_answer": 0,
+      "unsupported": 0,
+      "wrong_definite": 0,
+      "abstained": 48
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "260": {
+    "False": {
+      "median_seconds": 0.095429,
+      "median_rss_kib": 128068,
+      "median_bytes": 282624,
+      "measurements": [
+        {
+          "rows": {
+            "read": 140,
+            "irrelevant_evidence": 0,
+            "approvals": 211,
+            "true_candidate": 118,
+            "pre_true_write": 58,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 218,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "false_candidate": 142,
+            "journal_rows": 1570,
+            "integrity_ok": 1,
+            "bytes": 282624
+          },
+          "wall_s": 0.089436,
+          "rss_kib": 128192,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 145,
+            "irrelevant_evidence": 0,
+            "approvals": 214,
+            "false_candidate": 114,
+            "pre_true_write": 72,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 229,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "true_candidate": 146,
+            "journal_rows": 1587,
+            "integrity_ok": 1,
+            "bytes": 294912
+          },
+          "wall_s": 0.107355,
+          "rss_kib": 128064,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 136,
+            "irrelevant_evidence": 0,
+            "approvals": 204,
+            "false_candidate": 121,
+            "pre_true_write": 65,
+            "pre_wrong_write": 0,
+            "final_correct_definite": 217,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "true_candidate": 139,
+            "journal_rows": 1569,
+            "integrity_ok": 1,
+            "bytes": 282624
+          },
+          "wall_s": 0.095429,
+          "rss_kib": 128068,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        }
+      ]
+    },
+    "True": {
+      "median_seconds": 0.094702,
+      "median_rss_kib": 128188,
+      "median_bytes": 327680,
+      "measurements": [
+        {
+          "rows": {
+            "read": 140,
+            "irrelevant_evidence": 0,
+            "approvals": 211,
+            "true_candidate": 118,
+            "pre_true_write": 58,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 218,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "false_candidate": 142,
+            "journal_rows": 1570,
+            "integrity_ok": 1,
+            "bytes": 327680
+          },
+          "wall_s": 0.094702,
+          "rss_kib": 128204,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 145,
+            "irrelevant_evidence": 0,
+            "approvals": 214,
+            "false_candidate": 114,
+            "pre_true_write": 72,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 229,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "true_candidate": 146,
+            "journal_rows": 1587,
+            "integrity_ok": 1,
+            "bytes": 339968
+          },
+          "wall_s": 0.096142,
+          "rss_kib": 128188,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 136,
+            "irrelevant_evidence": 0,
+            "approvals": 204,
+            "false_candidate": 121,
+            "pre_true_write": 65,
+            "pre_wrong_write": 0,
+            "final_correct_definite": 217,
+            "final_wrong_definite": 0,
+            "historical_checks": 260,
+            "true_candidate": 139,
+            "journal_rows": 1569,
+            "integrity_ok": 1,
+            "bytes": 327680
+          },
+          "wall_s": 0.086242,
+          "rss_kib": 128184,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        }
+      ]
+    }
+  },
+  "1300": {
+    "False": {
+      "median_seconds": 0.648563,
+      "median_rss_kib": 129584,
+      "median_bytes": 1208320,
+      "measurements": [
+        {
+          "rows": {
+            "read": 731,
+            "irrelevant_evidence": 0,
+            "approvals": 1018,
+            "true_candidate": 672,
+            "pre_true_write": 359,
+            "pre_wrong_write": 2,
+            "final_correct_definite": 1098,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "false_candidate": 628,
+            "journal_rows": 7879,
+            "integrity_ok": 1,
+            "bytes": 1204224
+          },
+          "wall_s": 0.648563,
+          "rss_kib": 129608,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 741,
+            "irrelevant_evidence": 0,
+            "approvals": 1054,
+            "false_candidate": 589,
+            "pre_true_write": 351,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 1125,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "true_candidate": 711,
+            "journal_rows": 7906,
+            "integrity_ok": 1,
+            "bytes": 1208320
+          },
+          "wall_s": 0.680082,
+          "rss_kib": 129348,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 731,
+            "irrelevant_evidence": 0,
+            "approvals": 1046,
+            "false_candidate": 615,
+            "pre_true_write": 342,
+            "pre_wrong_write": 0,
+            "final_correct_definite": 1113,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "true_candidate": 685,
+            "journal_rows": 7888,
+            "integrity_ok": 1,
+            "bytes": 1208320
+          },
+          "wall_s": 0.616695,
+          "rss_kib": 129584,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX lookup (actor=?)"
+          ]
+        }
+      ]
+    },
+    "True": {
+      "median_seconds": 0.422922,
+      "median_rss_kib": 129864,
+      "median_bytes": 1413120,
+      "measurements": [
+        {
+          "rows": {
+            "read": 731,
+            "irrelevant_evidence": 0,
+            "approvals": 1018,
+            "true_candidate": 672,
+            "pre_true_write": 359,
+            "pre_wrong_write": 2,
+            "final_correct_definite": 1098,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "false_candidate": 628,
+            "journal_rows": 7879,
+            "integrity_ok": 1,
+            "bytes": 1409024
+          },
+          "wall_s": 0.422922,
+          "rss_kib": 129864,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 741,
+            "irrelevant_evidence": 0,
+            "approvals": 1054,
+            "false_candidate": 589,
+            "pre_true_write": 351,
+            "pre_wrong_write": 1,
+            "final_correct_definite": 1125,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "true_candidate": 711,
+            "journal_rows": 7906,
+            "integrity_ok": 1,
+            "bytes": 1413120
+          },
+          "wall_s": 0.405691,
+          "rss_kib": 129836,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        },
+        {
+          "rows": {
+            "read": 731,
+            "irrelevant_evidence": 0,
+            "approvals": 1046,
+            "false_candidate": 615,
+            "pre_true_write": 342,
+            "pre_wrong_write": 0,
+            "final_correct_definite": 1113,
+            "final_wrong_definite": 0,
+            "historical_checks": 1300,
+            "true_candidate": 685,
+            "journal_rows": 7888,
+            "integrity_ok": 1,
+            "bytes": 1413120
+          },
+          "wall_s": 0.428213,
+          "rss_kib": 129864,
+          "plan": [
+            "SEARCH journal USING COVERING INDEX actor_time (actor=? AND t<?)"
+          ]
+        }
+      ]
+    }
+  }
+}

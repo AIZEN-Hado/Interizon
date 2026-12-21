@@ -1,0 +1,9602 @@
+[
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 29,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 45,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 27,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14001,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14002,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 23,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 25,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 3,
+    "endpoint": 23,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14003,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 51,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14004,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 2,
+    "endpoint": 22,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 29,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14005,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 28,
+    "settled": 64,
+    "deadline": 45,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 27,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14006,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 15,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14007,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 24,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14008,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14009,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14010,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 23,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14011,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 33,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14012,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 31,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14013,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14014,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 16,
+    "settled": 64,
+    "deadline": 42,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14015,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 29,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14016,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 63,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 63,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 63,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14017,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 22,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14018,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 24,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14019,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 26,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 26,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14020,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 14,
+    "settled": 64,
+    "deadline": 42,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14021,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 2,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 3,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14022,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 26,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 24,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14023,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 41,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 33,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14024,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 51,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 30,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 51,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 33,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14025,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 62,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14026,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 2,
+    "endpoint": 26,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 61,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 23,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14027,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 25,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14028,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 29,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 3,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14029,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14030,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 46,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 27,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 28,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14031,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 23,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14032,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 39,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 22,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14033,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 56,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 25,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14034,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 43,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 55,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 28,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 28,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 43,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 28,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14035,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 49,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 62,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 24,
+    "settled": 64,
+    "deadline": 43,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 27,
+    "settled": 64,
+    "deadline": 52,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 36,
+    "settled": 64,
+    "deadline": 49,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14036,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 54,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 1,
+    "endpoint": 18,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 3,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14037,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 53,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 58,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 22,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 46,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14038,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 52,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 31,
+    "settled": 64,
+    "deadline": 53,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 3,
+    "endpoint": 32,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 48,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 35,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 60,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 4,
+    "endpoint": 34,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 2,
+    "endpoint": 25,
+    "settled": 64,
+    "deadline": 57,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 4,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 58,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14039,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 56,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "cold",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "recent",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 42,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "stable",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 54,
+    "settled": 64,
+    "deadline": 61,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "cold",
+    "exact_lags": 4,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 37,
+    "settled": 64,
+    "deadline": 47,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 50,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "episode",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "episode_edit",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "recurring",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 59,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "recent",
+    "exact_lags": 5,
+    "endpoint": 47,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 44,
+    "settled": 64,
+    "deadline": 59,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "episode",
+    "exact_lags": 4,
+    "endpoint": 38,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 48,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "partial",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 55,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "cold",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "recent",
+    "exact_lags": 4,
+    "endpoint": 45,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "pooled",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "episode",
+    "exact_lags": 3,
+    "endpoint": 40,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "episode_edit",
+    "exact_lags": 5,
+    "endpoint": 51,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  },
+  {
+    "seed": 14040,
+    "case": "unseen",
+    "method": "true_nominal",
+    "exact_lags": 6,
+    "endpoint": 57,
+    "settled": 64,
+    "deadline": 60,
+    "goal_settled": 63
+  }
+]

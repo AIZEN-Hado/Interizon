@@ -1,0 +1,586 @@
+{
+  "0": {
+    "calibration": [
+      1134,
+      59
+    ],
+    "stable": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 64,
+          "writes": 3859,
+          "cost": 0.79625,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 64,
+          "writes": 3859,
+          "cost": 0.79625,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.68370786,
+          "fpr": 0.00276575,
+          "recall": 0.52399646,
+          "reads": 0.57164131
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 60,
+          "writes": 13496,
+          "cost": 0.681229,
+          "reads": 27405
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.67483333,
+          "fpr": 0.00359712,
+          "recall": 0.56793478,
+          "reads": 0.60416667
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 84,
+          "writes": 14700,
+          "cost": 0.6717,
+          "reads": 29034
+        }
+      }
+    },
+    "shift": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 64,
+          "writes": 3859,
+          "cost": 0.79625,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 64,
+          "writes": 3859,
+          "cost": 0.79625,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.92009528,
+          "fpr": 0.01382875,
+          "recall": 0.38610266,
+          "reads": 0.57164131
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 329,
+          "writes": 9969,
+          "cost": 0.921642,
+          "reads": 27417
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22172,
+          "true": 25828,
+          "wrong": 64,
+          "writes": 3859,
+          "cost": 0.79625,
+          "reads": 0
+        }
+      }
+    }
+  },
+  "1": {
+    "calibration": [
+      1014,
+      158
+    ],
+    "stable": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 84,
+          "writes": 3845,
+          "cost": 0.794417,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 84,
+          "writes": 3845,
+          "cost": 0.794417,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.77963351,
+          "fpr": 0.00332989,
+          "recall": 0.2649124,
+          "reads": 0.28824624
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 73,
+          "writes": 6697,
+          "cost": 0.772208,
+          "reads": 13860
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.77703333,
+          "fpr": 0.00359712,
+          "recall": 0.2669915,
+          "reads": 0.28113027
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 74,
+          "writes": 6750,
+          "cost": 0.768583,
+          "reads": 13530
+        }
+      }
+    },
+    "shift": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 84,
+          "writes": 3845,
+          "cost": 0.794417,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 84,
+          "writes": 3845,
+          "cost": 0.794417,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.83860726,
+          "fpr": 0.00460714,
+          "recall": 0.2344825,
+          "reads": 0.28824624
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 95,
+          "writes": 5900,
+          "cost": 0.828904,
+          "reads": 13861
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22455,
+          "true": 25545,
+          "wrong": 84,
+          "writes": 3845,
+          "cost": 0.794417,
+          "reads": 0
+        }
+      }
+    }
+  },
+  "2": {
+    "calibration": [
+      778,
+      349
+    ],
+    "stable": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      }
+    },
+    "shift": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22268,
+          "true": 25732,
+          "wrong": 85,
+          "writes": 3842,
+          "cost": 0.800021,
+          "reads": 0
+        }
+      }
+    }
+  },
+  "3": {
+    "calibration": [
+      690,
+      473
+    ],
+    "stable": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      }
+    },
+    "shift": {
+      "baseline": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "pooled": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "calibrated": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      },
+      "oracle": {
+        "exact": {
+          "cost": 0.79916667,
+          "fpr": 0.00359712,
+          "recall": 0.15217391,
+          "reads": 0.0
+        },
+        "sample": {
+          "n": 48000,
+          "false": 22343,
+          "true": 25657,
+          "wrong": 84,
+          "writes": 3975,
+          "cost": 0.795854,
+          "reads": 0
+        }
+      }
+    }
+  }
+}

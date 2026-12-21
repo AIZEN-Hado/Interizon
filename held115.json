@@ -1,0 +1,58 @@
+[
+  {"events":[
+    [1,"Soraya can't bear fennel.",["pref","soraya","fennel","no"]],
+    [6,"Fennel is now Soraya's favourite.",["pref","soraya","fennel","yes"]],
+    [7,"Beck claimed Soraya loves fennel.",["","","",null]],
+    [4,"Soraya doesn't like fennel.",["pref","soraya","fennel","no"]],
+    [9,"Strike report 2.",["retract","","",2]],
+    [10,"Beck prefers fennel.",["pref","beck","fennel","yes"]]
+  ],"questions":[
+    ["update",["pref","soraya","fennel",8,3],"yes",[2]],
+    ["update",["pref","soraya","fennel",5,3],"no",[1]],
+    ["update",["pref","soraya","fennel",5,4],"no",[4]],
+    ["update",["pref","soraya","fennel",9,5],"no",[4,5]],
+    ["single",["pref","beck","fennel",10,6],"yes",[6]],
+    ["abstain",["pref","beck","fennel",9,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"The lantern was handed to Faye by Otis.",["give","otis","lantern","faye"]],
+    [3,"Faye lent lantern to Zed.",["give","faye","lantern","zed"]],
+    [8,"Zed passed the lantern to Pia.",["give","zed","lantern","pia"]],
+    [9,"Pia gave key to Otis.",["give","pia","key","otis"]],
+    [10,"If Pia gave lantern to Otis, she could not use it.",["","","",null]],
+    [11,"Zed mentioned the lantern to Otis.",["","","",null]]
+  ],"questions":[
+    ["multi",["give","otis","lantern",12,6],"pia",[1,2,3]],
+    ["multi",["give","otis","lantern",7,6],"zed",[1,2]],
+    ["multi",["give","otis","lantern",12,2],"zed",[1,2]],
+    ["single",["give","pia","key",12,6],"otis",[4]],
+    ["abstain",["give","pia","lantern",12,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Kenji detests peanut-sauce.",["pref","kenji","peanut-sauce","no"]],
+    [2,"Kenji loves peanut-sauce.",["pref","kenji","peanut-sauce","yes"]],
+    [2,"Kenji can't bear peanut-sauce.",["pref","kenji","peanut-sauce","no"]],
+    [4,"Withdraw report 2.",["retract","","",2]],
+    [5,"‘I like peanut-sauce,’ said Kenji to the waiter.",["pref","kenji","peanut-sauce","yes"]],
+    [6,"Tala did not say that she likes peanut-sauce.",["","","",null]]
+  ],"questions":[
+    ["update",["pref","kenji","peanut-sauce",1,6],"no",[1]],
+    ["update",["pref","kenji","peanut-sauce",2,6],"conflict",[2,3]],
+    ["update",["pref","kenji","peanut-sauce",4,6],"no",[3,4]],
+    ["update",["pref","kenji","peanut-sauce",6,6],"yes",[5]],
+    ["abstain",["pref","tala","peanut-sauce",7,6],"unknown",[]]
+  ]},
+  {"events":[
+    [1,"Eloise left coin with Bram.",["give","eloise","coin","bram"]],
+    [3,"The coin was passed to Suri by Bram.",["give","bram","coin","suri"]],
+    [5,"Suri put the coin in Theo's hand.",["give","suri","coin","theo"]],
+    [6,"Suri mentioned that Eloise gave coin to Bram.",["","","",null]],
+    [7,"Theo lent book to Suri.",["give","theo","book","suri"]]
+  ],"questions":[
+    ["multi",["give","eloise","coin",7,5],"theo",[1,2,3]],
+    ["multi",["give","eloise","coin",4,5],"suri",[1,2]],
+    ["multi",["give","bram","coin",7,5],"theo",[2,3]],
+    ["single",["give","theo","book",7,5],"suri",[5]],
+    ["abstain",["give","suri","book",7,5],"unknown",[]]
+  ]}
+]

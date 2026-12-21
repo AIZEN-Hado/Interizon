@@ -1,0 +1,27 @@
+{
+  "audited_priors": [
+    0.84,
+    0.9
+  ],
+  "baseline_cost": 0.79916667,
+  "metrics": {
+    "stable": {
+      "unlabelled_alarms": 8,
+      "labelled_alarms": 13,
+      "no_guard_cost": 0.68441656,
+      "audited_cost": 0.69691038,
+      "no_guard_fpr": 0.00272628,
+      "audited_fpr": 0.0027705,
+      "break_even_label_cost": 6.13537707
+    },
+    "hidden": {
+      "unlabelled_alarms": 8,
+      "labelled_alarms": 256,
+      "no_guard_cost": 0.99369848,
+      "audited_cost": 0.80583333,
+      "no_guard_fpr": 0.01908394,
+      "audited_fpr": 0.00359712,
+      "break_even_label_cost": -0.4
+    }
+  }
+}

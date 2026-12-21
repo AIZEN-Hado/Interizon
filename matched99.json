@@ -1,0 +1,748 @@
+{
+  "cutoffs": [
+    0.955,
+    0.9
+  ],
+  "limits": [
+    54,
+    40,
+    44,
+    35
+  ],
+  "test": {
+    "(0.92, 0.09)": [
+      [
+        {
+          "reads": 0,
+          "wrong": 55,
+          "writes": 1898,
+          "true": 12857,
+          "false": 11143,
+          "cost": 0.803083,
+          "recall": 0.147624
+        },
+        {
+          "reads": 0,
+          "wrong": 55,
+          "writes": 1898,
+          "true": 12857,
+          "false": 11143,
+          "cost": 0.803083,
+          "recall": 0.147624
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 1991,
+          "true": 12871,
+          "false": 11129,
+          "cost": 0.800542,
+          "recall": 0.154689
+        },
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 1991,
+          "true": 12871,
+          "false": 11129,
+          "cost": 0.800542,
+          "recall": 0.154689
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 34,
+          "writes": 1950,
+          "true": 12971,
+          "false": 11029,
+          "cost": 0.802083,
+          "recall": 0.150335
+        },
+        {
+          "reads": 0,
+          "wrong": 34,
+          "writes": 1950,
+          "true": 12971,
+          "false": 11029,
+          "cost": 0.802083,
+          "recall": 0.150335
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 53,
+          "writes": 1924,
+          "true": 12729,
+          "false": 11271,
+          "cost": 0.809583,
+          "recall": 0.151151
+        },
+        {
+          "reads": 0,
+          "wrong": 53,
+          "writes": 1924,
+          "true": 12729,
+          "false": 11271,
+          "cost": 0.809583,
+          "recall": 0.151151
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1975,
+          "true": 12976,
+          "false": 11024,
+          "cost": 0.800958,
+          "recall": 0.152204
+        },
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1975,
+          "true": 12976,
+          "false": 11024,
+          "cost": 0.800958,
+          "recall": 0.152204
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1890,
+          "true": 12650,
+          "false": 11350,
+          "cost": 0.808542,
+          "recall": 0.149407
+        },
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1890,
+          "true": 12650,
+          "false": 11350,
+          "cost": 0.808542,
+          "recall": 0.149407
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 33,
+          "writes": 2035,
+          "true": 12908,
+          "false": 11092,
+          "cost": 0.793292,
+          "recall": 0.157654
+        },
+        {
+          "reads": 0,
+          "wrong": 33,
+          "writes": 2035,
+          "true": 12908,
+          "false": 11092,
+          "cost": 0.793292,
+          "recall": 0.157654
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1958,
+          "true": 12960,
+          "false": 11040,
+          "cost": 0.804542,
+          "recall": 0.15108
+        },
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1958,
+          "true": 12960,
+          "false": 11040,
+          "cost": 0.804542,
+          "recall": 0.15108
+        }
+      ]
+    ],
+    "(0.82, 0.18)": [
+      [
+        {
+          "reads": 0,
+          "wrong": 40,
+          "writes": 1985,
+          "true": 12888,
+          "false": 11112,
+          "cost": 0.793917,
+          "recall": 0.154019
+        },
+        {
+          "reads": 0,
+          "wrong": 40,
+          "writes": 1985,
+          "true": 12888,
+          "false": 11112,
+          "cost": 0.793917,
+          "recall": 0.154019
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1955,
+          "true": 12892,
+          "false": 11108,
+          "cost": 0.800583,
+          "recall": 0.151644
+        },
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1955,
+          "true": 12892,
+          "false": 11108,
+          "cost": 0.800583,
+          "recall": 0.151644
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 37,
+          "writes": 1990,
+          "true": 12728,
+          "false": 11272,
+          "cost": 0.793667,
+          "recall": 0.156348
+        },
+        {
+          "reads": 0,
+          "wrong": 37,
+          "writes": 1990,
+          "true": 12728,
+          "false": 11272,
+          "cost": 0.793667,
+          "recall": 0.156348
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 2026,
+          "true": 12917,
+          "false": 11083,
+          "cost": 0.800042,
+          "recall": 0.156848
+        },
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 2026,
+          "true": 12917,
+          "false": 11083,
+          "cost": 0.800042,
+          "recall": 0.156848
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 44,
+          "writes": 1959,
+          "true": 12944,
+          "false": 11056,
+          "cost": 0.794208,
+          "recall": 0.151344
+        },
+        {
+          "reads": 0,
+          "wrong": 44,
+          "writes": 1959,
+          "true": 12944,
+          "false": 11056,
+          "cost": 0.794208,
+          "recall": 0.151344
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 33,
+          "writes": 1955,
+          "true": 12976,
+          "false": 11024,
+          "cost": 0.798208,
+          "recall": 0.150663
+        },
+        {
+          "reads": 0,
+          "wrong": 33,
+          "writes": 1955,
+          "true": 12976,
+          "false": 11024,
+          "cost": 0.798208,
+          "recall": 0.150663
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 38,
+          "writes": 1950,
+          "true": 12961,
+          "false": 11039,
+          "cost": 0.803625,
+          "recall": 0.150451
+        },
+        {
+          "reads": 0,
+          "wrong": 38,
+          "writes": 1950,
+          "true": 12961,
+          "false": 11039,
+          "cost": 0.803625,
+          "recall": 0.150451
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 44,
+          "writes": 1937,
+          "true": 12704,
+          "false": 11296,
+          "cost": 0.798958,
+          "recall": 0.152472
+        },
+        {
+          "reads": 0,
+          "wrong": 44,
+          "writes": 1937,
+          "true": 12704,
+          "false": 11296,
+          "cost": 0.798958,
+          "recall": 0.152472
+        }
+      ]
+    ],
+    "(0.7, 0.25)": [
+      [
+        {
+          "reads": 0,
+          "wrong": 41,
+          "writes": 1959,
+          "true": 12807,
+          "false": 11193,
+          "cost": 0.803875,
+          "recall": 0.152963
+        },
+        {
+          "reads": 0,
+          "wrong": 41,
+          "writes": 1959,
+          "true": 12807,
+          "false": 11193,
+          "cost": 0.803875,
+          "recall": 0.152963
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1958,
+          "true": 12807,
+          "false": 11193,
+          "cost": 0.789792,
+          "recall": 0.152885
+        },
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1958,
+          "true": 12807,
+          "false": 11193,
+          "cost": 0.789792,
+          "recall": 0.152885
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1990,
+          "true": 12942,
+          "false": 11058,
+          "cost": 0.798792,
+          "recall": 0.153763
+        },
+        {
+          "reads": 0,
+          "wrong": 43,
+          "writes": 1990,
+          "true": 12942,
+          "false": 11058,
+          "cost": 0.798792,
+          "recall": 0.153763
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1948,
+          "true": 12788,
+          "false": 11212,
+          "cost": 0.808625,
+          "recall": 0.15233
+        },
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1948,
+          "true": 12788,
+          "false": 11212,
+          "cost": 0.808625,
+          "recall": 0.15233
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 41,
+          "writes": 1911,
+          "true": 12827,
+          "false": 11173,
+          "cost": 0.799208,
+          "recall": 0.148983
+        },
+        {
+          "reads": 0,
+          "wrong": 41,
+          "writes": 1911,
+          "true": 12827,
+          "false": 11173,
+          "cost": 0.799208,
+          "recall": 0.148983
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 42,
+          "writes": 1948,
+          "true": 12835,
+          "false": 11165,
+          "cost": 0.807833,
+          "recall": 0.151772
+        },
+        {
+          "reads": 0,
+          "wrong": 42,
+          "writes": 1948,
+          "true": 12835,
+          "false": 11165,
+          "cost": 0.807833,
+          "recall": 0.151772
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 38,
+          "writes": 1974,
+          "true": 12844,
+          "false": 11156,
+          "cost": 0.8,
+          "recall": 0.15369
+        },
+        {
+          "reads": 0,
+          "wrong": 38,
+          "writes": 1974,
+          "true": 12844,
+          "false": 11156,
+          "cost": 0.8,
+          "recall": 0.15369
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 36,
+          "writes": 1996,
+          "true": 12959,
+          "false": 11041,
+          "cost": 0.805042,
+          "recall": 0.154024
+        },
+        {
+          "reads": 0,
+          "wrong": 36,
+          "writes": 1996,
+          "true": 12959,
+          "false": 11041,
+          "cost": 0.805042,
+          "recall": 0.154024
+        }
+      ]
+    ],
+    "(0.61, 0.36)": [
+      [
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1944,
+          "true": 12978,
+          "false": 11022,
+          "cost": 0.805958,
+          "recall": 0.149792
+        },
+        {
+          "reads": 0,
+          "wrong": 47,
+          "writes": 1944,
+          "true": 12978,
+          "false": 11022,
+          "cost": 0.805958,
+          "recall": 0.149792
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1996,
+          "true": 13026,
+          "false": 10974,
+          "cost": 0.793125,
+          "recall": 0.153232
+        },
+        {
+          "reads": 0,
+          "wrong": 31,
+          "writes": 1996,
+          "true": 13026,
+          "false": 10974,
+          "cost": 0.793125,
+          "recall": 0.153232
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 50,
+          "writes": 2018,
+          "true": 12911,
+          "false": 11089,
+          "cost": 0.799583,
+          "recall": 0.156301
+        },
+        {
+          "reads": 0,
+          "wrong": 50,
+          "writes": 2018,
+          "true": 12911,
+          "false": 11089,
+          "cost": 0.799583,
+          "recall": 0.156301
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 46,
+          "writes": 1926,
+          "true": 12677,
+          "false": 11323,
+          "cost": 0.791917,
+          "recall": 0.151929
+        },
+        {
+          "reads": 0,
+          "wrong": 46,
+          "writes": 1926,
+          "true": 12677,
+          "false": 11323,
+          "cost": 0.791917,
+          "recall": 0.151929
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 42,
+          "writes": 1973,
+          "true": 12867,
+          "false": 11133,
+          "cost": 0.79175,
+          "recall": 0.153338
+        },
+        {
+          "reads": 0,
+          "wrong": 42,
+          "writes": 1973,
+          "true": 12867,
+          "false": 11133,
+          "cost": 0.79175,
+          "recall": 0.153338
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 1895,
+          "true": 12937,
+          "false": 11063,
+          "cost": 0.804167,
+          "recall": 0.146479
+        },
+        {
+          "reads": 0,
+          "wrong": 45,
+          "writes": 1895,
+          "true": 12937,
+          "false": 11063,
+          "cost": 0.804167,
+          "recall": 0.146479
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 40,
+          "writes": 1952,
+          "true": 12767,
+          "false": 11233,
+          "cost": 0.799042,
+          "recall": 0.152894
+        },
+        {
+          "reads": 0,
+          "wrong": 40,
+          "writes": 1952,
+          "true": 12767,
+          "false": 11233,
+          "cost": 0.799042,
+          "recall": 0.152894
+        }
+      ],
+      [
+        {
+          "reads": 0,
+          "wrong": 46,
+          "writes": 1973,
+          "true": 12825,
+          "false": 11175,
+          "cost": 0.805458,
+          "recall": 0.15384
+        },
+        {
+          "reads": 0,
+          "wrong": 46,
+          "writes": 1973,
+          "true": 12825,
+          "false": 11175,
+          "cost": 0.805458,
+          "recall": 0.15384
+        }
+      ]
+    ]
+  },
+  "policy": {
+    "0.03": [
+      false,
+      [
+        "keep",
+        "keep"
+      ]
+    ],
+    "0.08": [
+      false,
+      [
+        "keep",
+        "keep"
+      ]
+    ],
+    "0.16": [
+      false,
+      [
+        "keep",
+        "keep"
+      ]
+    ],
+    "0.28": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.4": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.5": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.6": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.72": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.84": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.9": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.95": [
+      false,
+      [
+        "defer",
+        "defer"
+      ]
+    ],
+    "0.98": [
+      false,
+      [
+        "commit",
+        "commit"
+      ]
+    ]
+  }
+}
