@@ -1,0 +1,10 @@
+{"condition": "standard", "paired": false, "total": 1080, "mode_vote": 457, "signed": 943, "accepted": 372, "errors": 2, "masked": 5}
+{"condition": "standard", "paired": true, "total": 1080, "mode_vote": 438, "signed": 890, "accepted": 352, "errors": 2, "masked": 10}
+{"condition": "inverted", "paired": false, "total": 1080, "mode_vote": 457, "signed": 943, "accepted": 372, "errors": 2, "masked": 5}
+{"condition": "inverted", "paired": true, "total": 1080, "mode_vote": 438, "signed": 890, "accepted": 352, "errors": 2, "masked": 10}
+{"condition": "noisy", "paired": false, "total": 1080, "mode_vote": 269, "signed": 478, "accepted": 156, "errors": 2, "masked": 54}
+{"condition": "noisy", "paired": true, "total": 1080, "mode_vote": 192, "signed": 277, "accepted": 64, "errors": 1, "masked": 76}
+{"condition": "stale", "paired": false, "total": 1080, "mode_vote": 59, "signed": 32, "accepted": 367, "errors": 366, "masked": 5}
+{"condition": "stale", "paired": true, "total": 1080, "mode_vote": 150, "signed": 169, "accepted": 0, "errors": 0, "masked": 90}
+{"condition": "transient", "paired": false, "total": 1080, "mode_vote": 59, "signed": 32, "accepted": 367, "errors": 366, "masked": 5}
+{"condition": "transient", "paired": true, "total": 1080, "mode_vote": 62, "signed": 33, "accepted": 348, "errors": 347, "masked": 10}

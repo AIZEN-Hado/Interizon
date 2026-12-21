@@ -1,0 +1,50 @@
+{
+  "live": {
+    "typed65": {
+      "new_hit": 4,
+      "new_C": 6,
+      "new_wrong": 2,
+      "old_hit": 4,
+      "old_C": 6,
+      "old_wrong": 2
+    },
+    "word65": {
+      "new_C": 10,
+      "new_wrong": 2,
+      "old_C": 4,
+      "old_hit": 6,
+      "old_wrong": 2
+    },
+    "word50": {
+      "new_hit": 8,
+      "new_wrong": 4,
+      "old_wrong": 6,
+      "old_hit": 6
+    },
+    "bilateral": {
+      "new_wrong": 12,
+      "old_hit": 12
+    },
+    "intersect": {
+      "new_wrong": 12,
+      "old_hit": 12
+    }
+  },
+  "withdrawn": {
+    "typed65": {
+      "old_hit": 24
+    },
+    "word65": {
+      "old_hit": 24
+    },
+    "word50": {
+      "old_hit": 24
+    },
+    "bilateral": {
+      "old_hit": 24
+    },
+    "intersect": {
+      "old_hit": 24
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"adjacent": [{"hit": 6, "wrong": 2}, {"hit": 4, "wrong": 4}, {"hit": 6, "wrong": 2}, {"wrong": 6, "hit": 2}], "roster": [{"hit": 6, "wrong": 2}, {"hit": 6, "wrong": 2}, {"hit": 6, "wrong": 2}, {"wrong": 4, "hit": 4}], "filtered": [{"hit": 6, "wrong": 2}, {"hit": 8}, {"hit": 4, "wrong": 4}, {"hit": 6, "wrong": 2}]}

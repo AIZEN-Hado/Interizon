@@ -1,0 +1,86 @@
+[
+  {
+    "noise": 0,
+    "flat_bytes": 76800,
+    "fixed": {
+      "bytes": 77100,
+      "estimate_ms": 2.003
+    },
+    "random": {
+      "bytes": 81196,
+      "estimate_ms": 2.544
+    },
+    "oracle": {
+      "bytes": 7616,
+      "estimate_ms": 1.392
+    },
+    "learned": {
+      "bytes": 7567,
+      "estimate_ms": 2.877
+    },
+    "fit_seconds": 0.2347
+  },
+  {
+    "noise": 0.01,
+    "flat_bytes": 76800,
+    "fixed": {
+      "bytes": 77100,
+      "estimate_ms": 1.604
+    },
+    "random": {
+      "bytes": 81196,
+      "estimate_ms": 1.634
+    },
+    "oracle": {
+      "bytes": 15849,
+      "estimate_ms": 0.845
+    },
+    "learned": {
+      "bytes": 15822,
+      "estimate_ms": 0.847
+    },
+    "fit_seconds": 0.1718
+  },
+  {
+    "noise": 0.1,
+    "flat_bytes": 76800,
+    "fixed": {
+      "bytes": 77100,
+      "estimate_ms": 3.67
+    },
+    "random": {
+      "bytes": 81196,
+      "estimate_ms": 2.622
+    },
+    "oracle": {
+      "bytes": 59722,
+      "estimate_ms": 2.913
+    },
+    "learned": {
+      "bytes": 59750,
+      "estimate_ms": 3.211
+    },
+    "fit_seconds": 0.2013
+  },
+  {
+    "noise": 0.5,
+    "flat_bytes": 76800,
+    "fixed": {
+      "bytes": 77100,
+      "estimate_ms": 3.587
+    },
+    "random": {
+      "bytes": 81196,
+      "estimate_ms": 2.354
+    },
+    "oracle": {
+      "bytes": 81196,
+      "estimate_ms": 2.265
+    },
+    "learned": {
+      "bytes": 81196,
+      "estimate_ms": 1.865
+    },
+    "fit_seconds": 0.229
+  }
+]

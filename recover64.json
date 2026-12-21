@@ -1,0 +1,234 @@
+{
+  "online": {
+    "typed65": {
+      "new_hit": 15,
+      "new_wrong": 8,
+      "old_hit": 18,
+      "old_C": 22,
+      "new_C": 9
+    },
+    "typed65_supplied": {
+      "new_hit": 14,
+      "new_C": 18,
+      "old_hit": 14,
+      "old_C": 26
+    },
+    "word65": {
+      "new_hit": 11,
+      "new_wrong": 10,
+      "old_C": 12,
+      "old_hit": 28,
+      "new_C": 11
+    },
+    "word65_supplied": {
+      "new_hit": 11,
+      "new_C": 19,
+      "old_C": 16,
+      "old_hit": 24,
+      "new_wrong": 2
+    },
+    "word50": {
+      "new_hit": 22,
+      "new_wrong": 10,
+      "old_wrong": 5,
+      "old_hit": 35
+    },
+    "word50_supplied": {
+      "new_hit": 30,
+      "old_wrong": 6,
+      "old_hit": 34,
+      "new_wrong": 2
+    },
+    "table": {
+      "new_hit": 9,
+      "new_wrong": 8,
+      "old_C": 33,
+      "old_hit": 7,
+      "new_C": 15
+    },
+    "typed65_recovered": {
+      "new_hit": 15,
+      "new_C": 17,
+      "old_hit": 14,
+      "old_C": 26
+    },
+    "word65_recovered": {
+      "new_hit": 12,
+      "new_C": 18,
+      "old_C": 16,
+      "old_hit": 24,
+      "new_wrong": 2
+    },
+    "word50_recovered": {
+      "new_hit": 30,
+      "old_wrong": 6,
+      "old_hit": 34,
+      "new_wrong": 2
+    },
+    "bilateral": {
+      "new_hit": 8,
+      "new_wrong": 24,
+      "old_wrong": 4,
+      "old_hit": 36
+    },
+    "intersect": {
+      "new_hit": 8,
+      "new_wrong": 24,
+      "old_hit": 40
+    }
+  },
+  "late": {
+    "typed65": {
+      "new_hit": 15,
+      "new_wrong": 8,
+      "old_hit": 18,
+      "old_C": 22,
+      "new_C": 9
+    },
+    "typed65_supplied": {
+      "new_hit": 14,
+      "new_C": 18,
+      "old_hit": 14,
+      "old_C": 26
+    },
+    "word65": {
+      "new_hit": 11,
+      "new_wrong": 10,
+      "old_C": 12,
+      "old_hit": 28,
+      "new_C": 11
+    },
+    "word65_supplied": {
+      "new_hit": 11,
+      "new_C": 19,
+      "old_C": 16,
+      "old_hit": 24,
+      "new_wrong": 2
+    },
+    "word50": {
+      "new_hit": 22,
+      "new_wrong": 10,
+      "old_wrong": 5,
+      "old_hit": 35
+    },
+    "word50_supplied": {
+      "new_hit": 30,
+      "old_wrong": 6,
+      "old_hit": 34,
+      "new_wrong": 2
+    },
+    "table": {
+      "new_hit": 9,
+      "new_wrong": 8,
+      "old_C": 33,
+      "old_hit": 7,
+      "new_C": 15
+    },
+    "typed65_recovered": {
+      "new_hit": 15,
+      "new_C": 17,
+      "old_hit": 14,
+      "old_C": 26
+    },
+    "word65_recovered": {
+      "new_hit": 12,
+      "new_C": 18,
+      "old_C": 16,
+      "old_hit": 24,
+      "new_wrong": 2
+    },
+    "word50_recovered": {
+      "new_hit": 30,
+      "old_wrong": 6,
+      "old_hit": 34,
+      "new_wrong": 2
+    },
+    "bilateral": {
+      "new_hit": 8,
+      "new_wrong": 24,
+      "old_wrong": 4,
+      "old_hit": 36
+    },
+    "intersect": {
+      "new_hit": 8,
+      "new_wrong": 24,
+      "old_hit": 40
+    }
+  },
+  "history": {
+    "typed65": {
+      "old_hit": 72
+    },
+    "typed65_supplied": {
+      "old_hit": 72
+    },
+    "word65": {
+      "old_hit": 72
+    },
+    "word65_supplied": {
+      "old_hit": 72
+    },
+    "word50": {
+      "old_hit": 72
+    },
+    "word50_supplied": {
+      "old_hit": 72
+    },
+    "table": {
+      "old_hit": 72
+    },
+    "typed65_recovered": {
+      "old_hit": 72
+    },
+    "word65_recovered": {
+      "old_hit": 72
+    },
+    "word50_recovered": {
+      "old_hit": 72
+    },
+    "bilateral": {
+      "old_hit": 72
+    },
+    "intersect": {
+      "old_hit": 72
+    }
+  },
+  "withdrawn": {
+    "typed65": {
+      "old_hit": 72
+    },
+    "typed65_supplied": {
+      "old_hit": 72
+    },
+    "word65": {
+      "old_hit": 72
+    },
+    "word65_supplied": {
+      "old_hit": 72
+    },
+    "word50": {
+      "old_hit": 72
+    },
+    "word50_supplied": {
+      "old_hit": 72
+    },
+    "table": {
+      "old_hit": 72
+    },
+    "typed65_recovered": {
+      "old_hit": 72
+    },
+    "word65_recovered": {
+      "old_hit": 72
+    },
+    "word50_recovered": {
+      "old_hit": 72
+    },
+    "bilateral": {
+      "old_hit": 72
+    },
+    "intersect": {
+      "old_hit": 72
+    }
+  }
+}

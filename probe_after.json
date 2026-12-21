@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "total": 1000,
+    "exact": 1000,
+    "bad_polarity": 0,
+    "swapped": 0,
+    "wrong_predicate": 0
+  },
+  "correct_by_family": {
+    "cleft": 200,
+    "passive_get": 200,
+    "fronted": 200,
+    "negative_contraction": 200,
+    "adverb": 200
+  }
+}

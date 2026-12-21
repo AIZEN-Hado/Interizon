@@ -1,0 +1,695 @@
+{
+  "dev": {
+    "origin": {
+      "wrong": 4,
+      "correct": 8
+    },
+    "quotes": {
+      "online": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 10,
+          "old_hit": 2
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 10,
+          "old_hit": 2
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      }
+    },
+    "cancellation": {
+      "online": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_hit": 8,
+          "new_hit": 8
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 4,
+          "new_hit": 8,
+          "old_wrong": 4
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_hit": 8,
+          "new_hit": 8
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_hit": 8,
+          "new_hit": 8
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 4,
+          "new_hit": 8,
+          "old_wrong": 4
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_hit": 8,
+          "new_hit": 8
+        }
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      }
+    }
+  },
+  "fresh": {
+    "origin": {
+      "correct": 8,
+      "wrong": 4
+    },
+    "quotes": {
+      "online": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      }
+    },
+    "cancellation": {
+      "online": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_hit": 2,
+          "new_hit": 8,
+          "old_wrong": 6
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 6,
+          "new_hit": 6,
+          "old_wrong": 2,
+          "new_wrong": 2
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_hit": 2,
+          "new_hit": 8,
+          "old_wrong": 6
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_hit": 2,
+          "new_hit": 8,
+          "old_wrong": 6
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 6,
+          "new_hit": 6,
+          "old_wrong": 2,
+          "new_wrong": 2
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_hit": 2,
+          "new_hit": 8,
+          "old_wrong": 6
+        }
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "failures": {
+        "2": 2,
+        "4": 2,
+        "6": 2
+      }
+    }
+  },
+  "control": {
+    "origin": {
+      "wrong": 10,
+      "correct": 2
+    },
+    "quotes": {
+      "online": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_wrong": 12
+        },
+        "word": {
+          "old_wrong": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_wrong": 12
+        }
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 12
+        },
+        "clause": {
+          "old_hit": 12
+        },
+        "unbound": {
+          "old_hit": 12
+        },
+        "word": {
+          "old_hit": 12
+        },
+        "no_cancel": {
+          "old_hit": 12
+        },
+        "no_report": {
+          "old_hit": 12
+        }
+      }
+    },
+    "cancellation": {
+      "online": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 6,
+          "new_hit": 6,
+          "old_wrong": 2,
+          "new_wrong": 2
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_wrong": 8,
+          "new_hit": 8
+        }
+      },
+      "late": {
+        "bilateral": {
+          "old_hit": 8,
+          "new_wrong": 8
+        },
+        "clause": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "unbound": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "word": {
+          "old_hit": 6,
+          "new_hit": 6,
+          "old_wrong": 2,
+          "new_wrong": 2
+        },
+        "no_cancel": {
+          "old_wrong": 8,
+          "new_hit": 8
+        },
+        "no_report": {
+          "old_wrong": 8,
+          "new_hit": 8
+        }
+      },
+      "failures": {
+        "0": 2,
+        "2": 2,
+        "4": 2,
+        "6": 2
+      },
+      "past": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "withdraw": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      },
+      "other": {
+        "bilateral": {
+          "old_hit": 16
+        },
+        "clause": {
+          "old_hit": 16
+        },
+        "unbound": {
+          "old_hit": 16
+        },
+        "word": {
+          "old_hit": 16
+        },
+        "no_cancel": {
+          "old_hit": 16
+        },
+        "no_report": {
+          "old_hit": 16
+        }
+      }
+    }
+  }
+}

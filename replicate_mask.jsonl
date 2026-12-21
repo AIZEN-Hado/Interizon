@@ -1,0 +1,80 @@
+{"seed": 6501, "solved": 26, "coverage": 105, "exact": 368, "kind": "double", "method": "filter"}
+{"seed": 6501, "solved": 37, "coverage": 148, "exact": 400, "corrupt": 30, "fixed": 17, "harm": 0, "wrong": 1, "unchanged": 142, "kind": "double", "method": "consensus"}
+{"seed": 6502, "solved": 35, "coverage": 94, "exact": 360, "kind": "double", "method": "filter"}
+{"seed": 6502, "solved": 32, "coverage": 145, "exact": 360, "corrupt": 35, "fixed": 22, "harm": 0, "wrong": 0, "unchanged": 138, "kind": "double", "method": "consensus"}
+{"seed": 6503, "solved": 45, "coverage": 88, "exact": 392, "kind": "double", "method": "filter"}
+{"seed": 6503, "solved": 47, "coverage": 139, "exact": 384, "corrupt": 34, "fixed": 20, "harm": 0, "wrong": 0, "unchanged": 140, "kind": "double", "method": "consensus"}
+{"seed": 6504, "solved": 38, "coverage": 100, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6504, "solved": 43, "coverage": 146, "exact": 384, "corrupt": 32, "fixed": 13, "harm": 1, "wrong": 0, "unchanged": 146, "kind": "double", "method": "consensus"}
+{"seed": 6505, "solved": 15, "coverage": 93, "exact": 305, "kind": "double", "method": "filter"}
+{"seed": 6505, "solved": 18, "coverage": 145, "exact": 292, "corrupt": 40, "fixed": 9, "harm": 0, "wrong": 0, "unchanged": 151, "kind": "double", "method": "consensus"}
+{"seed": 6506, "solved": 34, "coverage": 84, "exact": 328, "kind": "double", "method": "filter"}
+{"seed": 6506, "solved": 45, "coverage": 141, "exact": 368, "corrupt": 41, "fixed": 18, "harm": 0, "wrong": 0, "unchanged": 142, "kind": "double", "method": "consensus"}
+{"seed": 6507, "solved": 53, "coverage": 103, "exact": 416, "kind": "double", "method": "filter"}
+{"seed": 6507, "solved": 51, "coverage": 145, "exact": 416, "corrupt": 30, "fixed": 16, "harm": 0, "wrong": 1, "unchanged": 143, "kind": "double", "method": "consensus"}
+{"seed": 6508, "solved": 40, "coverage": 94, "exact": 368, "kind": "double", "method": "filter"}
+{"seed": 6508, "solved": 42, "coverage": 140, "exact": 360, "corrupt": 32, "fixed": 15, "harm": 0, "wrong": 0, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6509, "solved": 44, "coverage": 99, "exact": 384, "kind": "double", "method": "filter"}
+{"seed": 6509, "solved": 28, "coverage": 142, "exact": 360, "corrupt": 29, "fixed": 15, "harm": 0, "wrong": 0, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6510, "solved": 44, "coverage": 93, "exact": 360, "kind": "double", "method": "filter"}
+{"seed": 6510, "solved": 42, "coverage": 145, "exact": 376, "corrupt": 34, "fixed": 9, "harm": 0, "wrong": 2, "unchanged": 149, "kind": "double", "method": "consensus"}
+{"seed": 6511, "solved": 23, "coverage": 91, "exact": 328, "kind": "double", "method": "filter"}
+{"seed": 6511, "solved": 24, "coverage": 144, "exact": 340, "corrupt": 46, "fixed": 10, "harm": 0, "wrong": 0, "unchanged": 150, "kind": "double", "method": "consensus"}
+{"seed": 6512, "solved": 37, "coverage": 90, "exact": 384, "kind": "double", "method": "filter"}
+{"seed": 6512, "solved": 36, "coverage": 149, "exact": 368, "corrupt": 37, "fixed": 11, "harm": 1, "wrong": 0, "unchanged": 148, "kind": "double", "method": "consensus"}
+{"seed": 6513, "solved": 37, "coverage": 109, "exact": 392, "kind": "double", "method": "filter"}
+{"seed": 6513, "solved": 35, "coverage": 147, "exact": 384, "corrupt": 28, "fixed": 13, "harm": 2, "wrong": 0, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6514, "solved": 46, "coverage": 114, "exact": 416, "kind": "double", "method": "filter"}
+{"seed": 6514, "solved": 32, "coverage": 144, "exact": 400, "corrupt": 22, "fixed": 15, "harm": 0, "wrong": 0, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6515, "solved": 36, "coverage": 101, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6515, "solved": 44, "coverage": 149, "exact": 400, "corrupt": 31, "fixed": 18, "harm": 2, "wrong": 2, "unchanged": 138, "kind": "double", "method": "consensus"}
+{"seed": 6516, "solved": 42, "coverage": 99, "exact": 372, "kind": "double", "method": "filter"}
+{"seed": 6516, "solved": 45, "coverage": 140, "exact": 392, "corrupt": 32, "fixed": 17, "harm": 0, "wrong": 0, "unchanged": 143, "kind": "double", "method": "consensus"}
+{"seed": 6517, "solved": 14, "coverage": 85, "exact": 368, "kind": "double", "method": "filter"}
+{"seed": 6517, "solved": 29, "coverage": 145, "exact": 356, "corrupt": 42, "fixed": 12, "harm": 0, "wrong": 1, "unchanged": 147, "kind": "double", "method": "consensus"}
+{"seed": 6518, "solved": 33, "coverage": 91, "exact": 344, "kind": "double", "method": "filter"}
+{"seed": 6518, "solved": 36, "coverage": 145, "exact": 344, "corrupt": 33, "fixed": 10, "harm": 0, "wrong": 1, "unchanged": 149, "kind": "double", "method": "consensus"}
+{"seed": 6519, "solved": 39, "coverage": 80, "exact": 384, "kind": "double", "method": "filter"}
+{"seed": 6519, "solved": 38, "coverage": 147, "exact": 384, "corrupt": 41, "fixed": 12, "harm": 2, "wrong": 1, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6520, "solved": 19, "coverage": 92, "exact": 328, "kind": "double", "method": "filter"}
+{"seed": 6520, "solved": 21, "coverage": 148, "exact": 368, "corrupt": 35, "fixed": 18, "harm": 0, "wrong": 0, "unchanged": 142, "kind": "double", "method": "consensus"}
+{"seed": 6521, "solved": 35, "coverage": 94, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6521, "solved": 39, "coverage": 142, "exact": 384, "corrupt": 32, "fixed": 22, "harm": 0, "wrong": 0, "unchanged": 138, "kind": "double", "method": "consensus"}
+{"seed": 6522, "solved": 41, "coverage": 96, "exact": 394, "kind": "double", "method": "filter"}
+{"seed": 6522, "solved": 24, "coverage": 146, "exact": 368, "corrupt": 32, "fixed": 14, "harm": 2, "wrong": 0, "unchanged": 144, "kind": "double", "method": "consensus"}
+{"seed": 6523, "solved": 44, "coverage": 111, "exact": 392, "kind": "double", "method": "filter"}
+{"seed": 6523, "solved": 39, "coverage": 147, "exact": 392, "corrupt": 23, "fixed": 14, "harm": 0, "wrong": 1, "unchanged": 145, "kind": "double", "method": "consensus"}
+{"seed": 6524, "solved": 40, "coverage": 105, "exact": 372, "kind": "double", "method": "filter"}
+{"seed": 6524, "solved": 49, "coverage": 143, "exact": 408, "corrupt": 27, "fixed": 19, "harm": 0, "wrong": 0, "unchanged": 141, "kind": "double", "method": "consensus"}
+{"seed": 6525, "solved": 43, "coverage": 101, "exact": 416, "kind": "double", "method": "filter"}
+{"seed": 6525, "solved": 55, "coverage": 138, "exact": 432, "corrupt": 26, "fixed": 17, "harm": 0, "wrong": 0, "unchanged": 143, "kind": "double", "method": "consensus"}
+{"seed": 6526, "solved": 21, "coverage": 109, "exact": 354, "kind": "double", "method": "filter"}
+{"seed": 6526, "solved": 41, "coverage": 141, "exact": 376, "corrupt": 28, "fixed": 10, "harm": 0, "wrong": 0, "unchanged": 150, "kind": "double", "method": "consensus"}
+{"seed": 6527, "solved": 24, "coverage": 97, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6527, "solved": 32, "coverage": 144, "exact": 376, "corrupt": 36, "fixed": 17, "harm": 0, "wrong": 1, "unchanged": 142, "kind": "double", "method": "consensus"}
+{"seed": 6528, "solved": 15, "coverage": 94, "exact": 308, "kind": "double", "method": "filter"}
+{"seed": 6528, "solved": 12, "coverage": 142, "exact": 300, "corrupt": 37, "fixed": 12, "harm": 0, "wrong": 2, "unchanged": 146, "kind": "double", "method": "consensus"}
+{"seed": 6529, "solved": 26, "coverage": 100, "exact": 352, "kind": "double", "method": "filter"}
+{"seed": 6529, "solved": 30, "coverage": 147, "exact": 344, "corrupt": 37, "fixed": 16, "harm": 0, "wrong": 0, "unchanged": 144, "kind": "double", "method": "consensus"}
+{"seed": 6530, "solved": 37, "coverage": 110, "exact": 392, "kind": "double", "method": "filter"}
+{"seed": 6530, "solved": 47, "coverage": 144, "exact": 408, "corrupt": 20, "fixed": 17, "harm": 0, "wrong": 0, "unchanged": 143, "kind": "double", "method": "consensus"}
+{"seed": 6531, "solved": 25, "coverage": 91, "exact": 340, "kind": "double", "method": "filter"}
+{"seed": 6531, "solved": 35, "coverage": 151, "exact": 360, "corrupt": 42, "fixed": 8, "harm": 0, "wrong": 0, "unchanged": 152, "kind": "double", "method": "consensus"}
+{"seed": 6532, "solved": 22, "coverage": 99, "exact": 352, "kind": "double", "method": "filter"}
+{"seed": 6532, "solved": 22, "coverage": 149, "exact": 336, "corrupt": 30, "fixed": 10, "harm": 0, "wrong": 0, "unchanged": 150, "kind": "double", "method": "consensus"}
+{"seed": 6533, "solved": 49, "coverage": 97, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6533, "solved": 37, "coverage": 143, "exact": 372, "corrupt": 30, "fixed": 13, "harm": 0, "wrong": 1, "unchanged": 146, "kind": "double", "method": "consensus"}
+{"seed": 6534, "solved": 35, "coverage": 99, "exact": 384, "kind": "double", "method": "filter"}
+{"seed": 6534, "solved": 32, "coverage": 142, "exact": 376, "corrupt": 29, "fixed": 7, "harm": 0, "wrong": 0, "unchanged": 153, "kind": "double", "method": "consensus"}
+{"seed": 6535, "solved": 33, "coverage": 83, "exact": 360, "kind": "double", "method": "filter"}
+{"seed": 6535, "solved": 50, "coverage": 147, "exact": 400, "corrupt": 40, "fixed": 13, "harm": 0, "wrong": 0, "unchanged": 147, "kind": "double", "method": "consensus"}
+{"seed": 6536, "solved": 44, "coverage": 107, "exact": 392, "kind": "double", "method": "filter"}
+{"seed": 6536, "solved": 43, "coverage": 147, "exact": 392, "corrupt": 26, "fixed": 16, "harm": 0, "wrong": 0, "unchanged": 144, "kind": "double", "method": "consensus"}
+{"seed": 6537, "solved": 21, "coverage": 96, "exact": 352, "kind": "double", "method": "filter"}
+{"seed": 6537, "solved": 32, "coverage": 149, "exact": 300, "corrupt": 35, "fixed": 10, "harm": 0, "wrong": 1, "unchanged": 149, "kind": "double", "method": "consensus"}
+{"seed": 6538, "solved": 29, "coverage": 99, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6538, "solved": 40, "coverage": 146, "exact": 372, "corrupt": 33, "fixed": 14, "harm": 0, "wrong": 0, "unchanged": 146, "kind": "double", "method": "consensus"}
+{"seed": 6539, "solved": 39, "coverage": 101, "exact": 376, "kind": "double", "method": "filter"}
+{"seed": 6539, "solved": 35, "coverage": 144, "exact": 376, "corrupt": 36, "fixed": 13, "harm": 0, "wrong": 0, "unchanged": 147, "kind": "double", "method": "consensus"}
+{"seed": 6540, "solved": 31, "coverage": 88, "exact": 336, "kind": "double", "method": "filter"}
+{"seed": 6540, "solved": 42, "coverage": 147, "exact": 360, "corrupt": 38, "fixed": 12, "harm": 0, "wrong": 0, "unchanged": 148, "kind": "double", "method": "consensus"}

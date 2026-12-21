@@ -1,0 +1,79 @@
+{
+  "sentences": 50,
+  "gold": 7,
+  "metrics": {
+    "main": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 7
+    },
+    "bilateral": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    },
+    "experimental": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 7
+    }
+  },
+  "failures": [
+    {
+      "index": 1173,
+      "pred": [],
+      "gold": [
+        "the tech and funny jokes of iron man",
+        1
+      ]
+    },
+    {
+      "index": 1177,
+      "pred": [],
+      "gold": [
+        "sci-fi and fantasy books",
+        1
+      ]
+    },
+    {
+      "index": 1193,
+      "pred": [],
+      "gold": [
+        "savana",
+        1
+      ]
+    },
+    {
+      "index": 1195,
+      "pred": [],
+      "gold": [
+        "watching birds in the nature",
+        1
+      ]
+    },
+    {
+      "index": 1197,
+      "pred": [],
+      "gold": [
+        "to create my own serene yoga space with candles and oils for extra chill vibes",
+        1
+      ]
+    },
+    {
+      "index": 1206,
+      "pred": [],
+      "gold": [
+        "non-fiction books about personal development and mindset",
+        1
+      ]
+    },
+    {
+      "index": 1208,
+      "pred": [],
+      "gold": [
+        "yoga",
+        1
+      ]
+    }
+  ]
+}

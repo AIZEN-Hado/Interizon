@@ -1,0 +1,1 @@
+{"False": {"accepted_same_time": 1, "accepted_withdraw_mention": 1, "accepted_withdraw_revision": 1, "accepted_matching": 1, "accepted_future_revision": 1, "accepted_unrelated": 1}, "True": {"rejected_same_time": 1, "rejected_withdraw_mention": 1, "rejected_withdraw_revision": 1, "accepted_matching": 1, "accepted_future_revision": 1, "accepted_unrelated": 1}}

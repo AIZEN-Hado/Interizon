@@ -1,0 +1,2 @@
+majority Counter({('unseen', 'right'): 5265, ('seen', 'right'): 2563, ('unseen', 'error'): 1093, ('seen', 'error'): 39})
+triple Counter({('unseen', 'right'): 5584, ('seen', 'right'): 2552, ('unseen', 'error'): 799, ('seen', 'error'): 25})

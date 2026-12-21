@@ -1,0 +1,1 @@
+{"v1": {"pairs": 144, "valid": 144, "false_writes": 0, "bad_patterns": [], "intact": 144}, "gate": {"pairs": 144, "valid": 144, "false_writes": 48, "bad_patterns": [0, 1, 6, 10], "intact": 96}}

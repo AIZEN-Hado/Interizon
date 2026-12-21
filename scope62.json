@@ -1,0 +1,64 @@
+{
+  "threshold_50": {
+    "table": {
+      "valid_True": 8,
+      "valid_None": 24,
+      "invalid_None": 40
+    },
+    "word": {
+      "valid_True": 28,
+      "invalid_False": 29,
+      "valid_False": 4,
+      "invalid_True": 11
+    },
+    "char": {
+      "valid_True": 26,
+      "invalid_True": 14,
+      "invalid_False": 26,
+      "valid_False": 6
+    },
+    "typed": {
+      "valid_True": 22,
+      "invalid_False": 32,
+      "invalid_True": 8,
+      "valid_False": 10
+    },
+    "literal": {
+      "valid_True": 32,
+      "invalid_True": 40
+    }
+  },
+  "threshold_65": {
+    "table": {
+      "valid_True": 8,
+      "valid_None": 24,
+      "invalid_None": 40
+    },
+    "word": {
+      "valid_True": 12,
+      "invalid_None": 27,
+      "valid_None": 20,
+      "invalid_False": 12,
+      "invalid_True": 1
+    },
+    "char": {
+      "valid_True": 13,
+      "valid_None": 19,
+      "invalid_None": 23,
+      "invalid_False": 15,
+      "invalid_True": 2
+    },
+    "typed": {
+      "valid_True": 22,
+      "invalid_False": 25,
+      "invalid_None": 14,
+      "valid_None": 6,
+      "valid_False": 4,
+      "invalid_True": 1
+    },
+    "literal": {
+      "valid_True": 32,
+      "invalid_True": 40
+    }
+  }
+}

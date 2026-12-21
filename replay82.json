@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "linked": {
+      "provenance": 456,
+      "correct": 456
+    },
+    "immediate": {
+      "provenance": 162,
+      "correct": 189,
+      "unsupported": 267
+    },
+    "prior": {
+      "provenance": 173,
+      "correct": 173,
+      "stale_or_premature_prior": 283
+    },
+    "original": {
+      "provenance": 417,
+      "correct": 418,
+      "deferred": 38
+    }
+  },
+  "checks": {
+    "rejected": 40,
+    "history": 228
+  }
+}

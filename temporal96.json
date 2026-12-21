@@ -1,0 +1,32 @@
+{
+  "indexed": {
+    "total": 256,
+    "sign": 256,
+    "exact": 256,
+    "unsupported": 0,
+    "stale_or_wrong_sign": 0,
+    "missed": 0,
+    "conflict_total": 130,
+    "conflict_correct": 130
+  },
+  "temporal_bm25": {
+    "total": 256,
+    "sign": 256,
+    "exact": 256,
+    "unsupported": 0,
+    "stale_or_wrong_sign": 0,
+    "missed": 0,
+    "conflict_total": 130,
+    "conflict_correct": 130
+  },
+  "temporal_lsa": {
+    "total": 256,
+    "sign": 147,
+    "exact": 138,
+    "unsupported": 0,
+    "stale_or_wrong_sign": 98,
+    "missed": 11,
+    "conflict_total": 130,
+    "conflict_correct": 39
+  }
+}

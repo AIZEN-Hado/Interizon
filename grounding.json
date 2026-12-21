@@ -1,0 +1,46 @@
+{
+  "exact": {
+    "counts": {
+      "total": 1000,
+      "exact": 600,
+      "bad_polarity": 0,
+      "swapped": 0,
+      "wrong_predicate": 0,
+      "abstain": 400
+    },
+    "correct_by_family": {
+      "time": 100,
+      "emphasis": 100,
+      "passive": 100,
+      "negative": 100,
+      "never": 100,
+      "perfect": 100,
+      "topic": 0,
+      "synonym": 0,
+      "typo": 0,
+      "relative": 0
+    }
+  },
+  "trigram": {
+    "counts": {
+      "total": 1000,
+      "exact": 642,
+      "bad_polarity": 0,
+      "swapped": 0,
+      "wrong_predicate": 0,
+      "abstain": 358
+    },
+    "correct_by_family": {
+      "time": 100,
+      "emphasis": 100,
+      "passive": 100,
+      "negative": 100,
+      "never": 100,
+      "perfect": 100,
+      "topic": 0,
+      "synonym": 0,
+      "typo": 42,
+      "relative": 0
+    }
+  }
+}

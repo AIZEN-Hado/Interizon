@@ -1,0 +1,4 @@
+{"condition": "standard", "total": 1080, "mode_vote": 504, "signed": 921, "accepted": 336, "errors": 0, "masked": 8}
+{"condition": "inverted", "total": 1080, "mode_vote": 504, "signed": 921, "accepted": 336, "errors": 0, "masked": 8}
+{"condition": "noisy", "total": 1080, "mode_vote": 262, "signed": 380, "accepted": 105, "errors": 0, "masked": 66}
+{"condition": "stale", "total": 1080, "mode_vote": 60, "signed": 26, "accepted": 342, "errors": 341, "masked": 8}

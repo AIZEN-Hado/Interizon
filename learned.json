@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "total": 1000,
+    "exact": 900,
+    "bad_polarity": 0,
+    "swapped": 0,
+    "wrong_predicate": 10,
+    "abstain": 90
+  },
+  "correct_by_family": {
+    "time": 100,
+    "emphasis": 100,
+    "passive": 100,
+    "negative": 100,
+    "never": 100,
+    "perfect": 100,
+    "topic": 100,
+    "synonym": 0,
+    "typo": 100,
+    "relative": 100
+  }
+}

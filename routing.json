@@ -1,0 +1,66 @@
+{
+  "train": 8002,
+  "validation": 2001,
+  "test": 3080,
+  "features": 30094,
+  "centroid": {
+    "threshold": 0.18544218093775716,
+    "validation": {
+      "top1": 1596,
+      "top5": 1934,
+      "accepted": 500,
+      "wrong_accepted": 5
+    },
+    "test": {
+      "top1": 2533,
+      "top5": 2984,
+      "accepted": 878,
+      "wrong_accepted": 2
+    }
+  },
+  "residual": {
+    "threshold": 0.1149683790391981,
+    "validation": {
+      "top1": 1516,
+      "top5": 1853,
+      "accepted": 500,
+      "wrong_accepted": 4
+    },
+    "test": {
+      "top1": 2433,
+      "top5": 2872,
+      "accepted": 876,
+      "wrong_accepted": 11
+    }
+  },
+  "combined": {
+    "threshold": 0.33833228893100037,
+    "validation": {
+      "top1": 1676,
+      "top5": 1935,
+      "accepted": 500,
+      "wrong_accepted": 5
+    },
+    "test": {
+      "top1": 2611,
+      "top5": 2999,
+      "accepted": 859,
+      "wrong_accepted": 4
+    }
+  },
+  "linear_svm": {
+    "threshold": 1.6060782965834732,
+    "validation": {
+      "top1": 1818,
+      "top5": 1959,
+      "accepted": 500,
+      "wrong_accepted": 3
+    },
+    "test": {
+      "top1": 2805,
+      "top5": 3031,
+      "accepted": 859,
+      "wrong_accepted": 2
+    }
+  }
+}

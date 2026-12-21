@@ -1,0 +1,82 @@
+{
+  "matched": {
+    "threshold": {
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 1108,
+      "wrong_writes": 32,
+      "missed_updates": 40,
+      "deferred": 5824,
+      "cost_per_case": 0.782227
+    },
+    "no_read": {
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 1108,
+      "wrong_writes": 32,
+      "missed_updates": 225,
+      "deferred": 4677,
+      "cost_per_case": 0.755127
+    },
+    "always_read": {
+      "reads": 8192,
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 3317,
+      "wrong_writes": 56,
+      "missed_updates": 108,
+      "deferred": 1028,
+      "cost_per_case": 0.673438
+    },
+    "selective": {
+      "reads": 5824,
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 3377,
+      "wrong_writes": 85,
+      "missed_updates": 146,
+      "deferred": 855,
+      "cost_per_case": 0.602368
+    }
+  },
+  "shifted": {
+    "threshold": {
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 1108,
+      "wrong_writes": 32,
+      "missed_updates": 40,
+      "deferred": 5824,
+      "cost_per_case": 0.782227
+    },
+    "no_read": {
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 1108,
+      "wrong_writes": 32,
+      "missed_updates": 225,
+      "deferred": 4677,
+      "cost_per_case": 0.755127
+    },
+    "always_read": {
+      "reads": 8192,
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 2272,
+      "wrong_writes": 343,
+      "missed_updates": 710,
+      "deferred": 2192,
+      "cost_per_case": 1.603369
+    },
+    "selective": {
+      "reads": 5824,
+      "n": 8192,
+      "true_updates": 4125,
+      "correct_commits": 2639,
+      "wrong_writes": 367,
+      "missed_updates": 736,
+      "deferred": 1405,
+      "cost_per_case": 1.4427
+    }
+  }
+}

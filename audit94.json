@@ -1,0 +1,127 @@
+{
+  "all": {
+    "word": {
+      "n": 1145,
+      "complete": 440,
+      "evidence_f1": 0.153506
+    },
+    "context": {
+      "n": 1145,
+      "complete": 600,
+      "evidence_f1": 0.218078
+    },
+    "lsa128": {
+      "n": 1145,
+      "complete": 317,
+      "evidence_f1": 0.112094
+    },
+    "context_minus_word_complete_pp_ci": [
+      12.393,
+      16.123
+    ],
+    "context_minus_lsa128_complete_pp_ci": [
+      22.475,
+      27.39
+    ]
+  },
+  "single_session": {
+    "word": {
+      "n": 895,
+      "complete": 432,
+      "evidence_f1": 0.171132
+    },
+    "context": {
+      "n": 895,
+      "complete": 580,
+      "evidence_f1": 0.229684
+    },
+    "lsa128": {
+      "n": 895,
+      "complete": 310,
+      "evidence_f1": 0.123313
+    },
+    "context_minus_word_complete_pp_ci": [
+      14.243,
+      19.587
+    ],
+    "context_minus_lsa128_complete_pp_ci": [
+      27.262,
+      33.469
+    ]
+  },
+  "multi_session": {
+    "word": {
+      "n": 250,
+      "complete": 8,
+      "evidence_f1": 0.090408
+    },
+    "context": {
+      "n": 250,
+      "complete": 20,
+      "evidence_f1": 0.17653
+    },
+    "lsa128": {
+      "n": 250,
+      "complete": 7,
+      "evidence_f1": 0.071932
+    },
+    "context_minus_word_complete_pp_ci": [
+      1.22,
+      8.696
+    ],
+    "context_minus_lsa128_complete_pp_ci": [
+      1.873,
+      8.812
+    ]
+  },
+  "category_2": {
+    "word": {
+      "n": 230,
+      "complete": 99,
+      "evidence_f1": 0.162974
+    },
+    "context": {
+      "n": 230,
+      "complete": 133,
+      "evidence_f1": 0.21903
+    },
+    "lsa128": {
+      "n": 230,
+      "complete": 66,
+      "evidence_f1": 0.110386
+    },
+    "context_minus_word_complete_pp_ci": [
+      12.033,
+      17.593
+    ],
+    "context_minus_lsa128_complete_pp_ci": [
+      23.223,
+      32.408
+    ]
+  },
+  "category_3": {
+    "word": {
+      "n": 70,
+      "complete": 8,
+      "evidence_f1": 0.081854
+    },
+    "context": {
+      "n": 70,
+      "complete": 15,
+      "evidence_f1": 0.11746
+    },
+    "lsa128": {
+      "n": 70,
+      "complete": 4,
+      "evidence_f1": 0.043816
+    },
+    "context_minus_word_complete_pp_ci": [
+      4.839,
+      14.754
+    ],
+    "context_minus_lsa128_complete_pp_ci": [
+      7.042,
+      23.377
+    ]
+  }
+}

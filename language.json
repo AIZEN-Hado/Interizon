@@ -1,0 +1,246 @@
+{
+  "test": 3080,
+  "fresh": 3048,
+  "train": 10003,
+  "vocab": 2330,
+  "bm25": {
+    "top1": 2473,
+    "top5": 2890,
+    "top1_fresh": 2443,
+    "fixed": 0,
+    "harmed": 0,
+    "delta_ci": [
+      0.0,
+      0.0
+    ],
+    "confusions": [
+      [
+        [
+          "getting_virtual_card",
+          "get_disposable_virtual_card"
+        ],
+        11
+      ],
+      [
+        [
+          "card_delivery_estimate",
+          "card_arrival"
+        ],
+        6
+      ],
+      [
+        [
+          "top_up_failed",
+          "top_up_reverted"
+        ],
+        6
+      ],
+      [
+        [
+          "verify_my_identity",
+          "why_verify_identity"
+        ],
+        6
+      ],
+      [
+        [
+          "card_not_working",
+          "declined_card_payment"
+        ],
+        5
+      ]
+    ]
+  },
+  "context": {
+    "top1": 2448,
+    "top5": 2881,
+    "top1_fresh": 2418,
+    "fixed": 55,
+    "harmed": 80,
+    "delta_ci": [
+      -0.019163961038961036,
+      0.0022727272727272704
+    ],
+    "confusions": [
+      [
+        [
+          "getting_virtual_card",
+          "get_disposable_virtual_card"
+        ],
+        22
+      ],
+      [
+        [
+          "why_verify_identity",
+          "verify_my_identity"
+        ],
+        9
+      ],
+      [
+        [
+          "exchange_rate",
+          "wrong_exchange_rate_for_cash_withdrawal"
+        ],
+        7
+      ],
+      [
+        [
+          "card_delivery_estimate",
+          "card_arrival"
+        ],
+        6
+      ],
+      [
+        [
+          "card_not_working",
+          "declined_card_payment"
+        ],
+        6
+      ]
+    ]
+  },
+  "position": {
+    "top1": 2483,
+    "top5": 2894,
+    "top1_fresh": 2453,
+    "fixed": 23,
+    "harmed": 13,
+    "delta_ci": [
+      -0.0016233766233766263,
+      0.007792207792207784
+    ],
+    "confusions": [
+      [
+        [
+          "getting_virtual_card",
+          "get_disposable_virtual_card"
+        ],
+        15
+      ],
+      [
+        [
+          "why_verify_identity",
+          "verify_my_identity"
+        ],
+        7
+      ],
+      [
+        [
+          "card_delivery_estimate",
+          "card_arrival"
+        ],
+        6
+      ],
+      [
+        [
+          "top_up_failed",
+          "top_up_reverted"
+        ],
+        6
+      ],
+      [
+        [
+          "card_not_working",
+          "declined_card_payment"
+        ],
+        5
+      ]
+    ]
+  },
+  "both": {
+    "top1": 2472,
+    "top5": 2895,
+    "top1_fresh": 2442,
+    "fixed": 33,
+    "harmed": 34,
+    "delta_ci": [
+      -0.008116883116883125,
+      0.006493506493506492
+    ],
+    "confusions": [
+      [
+        [
+          "getting_virtual_card",
+          "get_disposable_virtual_card"
+        ],
+        20
+      ],
+      [
+        [
+          "card_delivery_estimate",
+          "card_arrival"
+        ],
+        6
+      ],
+      [
+        [
+          "why_verify_identity",
+          "verify_my_identity"
+        ],
+        6
+      ],
+      [
+        [
+          "top_up_failed",
+          "top_up_reverted"
+        ],
+        6
+      ],
+      [
+        [
+          "top_up_reverted",
+          "top_up_failed"
+        ],
+        5
+      ]
+    ]
+  },
+  "char_bm25": {
+    "top1": 2566,
+    "top5": 2916,
+    "top1_fresh": 2536,
+    "fixed": 235,
+    "harmed": 142,
+    "delta_ci": [
+      0.014935064935064924,
+      0.04643668831168821
+    ],
+    "confusions": [
+      [
+        [
+          "card_delivery_estimate",
+          "card_arrival"
+        ],
+        7
+      ],
+      [
+        [
+          "lost_or_stolen_card",
+          "lost_or_stolen_phone"
+        ],
+        6
+      ],
+      [
+        [
+          "fiat_currency_support",
+          "exchange_via_app"
+        ],
+        5
+      ],
+      [
+        [
+          "virtual_card_not_working",
+          "get_disposable_virtual_card"
+        ],
+        5
+      ],
+      [
+        [
+          "verify_my_identity",
+          "why_verify_identity"
+        ],
+        5
+      ]
+    ]
+  }
+}
