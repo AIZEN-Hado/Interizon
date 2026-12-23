@@ -437,3 +437,22 @@ Frozen predictions for test:
 3. Strict is no worse than agree at the same number of questions on
    either measure (accuracy interval above zero, false-memory interval
    not above zero).
+
+### Result 201
+Frozen 41c7fb0, run once on the reused test dialogues.
+
+| Policy, measured answers | Accuracy | False memory | Questions per dialogue |
+|---|---:|---:|---:|
+| Confirm | .8668 | .0546 | 1.04 |
+| Agree | .8706 | .0369 | 1.04 |
+| Agree, more claims, same budget as recheck | .8704 | .0386 | 1.28 |
+| Strict second look | .8734 | .0375 | 1.30 |
+| Recheck, two of three | .8794 | .0424 | 1.29 |
+
+All three predictions held. Strict gained .29 points over agree (95%
+dialogue bootstrap .26 to .32) and added .05 of false memory (.04 to
+.07), for .26 more questions per dialogue. At equal questions it was
+.31 points more accurate with .11 less false memory. Recheck gained .88
+and added .55. If callers always repeat their first answer, recheck
+becomes plain open asking: its extra accuracy buys false memory from
+one origin counted twice. These are small effects inside a simulation.
