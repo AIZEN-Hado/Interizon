@@ -150,7 +150,7 @@ class MemoryReader:
                                 and value!='dontcare'):
                             spans[slot,value,f'memory:{source}:{who}:{turn}'].append((0,0))
         rank={s:i for i,s in enumerate(sorted({x.split(':')[1] for _,_,x in spans if x.startswith('memory')},
-                                               key=lambda s:-known[s][1]))}
+                                               key=lambda s:(-known[s][1],s)))}
         for (slot,value,kind),places in spans.items():
             i,j=max(places,key=lambda p:p[1]-p[0])
             part=slot.split('-')[1]

@@ -244,3 +244,41 @@ so this is a held-out but reused set. Frozen predictions for test:
 4. Both fixes with one question beat the base reader storing only user
    statements by at least 6.5 points, adding at most .8 points of
    false memory.
+
+### Result 198
+Frozen 1c9c3fb, run once on the reused 1,000 human test dialogues
+(about 49,100 reads per reader).
+
+| Reader | Precision | Recall | User only | One question | False memory with question |
+|---|---:|---:|---:|---:|---:|
+| Base | .9649 | .8022 | .8006 | .8508 | .0316 |
+| + memory lookup | .9587 | .8346 | .8172 | .8675 | .0350 |
+| + wording forms | .9654 | .8141 | .8133 | .8644 | .0298 |
+| + both | .9571 | .8470 | .8282 | .8794 | .0348 |
+
+All four predictions held. With questions, both fixes gained 2.86
+points over base (95% dialogue bootstrap 2.36 to 3.34) and added .31
+points of false memory (.11 to .53). Forms alone gained 1.36 with no
+detectable false-memory change (-.19, -.38 to .00). Memory alone gained
+1.67 and added .33 (.21 to .47). Forms led on dev and memory led on
+test, so their order is not established; both intervals exclude zero.
+
+Together with one question per dialogue (1.04), accuracy is 7.88 points
+above storing only what the base reader takes from the user (7.17 to
+8.57), at .43 points more false memory (.20 to .66). That comparison
+includes simulated truthful answers. Without any question the gain is
+2.76 points. The earlier gate asks for +5 against the strongest control
+without a rise in unsupported answers, so it remains unmet.
+
+The first replay did not match. Facts learned in the same turn tied for
+recency and set order ranked them, changing at most 15 of about 49,100
+answers per arm. Ties now break by slot name. The table and intervals
+above are from the fixed code, whose two runs under different hash
+seeds agree. No prediction changed outcome.
+
+NEXT 199. Why does memory lookup add false memory? A reference such as
+"the hotel" is a guess about which one. Test whether an uncertain
+reference should compete for the same single question as an uncertain
+proposal, at a fixed total budget, with an answer-error rate and an
+explicit cost per question. Confirm on a dialogue corpus not opened in
+195-198 before changing any default.
