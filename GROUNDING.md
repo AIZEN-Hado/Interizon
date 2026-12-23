@@ -282,3 +282,35 @@ reference should compete for the same single question as an uncertain
 proposal, at a fixed total budget, with an answer-error rate and an
 explicit cost per question. Confirm on a dialogue corpus not opened in
 195-198 before changing any default.
+
+## 199. How reliable is a human yes?
+Why did 196-198 assume truthful answers? Because answers were simulated
+from labels. Why not measure them? Call-center operators read orders
+back to real callers and sometimes read them back wrong. Taskmaster-1
+spoken dialogues (Google, CC BY 4.0) contain 5,507 such conversations:
+crowdsourced callers spoke to a trained operator who typed replies.
+This corpus was not used before. Conversations are split by ID hash
+into 3,336 design and 2,171 test.
+
+Restrict to times and counts, where a difference is unambiguous. A
+read-back is an agent turn voicing three or more slots, two already
+discussed. A slip is a voiced value differing from the caller's last
+clear value with no sign that the requested value was unavailable, an
+alternative was offered, or the caller was approximate ("around",
+"after"), changed their mind or misquoted a listed option.
+
+On design, about 33 cases were slips and about 7 were caught in the
+caller's next turn. Those counts were judged with replies visible, so
+they are only a guide. Correct read-backs were disputed once in 1,348.
+When an operator asked again without voicing a value, callers repeated
+the same one 58 of 66 times. Some of the rest are changes of mind.
+
+Test protocol: the script prints each mismatch without the reply; slip
+judgments are committed; only then are replies printed. One language
+model (Claude) judges, with no second rater. Frozen predictions:
+
+1. Under 40% of slips are caught in the next turn, with the upper 95%
+   Wilson limit under 50%.
+2. Under 1% of correct read-backs are disputed.
+3. Open re-asks repeat the earlier value at least 75% of the time, with
+   the lower limit above the upper limit for caught slips.
