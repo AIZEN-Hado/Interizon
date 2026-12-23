@@ -314,3 +314,28 @@ model (Claude) judges, with no second rater. Frozen predictions:
 2. Under 1% of correct read-backs are disputed.
 3. Open re-asks repeat the earlier value at least 75% of the time, with
    the lower limit above the upper limit for caught slips.
+
+### Result 199
+Frozen 9102f8f; judgments committed at c005db4 before replies were
+printed. The 2,171 test calls gave 66 mismatches, of which 18 were
+judged slips.
+
+| Agent behavior | Outcome | Rate | 95% Wilson |
+|---|---|---:|---:|
+| Voices a wrong value | Caught next turn | 6/18 = .33 | .16 to .56 |
+| Voices a correct value | Disputed | 1/876 = .001 | .000 to .006 |
+| Asks again, no value voiced | Same value repeated | 39/46 = .85 | .72 to .92 |
+
+Prediction 1 failed in part: the rate is under 40%, but the interval
+reaches .56, not below .50. Predictions 2 and 3 held. No slip was caught
+after the next turn. One slip had no later caller turn; excluding it
+gives 6/17. Another was caught only after the caller asked to hear the
+time again.
+
+"Yes" therefore says little about a wrong value: in this sample a wrong
+value was accepted about two times in three. Counting any unopposed
+read-back as confirmation is the same error as counting repeated votes
+in 194. The callers were paid, followed scenarios and lost nothing if
+the booking was wrong, so people with real stakes may check more. One
+model judged the slips. Open re-asks measure repetition, not detected
+errors, and are not randomized against read-backs.

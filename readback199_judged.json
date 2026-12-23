@@ -6,25 +6,29 @@
   "slip": false
  },
  "dlg-0cea29b4-6852-4790-81c1-defffac2497b:24:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-156482a5-82fc-417b-88e2-dd2580dd9b02:14:num.tickets": {
   "slip": false
  },
  "dlg-15ac3659-e2f4-4d2d-853d-b5e633ff8338:18:time.reservation": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-161222d3-8207-48b4-aabc-9f6eb09f70d4:17:time.appt": {
   "slip": false
  },
  "dlg-1876e11a-9335-4d40-9655-4e145b88daa9:23:time.reservation": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-1ac97d89-f7d4-4f27-a5ec-b4ae9eb390b7:12:time.start": {
   "slip": false
  },
  "dlg-1ee5d303-51f9-47a4-a0c4-35455dd9f4ca:19:num.tickets": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-1fe60f60-9cc6-4af7-87be-c353f8a25f90:14:time.start": {
   "slip": false
@@ -51,13 +55,15 @@
   "slip": false
  },
  "dlg-398ad674-8fa3-4f6c-9ff6-6bcce4da409f:12:num.tickets": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-3a5b2bb8-0003-4598-94bc-4dd16db8f231:6:num.people": {
   "slip": false
  },
  "dlg-3b1a5f47-ca0f-42d1-8e41-95bd11b54ce5:18:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-3b8122eb-3dda-4a94-a292-807692e7b21b:12:time.start": {
   "slip": false
@@ -69,10 +75,12 @@
   "slip": false
  },
  "dlg-45e35752-6777-42b7-952a-97948dc34247:18:num.guests": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-45e35752-6777-42b7-952a-97948dc34247:28:num.guests": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-45e35752-6777-42b7-952a-97948dc34247:32:num.guests": {
   "slip": false
@@ -87,10 +95,12 @@
   "slip": false
  },
  "dlg-4dc30763-107a-40ca-9c13-b29072acd374:16:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-5329e201-00a9-481f-a005-8ba4e97a7728:16:num.tickets": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-58b4b164-1a9e-4b5d-9cd8-e57cd6571279:20:time.reservation": {
   "slip": false
@@ -111,7 +121,8 @@
   "slip": false
  },
  "dlg-7c3c7b59-f805-418b-b8de-530f8cbbd215:10:time.reservation": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-89535843-5b2c-4c25-ad6c-b02fa290b566:8:time.start": {
   "slip": false
@@ -123,7 +134,8 @@
   "slip": false
  },
  "dlg-a2c60f50-d744-4c85-9414-c7e4cfacea1a:14:num.tickets": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-a65474f7-8e3b-4dfa-98c1-63fbbbf2defa:16:time.start": {
   "slip": false
@@ -138,7 +150,8 @@
   "slip": false
  },
  "dlg-af065316-d3a4-42a1-9d87-90904fb0fcda:14:num.guests": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-b9329f3a-2018-413e-8c74-638456d881ec:15:time.reservation": {
   "slip": false
@@ -150,7 +163,8 @@
   "slip": false
  },
  "dlg-baf8d0aa-0d40-48ba-a608-7bcfdbd2b078:16:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-c293c08a-a635-4e62-88ca-ac08bf9fa08a:20:time.appt": {
   "slip": false
@@ -171,19 +185,23 @@
   "slip": false
  },
  "dlg-e4c87598-397a-40ea-a2e6-ab7d7c8e5c91:32:num.guests": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-e67f2257-e7a8-463d-bf43-c609e697a959:21:time.reservation": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-e7931a46-d7d4-412a-b950-c814319ef0e7:14:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-e89da228-157d-4764-b207-b55fef842af0:10:time.start": {
   "slip": false
  },
  "dlg-eb3849bb-2311-420e-83e0-57a17c99bdb0:10:time.reservation": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-edbcb469-2aed-47da-80b2-0c5441d6d09f:28:time.reservation": {
   "slip": false
