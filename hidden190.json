@@ -1,0 +1,2946 @@
+[
+  {
+    "seed": 19011,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 85
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      },
+      "widened": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 64
+      }
+    }
+  },
+  {
+    "seed": 19011,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 80
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 90
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 19012,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 95
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 19012,
+    "family": "drift",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 70
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 93
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 19013,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 81
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 19013,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 68
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 81
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 19014,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 97
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      }
+    }
+  },
+  {
+    "seed": 19014,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 85
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 19015,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 106
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 19015,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 68
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 68
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 102
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 91
+      }
+    }
+  },
+  {
+    "seed": 19016,
+    "family": "stable",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 62
+      },
+      "hidden_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 62
+      },
+      "oracle_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 62
+      },
+      "waiting": {
+        "n": 15,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "core": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 64
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 19016,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 70
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 74
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 74
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 19017,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 66
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      },
+      "widened": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 55
+      }
+    }
+  },
+  {
+    "seed": 19017,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 5,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 78
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 67
+      }
+    }
+  },
+  {
+    "seed": 19018,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 59
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 19018,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 75
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19019,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 60
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "widened": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 53
+      }
+    }
+  },
+  {
+    "seed": 19019,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 84
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 85
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 85
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 8,
+        "solved": 8,
+        "steps": 48
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      },
+      "widened": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 58
+      }
+    }
+  },
+  {
+    "seed": 19020,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 104
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      }
+    }
+  },
+  {
+    "seed": 19020,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 7,
+        "steps": 66
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 101
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 19021,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 84
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 67
+      }
+    }
+  },
+  {
+    "seed": 19021,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 16,
+        "steps": 80
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 92
+      }
+    }
+  },
+  {
+    "seed": 19022,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 92
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 19022,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 68
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 111
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      }
+    }
+  },
+  {
+    "seed": 19023,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 88
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 19023,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 2,
+        "steps": 70
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 2,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 2,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 79
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 95
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 95
+      }
+    }
+  },
+  {
+    "seed": 19024,
+    "family": "stable",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 75
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 19024,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 74
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19025,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 83
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      }
+    }
+  },
+  {
+    "seed": 19025,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 64
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 64
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 95
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 71
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19026,
+    "family": "stable",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 81
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 81
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 81
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 81
+      },
+      "widened": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 19026,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 15,
+        "steps": 77
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 90
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 19027,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 75
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 19027,
+    "family": "drift",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 77
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 77
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 77
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 87
+      }
+    }
+  },
+  {
+    "seed": 19028,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "hidden_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "oracle_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "waiting": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 76
+      },
+      "core": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 60
+      }
+    }
+  },
+  {
+    "seed": 19028,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 7,
+        "steps": 60
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 7,
+        "steps": 60
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 10,
+        "steps": 82
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 70
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 19029,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 64
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 19029,
+    "family": "drift",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 77
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 77
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 77
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 81
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19030,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 104
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 19030,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 67
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 104
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19031,
+    "family": "stable",
+    "core_contains": false,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 62
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 14,
+        "solved": 10,
+        "steps": 64
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 62
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 69
+      }
+    }
+  },
+  {
+    "seed": 19031,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 10,
+        "steps": 61
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 15,
+        "solved": 15,
+        "steps": 73
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      }
+    }
+  },
+  {
+    "seed": 19032,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "hidden_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "oracle_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "waiting": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 68
+      },
+      "core": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 54
+      }
+    }
+  },
+  {
+    "seed": 19032,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 11,
+        "steps": 54
+      },
+      "hidden_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 11,
+        "steps": 54
+      },
+      "oracle_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "waiting": {
+        "n": 14,
+        "planned": 14,
+        "solved": 10,
+        "steps": 69
+      },
+      "core": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 60
+      }
+    }
+  },
+  {
+    "seed": 19033,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 0,
+    "metrics": {
+      "archived_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "hidden_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "oracle_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "waiting": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 84
+      },
+      "core": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 63
+      }
+    }
+  },
+  {
+    "seed": 19033,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 0,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 9,
+        "steps": 58
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 89
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 69
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 19034,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 93
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 19034,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 5,
+        "steps": 72
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 86
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19035,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 75
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 19035,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 73
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 7,
+        "solved": 7,
+        "steps": 40
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 19036,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 84
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 19036,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 2,
+        "steps": 42
+      },
+      "hidden_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 2,
+        "steps": 42
+      },
+      "oracle_guard": {
+        "n": 12,
+        "planned": 12,
+        "solved": 10,
+        "steps": 47
+      },
+      "waiting": {
+        "n": 12,
+        "planned": 10,
+        "solved": 6,
+        "steps": 52
+      },
+      "core": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 56
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 58
+      }
+    }
+  },
+  {
+    "seed": 19037,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 99
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 19037,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 17,
+        "planned": 17,
+        "solved": 1,
+        "steps": 66
+      },
+      "hidden_guard": {
+        "n": 17,
+        "planned": 17,
+        "solved": 15,
+        "steps": 68
+      },
+      "oracle_guard": {
+        "n": 17,
+        "planned": 17,
+        "solved": 15,
+        "steps": 68
+      },
+      "waiting": {
+        "n": 17,
+        "planned": 15,
+        "solved": 15,
+        "steps": 93
+      },
+      "core": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 19038,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 19038,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 67
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 19039,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "hidden_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "oracle_guard": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "waiting": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 87
+      },
+      "core": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 68
+      }
+    }
+  },
+  {
+    "seed": 19039,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": false,
+    "truncations": 6,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 65
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 65
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 93
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 77
+      }
+    }
+  },
+  {
+    "seed": 19040,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 0,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 94
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 19040,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 70
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 95
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19041,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 5,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 86
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 19041,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 15,
+        "steps": 76
+      },
+      "hidden_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "oracle_guard": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "waiting": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "core": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      }
+    }
+  },
+  {
+    "seed": 19042,
+    "family": "stable",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "hidden_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "oracle_guard": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "waiting": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 86
+      },
+      "core": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 19042,
+    "family": "drift",
+    "core_contains": true,
+    "wider_contains": true,
+    "hidden_guard_correct": true,
+    "truncations": 3,
+    "metrics": {
+      "archived_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 13,
+        "steps": 56
+      },
+      "hidden_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "oracle_guard": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "waiting": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 78
+      },
+      "core": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 62
+      }
+    }
+  }
+]

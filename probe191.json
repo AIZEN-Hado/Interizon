@@ -1,0 +1,938 @@
+[
+  {
+    "seed": 19111,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19111,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19111,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19112,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19112,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19112,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19113,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19113,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 16,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19113,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19114,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19114,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19114,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19115,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19115,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 12,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19115,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19116,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19116,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19116,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19117,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19117,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19117,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19118,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 6,
+      "truncated": 2,
+      "planned": 7,
+      "solved": 7,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19118,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19118,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19119,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19119,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19119,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19120,
+    "method": "random",
+    "scores": {
+      "n": 6,
+      "truth_kept": true,
+      "models": 12,
+      "truncated": 2,
+      "planned": 6,
+      "solved": 6,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19120,
+    "method": "round_robin",
+    "scores": {
+      "n": 6,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 0,
+      "planned": 6,
+      "solved": 6,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19120,
+    "method": "active",
+    "scores": {
+      "n": 6,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 6,
+      "solved": 6,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19121,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19121,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19121,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19122,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 5,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19122,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19122,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19123,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19123,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 12,
+      "truncated": 2,
+      "planned": 7,
+      "solved": 7,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19123,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19124,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19124,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19124,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19125,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19125,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19125,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19126,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 6,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19126,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 16,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19126,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19127,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19127,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 6,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19127,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19128,
+    "method": "random",
+    "scores": {
+      "n": 7,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 0,
+      "planned": 7,
+      "solved": 7,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19128,
+    "method": "round_robin",
+    "scores": {
+      "n": 7,
+      "truth_kept": true,
+      "models": 16,
+      "truncated": 0,
+      "planned": 7,
+      "solved": 7,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19128,
+    "method": "active",
+    "scores": {
+      "n": 7,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 7,
+      "solved": 7,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19129,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19129,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19129,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19130,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 16,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19130,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19130,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19131,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 2,
+      "planned": 6,
+      "solved": 6,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19131,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 2,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19131,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19132,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19132,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 8,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19132,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19133,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19133,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 16,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19133,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19134,
+    "method": "random",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19134,
+    "method": "round_robin",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 4,
+      "truncated": 2,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  },
+  {
+    "seed": 19134,
+    "method": "active",
+    "scores": {
+      "n": 8,
+      "truth_kept": true,
+      "models": 1,
+      "truncated": 0,
+      "planned": 8,
+      "solved": 8,
+      "failed": 0
+    }
+  }
+]

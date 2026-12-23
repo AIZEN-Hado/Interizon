@@ -1,0 +1,4578 @@
+[
+  {
+    "id": "LMT/2012/page_73.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ECL/2017/page_69.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "STT/2006/page_95.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "BLK/2017/page_121.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MRO/2013/page_39.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UNP/2011/page_24.pdf-4",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "V/2014/page_126.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MMM/2013/page_75.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2008/page_65.pdf-3",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AON/2018/page_87.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "RSG/2012/page_93.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ALXN/2016/page_153.pdf-3",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-3",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ZBH/2007/page_67.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-4",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "STT/2007/page_111.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "HUM/2009/page_105.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-3",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MSI/2007/page_70.pdf-3",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "BLK/2012/page_33.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "SNA/2013/page_83.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2008/page_44.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "JPM/2014/page_122.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MAS/2012/page_26.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2018/page_175.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "JPM/2012/page_140.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ABMD/2005/page_29.pdf-4",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AMT/2005/page_102.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "HUM/2014/page_44.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "DRE/2007/page_56.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "JPM/2010/page_120.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GIS/2019/page_68.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "JKHY/2017/page_26.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-2",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "plain_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": true,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-1",
+    "operation": "pct_change",
+    "results": {
+      "bm25": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "independent": {
+          "emitted": true,
+          "exact": true,
+          "all_annotated": true
+        },
+        "plain_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        },
+        "signed_shared": {
+          "emitted": false,
+          "exact": false,
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  }
+]

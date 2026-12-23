@@ -1,0 +1,170 @@
+{
+  "recent": {
+    "default": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "override": {
+      "n": 360,
+      "strict": 290,
+      "exact": 290,
+      "unsupported": 0
+    },
+    "incomparable": {
+      "n": 360,
+      "strict": 283,
+      "exact": 283,
+      "unsupported": 66
+    },
+    "agree": {
+      "n": 360,
+      "strict": 280,
+      "exact": 288,
+      "unsupported": 0
+    },
+    "scope_conflict": {
+      "n": 360,
+      "strict": 286,
+      "exact": 286,
+      "unsupported": 60
+    },
+    "withdraw": {
+      "n": 360,
+      "strict": 356,
+      "exact": 356,
+      "unsupported": 0
+    },
+    "late": {
+      "n": 360,
+      "strict": 288,
+      "exact": 288,
+      "unsupported": 0
+    },
+    "wrong_role": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "absent": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    }
+  },
+  "count": {
+    "default": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "override": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "incomparable": {
+      "n": 360,
+      "strict": 294,
+      "exact": 294,
+      "unsupported": 66
+    },
+    "agree": {
+      "n": 360,
+      "strict": 292,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "scope_conflict": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "withdraw": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "late": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "wrong_role": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "absent": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    }
+  },
+  "partial": {
+    "default": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "override": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "incomparable": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "agree": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "scope_conflict": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "withdraw": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "late": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "wrong_role": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    },
+    "absent": {
+      "n": 360,
+      "strict": 360,
+      "exact": 360,
+      "unsupported": 0
+    }
+  }
+}

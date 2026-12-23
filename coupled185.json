@@ -1,0 +1,3122 @@
+[
+  {
+    "seed": 18501,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18501,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18501,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18502,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 19,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 19,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 19,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 19,
+        "solved": 19,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18502,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 16,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18502,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 18,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 18,
+        "solved": 2,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18503,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18503,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18503,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18504,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18504,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18504,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 3,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 7,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18505,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18505,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18505,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 2,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18506,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18506,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18506,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18507,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18507,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18507,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18508,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18508,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18508,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 15,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18509,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18509,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18509,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 12,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18510,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18510,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18510,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18511,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18511,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 22,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18511,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 19,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 19,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 19,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 19,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18512,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18512,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18512,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18513,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 20,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18513,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18513,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18514,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 18,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18514,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 12,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 12,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 12,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 12,
+        "solved": 11,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18514,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 18,
+        "solved": 3,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 18,
+        "solved": 0,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 18,
+        "solved": 18,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18515,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18515,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18515,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 20,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18516,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18516,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18516,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 2,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 22,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18517,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18517,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18517,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18518,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18518,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18518,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18519,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18519,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18519,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 4,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18520,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18520,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18520,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18521,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18521,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18521,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 3,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 20,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18522,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18522,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18522,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 3,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18523,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18523,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18523,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18524,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 15,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18524,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 14,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 14,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 14,
+        "solved": 14,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 14,
+        "solved": 14,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18524,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 17,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 17,
+        "solved": 3,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 17,
+        "solved": 17,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 17,
+        "solved": 7,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18525,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18525,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18525,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18526,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 17,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 17,
+        "solved": 17,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 17,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 17,
+        "solved": 17,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18526,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18526,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 2,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18527,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18527,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18527,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18528,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18528,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18528,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18529,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 14,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 14,
+        "solved": 14,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 14,
+        "solved": 14,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 14,
+        "solved": 14,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18529,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 16,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 16,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 16,
+        "solved": 16,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 16,
+        "solved": 16,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18529,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 13,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18530,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 23,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18530,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18530,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18531,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18531,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18531,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 4,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 11,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18532,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18532,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18532,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 21,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18533,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 17,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 17,
+        "solved": 17,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 17,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 17,
+        "solved": 17,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18533,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 19,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 19,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 19,
+        "solved": 19,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 19,
+        "solved": 19,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18533,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18534,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18534,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18534,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18535,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18535,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18535,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 20,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18536,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 24,
+        "solved": 17,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18536,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 22,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18536,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 7,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 14,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18537,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 9,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 22,
+        "solved": 14,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18537,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 13,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18537,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 4,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 20,
+        "solved": 11,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 11,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18538,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 22,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18538,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 21,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 21,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 21,
+        "solved": 18,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 21,
+        "solved": 21,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18538,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive": {
+        "n": 24,
+        "solved": 10,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18539,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 22,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 22,
+        "solved": 19,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 22,
+        "solved": 22,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18539,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 20,
+        "solved": 2,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 20,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 20,
+        "solved": 20,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 20,
+        "solved": 16,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18539,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 24,
+        "solved": 12,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 24,
+        "solved": 0,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 24,
+        "solved": 24,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 24,
+        "solved": 18,
+        "exact_mode": 0
+      }
+    }
+  },
+  {
+    "seed": 18540,
+    "scenario": "return",
+    "methods": {
+      "global": {
+        "n": 16,
+        "solved": 8,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 16,
+        "solved": 16,
+        "exact_mode": 1
+      },
+      "cold": {
+        "n": 16,
+        "solved": 16,
+        "exact_mode": 0
+      },
+      "archive_edit": {
+        "n": 16,
+        "solved": 16,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18540,
+    "scenario": "partial",
+    "methods": {
+      "global": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 15,
+        "solved": 5,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 15,
+        "solved": 15,
+        "exact_mode": 1
+      }
+    }
+  },
+  {
+    "seed": 18540,
+    "scenario": "new",
+    "methods": {
+      "global": {
+        "n": 19,
+        "solved": 6,
+        "exact_mode": 0
+      },
+      "archive": {
+        "n": 19,
+        "solved": 4,
+        "exact_mode": 0
+      },
+      "cold": {
+        "n": 19,
+        "solved": 19,
+        "exact_mode": 1
+      },
+      "archive_edit": {
+        "n": 19,
+        "solved": 19,
+        "exact_mode": 1
+      }
+    }
+  }
+]

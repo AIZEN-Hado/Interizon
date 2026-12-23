@@ -1,0 +1,89 @@
+{
+  "16609": {
+    "agreement": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 230.895,
+        "frontier": 155.071
+      }
+    },
+    "conflict": {
+      "answers": {
+        "conflict": 26
+      },
+      "median_us": {
+        "batch": 265.933,
+        "frontier": 173.169
+      }
+    },
+    "override": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 257.425,
+        "frontier": 88.984
+      }
+    }
+  },
+  "16633": {
+    "agreement": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 234.16,
+        "frontier": 165.643
+      }
+    },
+    "conflict": {
+      "answers": {
+        "conflict": 26
+      },
+      "median_us": {
+        "batch": 241.667,
+        "frontier": 156.869
+      }
+    },
+    "override": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 246.608,
+        "frontier": 75.487
+      }
+    }
+  },
+  "16657": {
+    "agreement": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 208.242,
+        "frontier": 157.712
+      }
+    },
+    "conflict": {
+      "answers": {
+        "conflict": 26
+      },
+      "median_us": {
+        "batch": 236.053,
+        "frontier": 163.064
+      }
+    },
+    "override": {
+      "answers": {
+        "resolved": 26
+      },
+      "median_us": {
+        "batch": 244.375,
+        "frontier": 77.596
+      }
+    }
+  }
+}

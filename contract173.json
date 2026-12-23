@@ -1,0 +1,2682 @@
+[
+  {
+    "id": 387,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "49:0",
+          "51:0",
+          "25:0",
+          "2:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "2:0",
+          "31:0",
+          "30:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "2:0",
+          "12:0",
+          "56:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "2:0",
+          "42:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "48:0",
+          "9:0",
+          "31:0",
+          "51:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 552,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "9:0",
+          "3:0",
+          "6:0",
+          "29:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "2:0",
+          "12:0",
+          "11:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "9:0",
+          "6:0",
+          "13:0",
+          "3:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "13:0",
+          "26:0",
+          "27:0",
+          "2:0"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "12:0",
+          "9:0",
+          "15:0",
+          "13:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 5,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "21:0",
+          "18:0",
+          "22:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "2:0",
+          "12:0",
+          "5:0",
+          "21:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "21:0",
+          "2:0",
+          "11:0",
+          "12:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "2:0",
+          "12:0",
+          "5:0",
+          "21:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "8:0",
+          "7:0",
+          "27:0",
+          "51:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 43,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "35:0",
+          "37:0",
+          "35:56"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "35:0",
+          "34:0",
+          "37:0",
+          "17:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "35:0",
+          "37:0",
+          "31:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "35:0",
+          "34:0",
+          "37:0",
+          "17:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "35:56",
+          "35:0",
+          "25:0",
+          "48:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 51,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "15:0",
+          "13:0",
+          "26:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "28:0",
+          "26:0",
+          "17:0",
+          "15:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "15:0",
+          "26:0",
+          "28:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "15:0",
+          "28:0",
+          "26:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "21:0",
+          "25:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 564,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "26:0",
+          "68:0",
+          "65:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "7:112",
+          "10:0",
+          "16:0",
+          "65:56"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "7:112",
+          "10:0",
+          "26:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "16:0",
+          "7:112",
+          "65:56"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "16:0",
+          "17:0",
+          "65:0",
+          "50:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 47,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "17:0",
+          "15:0",
+          "20:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "3:0",
+          "6:0",
+          "21:0",
+          "2:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "3:0",
+          "21:0",
+          "20:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "3:0",
+          "6:0",
+          "21:0",
+          "2:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "21:0",
+          "3:0",
+          "22:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 55,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "59:0",
+          "42:0",
+          "60:0",
+          "45:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "54:0",
+          "46:0",
+          "59:0",
+          "45:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "59:0",
+          "46:0",
+          "45:0",
+          "54:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "49:0",
+          "54:0",
+          "46:0",
+          "59:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "59:0",
+          "0:0",
+          "65:0",
+          "60:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 227,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "90:0",
+          "91:0",
+          "51:0",
+          "61:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "70:0",
+          "90:0",
+          "66:0",
+          "78:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "90:0",
+          "91:0",
+          "78:0",
+          "70:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "70:0",
+          "66:0",
+          "78:0",
+          "76:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 3,
+        "windows": [
+          "90:0",
+          "92:0",
+          "103:0",
+          "89:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 361,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "37:0",
+          "45:0",
+          "68:0",
+          "41:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "0:0",
+          "24:0",
+          "45:0",
+          "43:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "45:0",
+          "0:0",
+          "37:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "0:0",
+          "24:0",
+          "46:0",
+          "45:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "46:0",
+          "45:0",
+          "26:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 99,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "14:0",
+          "20:0",
+          "11:0",
+          "33:56"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "14:0",
+          "25:0",
+          "18:0",
+          "23:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "14:0",
+          "11:0",
+          "18:0",
+          "20:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "14:0",
+          "23:0",
+          "29:0",
+          "25:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "15:0",
+          "21:0",
+          "22:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 117,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "9:0",
+          "11:0",
+          "15:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "11:0",
+          "10:0",
+          "23:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "11:0",
+          "23:0",
+          "9:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "13:0",
+          "11:0",
+          "10:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "5:0",
+          "29:0",
+          "10:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 49,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "31:0",
+          "27:0",
+          "48:56",
+          "53:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "7:0",
+          "37:0",
+          "31:0",
+          "11:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "31:0",
+          "27:0",
+          "7:0",
+          "29:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "37:0",
+          "31:0",
+          "29:0",
+          "7:0"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "31:0",
+          "29:0",
+          "37:0",
+          "20:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 296,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "20:0",
+          "27:0",
+          "33:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "10:0",
+          "17:0",
+          "27:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "27:0",
+          "10:0",
+          "33:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "10:0",
+          "17:0",
+          "27:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "27:0",
+          "28:0",
+          "25:0",
+          "33:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 539,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "39:0",
+          "75:0",
+          "25:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "38:0",
+          "13:0",
+          "23:0",
+          "25:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "39:0",
+          "25:0",
+          "75:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "23:0",
+          "25:0",
+          "38:0",
+          "13:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 4,
+        "windows": [
+          "26:0",
+          "13:0",
+          "23:0",
+          "22:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 521,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "65:0",
+          "71:0",
+          "73:0",
+          "62:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "71:0",
+          "39:0",
+          "68:0",
+          "73:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "71:0",
+          "73:0",
+          "65:0",
+          "46:0"
+        ],
+        "cue_count": 3
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "71:0",
+          "68:0",
+          "73:0",
+          "15:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 4,
+        "windows": [
+          "71:0",
+          "68:0",
+          "70:0",
+          "72:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 58,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "29:0",
+          "4:0",
+          "56:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "56:0",
+          "54:0",
+          "25:0",
+          "32:56"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "56:0",
+          "4:0",
+          "24:0",
+          "32:56"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "56:0",
+          "54:0",
+          "25:0",
+          "24:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "25:0",
+          "18:0",
+          "31:0",
+          "24:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 301,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "24:0",
+          "41:0",
+          "51:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "18:0",
+          "23:0",
+          "41:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "41:0",
+          "18:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "18:0",
+          "34:0",
+          "23:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "39:0",
+          "37:0",
+          "5:0",
+          "41:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 57,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "37:0",
+          "36:0",
+          "9:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "36:0",
+          "13:0",
+          "29:0",
+          "23:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "36:0",
+          "37:0",
+          "29:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "36:0",
+          "23:0",
+          "14:0",
+          "37:0"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "37:0",
+          "36:0",
+          "12:0",
+          "16:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 392,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "2:0",
+          "10:0",
+          "15:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "2:0",
+          "9:0",
+          "8:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "2:0",
+          "16:0",
+          "8:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "9:0",
+          "2:0",
+          "19:0"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "0:0",
+          "5:0",
+          "21:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 85,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "1:0",
+          "7:0",
+          "25:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "7:0",
+          "11:0",
+          "18:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "7:0",
+          "11:0",
+          "1:0",
+          "25:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "7:0",
+          "11:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "14:0",
+          "4:0",
+          "22:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 46,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "60:0",
+          "28:0",
+          "39:0",
+          "18:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "43:0",
+          "41:0",
+          "46:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "34:0",
+          "39:0",
+          "60:0",
+          "43:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "41:0",
+          "43:0",
+          "44:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "39:0",
+          "41:56",
+          "37:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 31,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "13:0",
+          "28:0",
+          "11:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "28:0",
+          "12:0",
+          "13:0",
+          "0:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "28:0",
+          "13:0",
+          "11:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "13:0",
+          "28:0",
+          "0:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "12:0",
+          "13:0",
+          "8:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 395,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "79:0",
+          "75:0",
+          "85:0",
+          "77:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "88:0",
+          "32:0",
+          "76:0",
+          "86:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "88:0",
+          "85:0",
+          "75:0",
+          "79:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "88:0",
+          "32:0",
+          "76:0",
+          "151:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "79:0",
+          "23:0",
+          "42:0",
+          "78:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 558,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "33:0",
+          "4:0",
+          "5:0",
+          "10:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "11:0",
+          "4:0",
+          "14:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "10:0",
+          "4:0",
+          "11:0",
+          "33:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "14:0",
+          "29:56",
+          "11:0"
+        ],
+        "cue_count": 3
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 3,
+        "windows": [
+          "5:0",
+          "14:0",
+          "15:0",
+          "34:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 611,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:56",
+          "50:56",
+          "12:0",
+          "111:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "26:0",
+          "50:56",
+          "32:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "50:56",
+          "12:0",
+          "14:56",
+          "38:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "50:56",
+          "32:0",
+          "28:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "38:56",
+          "112:0",
+          "14:56"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 228,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "66:0",
+          "36:0",
+          "63:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "48:0",
+          "45:0",
+          "49:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "48:0",
+          "63:0",
+          "45:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "48:0",
+          "45:0",
+          "49:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "51:0",
+          "29:0",
+          "52:0",
+          "45:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 97,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "51:56",
+          "5:0",
+          "35:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "20:0",
+          "38:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "24:0",
+          "46:56",
+          "51:56"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "24:0",
+          "20:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "28:0",
+          "32:0",
+          "33:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 59,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "19:0",
+          "13:0",
+          "8:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "59:0",
+          "38:0",
+          "64:0",
+          "7:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "7:0",
+          "25:0",
+          "8:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "59:0",
+          "38:0",
+          "64:0",
+          "7:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "13:0",
+          "38:0",
+          "8:0",
+          "36:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 41,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "52:0",
+          "12:0",
+          "25:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "17:0",
+          "52:0",
+          "23:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "52:0",
+          "25:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "17:0",
+          "52:0",
+          "23:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "19:0",
+          "52:0",
+          "11:0",
+          "23:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 540,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "33:0",
+          "34:0",
+          "10:0",
+          "4:0"
+        ],
+        "cue_count": 3
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "11:0",
+          "33:0",
+          "30:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "33:0",
+          "34:0",
+          "19:0"
+        ],
+        "cue_count": 3
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "33:0",
+          "34:0",
+          "29:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "33:0",
+          "19:0",
+          "20:0",
+          "7:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 213,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "65:0",
+          "32:0",
+          "14:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "33:0",
+          "14:0",
+          "24:0",
+          "30:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "14:0",
+          "33:0",
+          "65:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "33:0",
+          "30:0",
+          "14:0",
+          "24:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "26:0",
+          "27:0",
+          "29:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 26,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "36:0",
+          "50:0",
+          "24:0",
+          "55:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "36:0",
+          "50:0",
+          "40:0",
+          "43:56"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "36:0",
+          "50:0",
+          "43:56",
+          "24:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "43:56",
+          "37:0",
+          "36:0",
+          "50:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "38:0",
+          "36:0",
+          "37:0",
+          "29:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 48,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "6:0",
+          "16:0",
+          "3:0",
+          "2:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "3:0",
+          "15:0",
+          "17:0",
+          "5:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "3:0",
+          "15:0",
+          "6:0",
+          "16:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "3:0",
+          "15:0",
+          "17:0",
+          "5:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "47:0",
+          "38:0",
+          "36:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 18,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "23:0",
+          "34:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "23:0",
+          "24:0",
+          "22:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "23:0",
+          "24:0",
+          "34:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "23:0",
+          "24:0",
+          "22:0"
+        ],
+        "cue_count": 0
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "48:0",
+          "44:0",
+          "45:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 537,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "70:0",
+          "73:0",
+          "68:0",
+          "69:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "73:0",
+          "69:0",
+          "22:0",
+          "70:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "73:0",
+          "70:0",
+          "69:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "73:0",
+          "22:0",
+          "70:0",
+          "24:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 4,
+        "windows": [
+          "69:0",
+          "72:0",
+          "73:0",
+          "71:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 1,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:0",
+          "60:56",
+          "55:0",
+          "61:0"
+        ],
+        "cue_count": 3
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:56",
+          "61:0",
+          "60:0",
+          "78:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:56",
+          "60:0",
+          "61:0",
+          "55:0"
+        ],
+        "cue_count": 3
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:56",
+          "61:0",
+          "60:0",
+          "76:0"
+        ],
+        "cue_count": 4
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:0",
+          "84:0",
+          "60:56",
+          "87:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 546,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "66:0",
+          "43:56",
+          "19:0",
+          "42:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "43:56",
+          "43:0",
+          "19:56",
+          "42:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "43:56",
+          "66:0",
+          "43:0",
+          "42:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "43:0",
+          "43:56",
+          "19:56",
+          "42:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 3,
+        "windows": [
+          "74:0",
+          "72:0",
+          "73:0",
+          "68:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 465,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "53:0",
+          "62:0",
+          "64:0",
+          "101:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "62:0",
+          "53:0",
+          "55:0",
+          "58:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "53:0",
+          "62:0",
+          "58:0",
+          "55:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "58:0",
+          "62:0",
+          "53:0",
+          "55:0"
+        ],
+        "cue_count": 1
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "101:0",
+          "54:0",
+          "51:0",
+          "0:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 42,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "50:0",
+          "61:0",
+          "93:0",
+          "53:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "28:0",
+          "77:0",
+          "29:0",
+          "52:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "61:0",
+          "53:0",
+          "28:0",
+          "50:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "61:0",
+          "28:0",
+          "95:0",
+          "77:0"
+        ],
+        "cue_count": 2
+      },
+      "trained_span": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "76:0",
+          "0:0",
+          "56:0",
+          "72:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  }
+]

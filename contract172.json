@@ -1,0 +1,3362 @@
+[
+  {
+    "id": 68,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "32:0",
+          "33:0",
+          "55:0",
+          "35:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "54:0",
+          "53:0",
+          "33:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "33:0",
+          "32:0",
+          "35:0",
+          "34:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "53:0",
+          "45:0",
+          "65:0",
+          "32:0"
+        ],
+        "cue_count": 4
+      }
+    }
+  },
+  {
+    "id": 127,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 4,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "11:0",
+          "39:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "24:0",
+          "29:0",
+          "20:0",
+          "13:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "13:0",
+          "24:0",
+          "11:0",
+          "29:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "24:0",
+          "29:0",
+          "20:0",
+          "13:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 389,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "8:0",
+          "5:0",
+          "4:0",
+          "14:0"
+        ],
+        "cue_count": 3
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "11:0",
+          "4:0",
+          "0:0",
+          "14:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "5:0",
+          "8:0",
+          "11:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "11:0",
+          "5:0",
+          "4:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 23,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 4,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "80:0",
+          "60:0",
+          "79:0",
+          "29:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "80:0",
+          "85:0",
+          "65:0",
+          "81:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "80:0",
+          "85:0",
+          "60:0",
+          "63:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "85:0",
+          "80:0",
+          "69:0",
+          "65:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 412,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "79:0",
+          "47:0",
+          "20:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "16:0",
+          "23:0",
+          "51:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "16:0",
+          "47:0",
+          "20:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "16:0",
+          "51:0",
+          "25:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 432,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "64:112",
+          "16:0",
+          "19:0",
+          "53:56"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "21:0",
+          "16:0",
+          "18:56"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "19:0",
+          "18:56",
+          "64:112"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "18:56",
+          "21:0",
+          "19:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 555,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "33:0",
+          "33:56",
+          "13:0",
+          "5:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:0",
+          "33:56",
+          "31:0",
+          "17:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "33:56",
+          "5:0",
+          "13:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "33:56",
+          "5:0",
+          "31:0",
+          "17:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 129,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 4,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "28:0",
+          "21:0",
+          "20:0",
+          "17:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "21:0",
+          "26:0",
+          "32:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "21:0",
+          "28:0",
+          "17:0",
+          "20:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "26:0",
+          "24:0",
+          "32:0",
+          "17:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 11,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "47:0",
+          "48:0",
+          "50:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "47:0",
+          "10:0",
+          "16:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "47:0",
+          "24:0",
+          "48:0",
+          "50:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "47:0",
+          "10:0",
+          "16:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 21,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "16:0",
+          "7:0",
+          "37:0",
+          "52:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "15:0",
+          "13:0",
+          "38:0",
+          "45:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "7:0",
+          "15:0",
+          "38:0",
+          "37:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "15:0",
+          "13:0",
+          "39:0",
+          "27:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 289,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "20:0",
+          "19:0",
+          "13:0",
+          "34:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "19:0",
+          "9:0",
+          "28:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "19:0",
+          "20:0",
+          "9:0",
+          "28:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "19:0",
+          "28:0",
+          "9:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 596,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "65:0",
+          "94:0",
+          "68:0",
+          "63:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "94:0",
+          "10:0",
+          "85:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "94:0",
+          "85:0",
+          "14:0",
+          "6:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "94:0",
+          "64:0",
+          "10:0",
+          "85:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 40,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "20:0",
+          "12:0",
+          "21:0",
+          "16:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "18:0",
+          "14:0",
+          "17:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "18:0",
+          "16:0",
+          "20:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "18:0",
+          "14:0",
+          "17:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 4,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "3:0",
+          "15:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "5:0",
+          "12:0",
+          "0:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "5:0",
+          "11:0",
+          "3:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:0",
+          "6:0",
+          "12:0",
+          "9:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 476,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "6:0",
+          "19:0",
+          "38:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "6:0",
+          "5:0",
+          "13:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "6:0",
+          "5:0",
+          "20:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "13:0",
+          "6:0",
+          "5:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 446,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "2:0",
+          "6:0",
+          "12:0",
+          "7:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "1:0",
+          "3:0",
+          "4:0",
+          "12:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "2:0",
+          "3:0",
+          "6:0",
+          "1:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "1:0",
+          "3:0",
+          "4:0",
+          "12:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 62,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "70:0",
+          "73:0",
+          "38:0",
+          "69:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "42:0",
+          "38:0",
+          "37:0",
+          "35:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "38:0",
+          "73:0",
+          "42:0",
+          "37:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "73:0",
+          "42:0",
+          "38:0",
+          "37:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 600,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "15:0",
+          "7:0",
+          "24:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "15:0",
+          "0:0",
+          "12:0",
+          "24:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "15:0",
+          "12:0",
+          "24:0",
+          "7:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "15:0",
+          "0:0",
+          "12:0",
+          "24:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 543,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "20:0",
+          "10:56",
+          "21:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "10:56",
+          "20:0",
+          "10:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "10:56",
+          "20:0",
+          "10:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "20:0",
+          "10:0",
+          "10:56"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 433,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "5:56",
+          "2:0",
+          "6:0",
+          "23:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:56",
+          "8:0",
+          "9:0",
+          "22:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "5:56",
+          "2:0",
+          "6:0",
+          "40:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "7:0",
+          "5:56",
+          "26:0",
+          "8:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 455,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "10:0",
+          "16:0",
+          "11:0",
+          "1:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "11:0",
+          "10:0",
+          "0:0",
+          "1:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "10:0",
+          "11:0",
+          "16:0",
+          "1:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "11:0",
+          "10:0",
+          "0:0",
+          "1:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 138,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "18:0",
+          "16:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "24:0",
+          "29:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "12:0",
+          "24:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "9:0",
+          "24:0",
+          "14:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 444,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "77:0",
+          "88:0",
+          "76:0",
+          "86:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "88:0",
+          "77:0",
+          "76:0",
+          "85:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "77:0",
+          "88:0",
+          "76:0",
+          "86:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "79:0",
+          "88:0",
+          "77:0",
+          "76:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 67,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "26:0",
+          "45:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "10:0",
+          "14:0",
+          "0:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "10:0",
+          "25:0",
+          "26:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "10:0",
+          "14:0",
+          "0:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 321,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "7:0",
+          "11:0",
+          "13:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "13:0",
+          "12:0",
+          "25:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "13:0",
+          "25:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "15:0",
+          "16:0",
+          "13:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 606,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 7,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "29:0",
+          "63:0",
+          "5:0",
+          "88:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "43:0",
+          "30:0",
+          "33:0",
+          "53:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "43:0",
+          "33:0",
+          "30:0",
+          "53:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "53:0",
+          "43:0",
+          "30:0",
+          "48:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 549,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:0",
+          "10:0",
+          "83:0",
+          "56:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "33:0",
+          "42:0",
+          "44:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "41:0",
+          "26:0",
+          "42:0",
+          "10:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "42:0",
+          "41:0",
+          "44:56",
+          "33:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 591,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "15:0",
+          "37:56",
+          "33:56",
+          "63:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "13:0",
+          "33:56",
+          "73:56",
+          "26:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "33:56",
+          "15:0",
+          "32:56",
+          "13:0"
+        ],
+        "cue_count": 3
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "13:0",
+          "33:56",
+          "26:0",
+          "33:0"
+        ],
+        "cue_count": 4
+      }
+    }
+  },
+  {
+    "id": 401,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "10:0",
+          "9:0",
+          "40:0",
+          "1:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "1:0",
+          "38:0",
+          "25:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "6:0",
+          "1:0",
+          "10:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "3:0",
+          "1:0",
+          "38:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 6,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "32:0",
+          "33:0",
+          "9:0",
+          "28:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "32:0",
+          "23:0",
+          "33:0",
+          "22:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "32:0",
+          "33:0",
+          "23:0",
+          "22:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "23:0",
+          "21:0",
+          "32:0",
+          "33:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 38,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "49:0",
+          "31:0",
+          "66:0",
+          "108:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:0",
+          "28:0",
+          "22:0",
+          "35:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "49:0",
+          "20:0",
+          "28:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "60:0",
+          "62:0",
+          "28:0",
+          "22:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 22,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "27:0",
+          "14:0",
+          "36:0",
+          "26:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "33:0",
+          "29:0",
+          "13:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "34:0",
+          "33:0",
+          "27:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "34:0",
+          "33:0",
+          "18:0",
+          "17:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 526,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "58:0",
+          "8:0",
+          "29:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "10:0",
+          "8:0",
+          "58:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "58:0",
+          "8:0",
+          "10:0",
+          "29:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "4:0",
+          "10:0",
+          "8:0",
+          "58:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 165,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "40:0",
+          "14:0",
+          "17:0",
+          "8:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "36:0",
+          "11:0",
+          "22:0",
+          "24:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "40:0",
+          "14:0",
+          "11:0",
+          "22:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "36:0",
+          "11:0",
+          "22:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 80,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "31:0",
+          "36:0",
+          "37:0",
+          "24:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "6:0",
+          "31:0",
+          "34:0",
+          "37:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "31:0",
+          "37:0",
+          "6:0",
+          "24:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "31:0",
+          "29:0",
+          "6:0",
+          "34:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 354,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "34:0",
+          "63:0",
+          "21:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "33:0",
+          "34:0",
+          "26:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "34:0",
+          "33:0",
+          "41:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "34:0",
+          "32:0",
+          "33:0",
+          "27:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 496,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "24:0",
+          "64:0",
+          "29:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "24:0",
+          "36:0",
+          "8:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "24:0",
+          "8:0",
+          "29:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "24:0",
+          "46:0",
+          "32:0",
+          "37:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 225,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "14:0",
+          "10:0",
+          "19:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "10:0",
+          "14:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "10:0",
+          "14:0",
+          "16:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "16:0",
+          "10:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 408,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "16:0",
+          "30:0",
+          "33:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "15:0",
+          "0:0",
+          "9:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "16:0",
+          "9:0",
+          "19:112"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "17:0",
+          "19:112",
+          "15:0",
+          "0:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 53,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 4,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "49:56",
+          "43:56",
+          "49:0",
+          "8:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "8:0",
+          "49:56",
+          "25:0",
+          "38:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "49:56",
+          "8:0",
+          "49:0",
+          "43:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "8:0",
+          "38:0",
+          "46:0",
+          "49:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 8,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "44:0",
+          "11:0",
+          "13:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "7:0",
+          "12:0",
+          "34:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "31:0",
+          "7:0",
+          "11:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "12:0",
+          "31:0",
+          "7:0",
+          "34:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 60,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "8:0",
+          "10:0",
+          "27:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "12:0",
+          "11:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "8:0",
+          "12:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "13:0",
+          "12:0",
+          "11:0",
+          "14:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 357,
+    "hypothesis": "nda-20",
+    "label": "Entailment",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "24:0",
+          "15:0",
+          "27:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "15:0",
+          "24:0",
+          "23:0"
+        ],
+        "cue_count": 3
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "15:0",
+          "24:0",
+          "27:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "15:0",
+          "23:0",
+          "17:0"
+        ],
+        "cue_count": 4
+      }
+    }
+  },
+  {
+    "id": 76,
+    "hypothesis": "nda-7",
+    "label": "Entailment",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:0",
+          "8:0",
+          "17:0",
+          "39:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "2:0",
+          "23:0",
+          "52:0",
+          "31:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "39:0",
+          "10:0",
+          "2:0",
+          "23:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "23:0",
+          "2:0",
+          "31:0",
+          "52:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 293,
+    "hypothesis": "nda-7",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "6:0",
+          "16:0",
+          "12:0",
+          "10:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "5:0",
+          "19:0",
+          "6:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "6:0",
+          "12:0",
+          "19:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "5:0",
+          "19:0",
+          "6:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 400,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "66:0",
+          "13:0",
+          "41:0",
+          "36:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "22:0",
+          "21:56",
+          "31:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "22:0",
+          "16:0",
+          "21:56",
+          "13:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "16:0",
+          "31:0",
+          "34:56",
+          "22:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 30,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "131:0",
+          "129:0",
+          "66:0",
+          "119:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "131:0",
+          "119:0",
+          "107:0",
+          "105:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "131:0",
+          "119:0",
+          "105:0",
+          "129:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "105:0",
+          "131:0",
+          "119:0",
+          "141:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 90,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "22:0",
+          "14:0",
+          "15:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "14:0",
+          "17:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "14:0",
+          "22:0",
+          "17:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "24:0",
+          "14:0",
+          "17:0",
+          "11:0"
+        ],
+        "cue_count": 0
+      }
+    }
+  },
+  {
+    "id": 498,
+    "hypothesis": "nda-20",
+    "label": "NotMentioned",
+    "gold_spans": 0,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "30:0",
+          "29:0",
+          "26:0",
+          "34:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "29:0",
+          "35:0",
+          "41:0",
+          "27:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "29:0",
+          "26:0",
+          "30:0",
+          "34:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "29:0",
+          "17:0",
+          "34:0",
+          "35:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 181,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "33:0",
+          "37:0",
+          "39:0",
+          "38:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "37:0",
+          "38:0",
+          "29:0",
+          "15:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 2,
+        "windows": [
+          "37:0",
+          "38:0",
+          "39:0",
+          "33:0"
+        ],
+        "cue_count": 0
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "29:0",
+          "37:0",
+          "38:0",
+          "30:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 471,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "43:0",
+          "28:0",
+          "35:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "23:0",
+          "20:0",
+          "29:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "35:0",
+          "28:0",
+          "20:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "39:0",
+          "35:0",
+          "23:0",
+          "20:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 77,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "24:0",
+          "33:0",
+          "31:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "22:0",
+          "27:0",
+          "18:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "22:0",
+          "24:0",
+          "27:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "30:0",
+          "22:0",
+          "27:0",
+          "18:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 78,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 2,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "28:0",
+          "27:0",
+          "18:0",
+          "7:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "28:0",
+          "10:0",
+          "4:0",
+          "22:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "28:0",
+          "10:0",
+          "22:0",
+          "26:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "28:0",
+          "10:0",
+          "4:0",
+          "22:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 452,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "1:0",
+          "2:0",
+          "20:0",
+          "4:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "2:0",
+          "8:0",
+          "13:0",
+          "15:0"
+        ],
+        "cue_count": 0
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "2:0",
+          "4:0",
+          "1:0",
+          "13:56"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "2:0",
+          "4:0",
+          "8:0",
+          "13:0"
+        ],
+        "cue_count": 1
+      }
+    }
+  },
+  {
+    "id": 451,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "47:0",
+          "22:0",
+          "24:0",
+          "56:0"
+        ],
+        "cue_count": 0
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "52:0",
+          "47:0",
+          "27:0",
+          "32:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "47:0",
+          "22:0",
+          "27:0",
+          "52:0"
+        ],
+        "cue_count": 1
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "27:0",
+          "52:0",
+          "47:0",
+          "42:0"
+        ],
+        "cue_count": 2
+      }
+    }
+  },
+  {
+    "id": 2,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "81:0",
+          "74:0",
+          "49:0",
+          "64:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "74:0",
+          "64:0",
+          "23:0",
+          "49:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "74:0",
+          "64:0",
+          "49:0",
+          "23:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "23:0",
+          "49:0",
+          "74:0",
+          "24:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 429,
+    "hypothesis": "nda-7",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "22:0",
+          "17:0",
+          "38:0",
+          "18:0"
+        ],
+        "cue_count": 3
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "16:0",
+          "17:0",
+          "7:0",
+          "12:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "17:0",
+          "16:0",
+          "22:0",
+          "7:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "17:0",
+          "22:0",
+          "16:0",
+          "18:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 307,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "5:0",
+          "57:0",
+          "52:0",
+          "25:0"
+        ],
+        "cue_count": 1
+      },
+      "dense": {
+        "any_source": true,
+        "complete": true,
+        "correct_span_count": 1,
+        "windows": [
+          "12:0",
+          "14:0",
+          "40:0",
+          "32:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "57:0",
+          "12:0",
+          "52:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "14:0",
+          "31:0",
+          "57:0",
+          "12:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  },
+  {
+    "id": 542,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 3,
+    "methods": {
+      "bm25": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 1,
+        "windows": [
+          "32:0",
+          "35:0",
+          "34:0",
+          "43:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "35:0",
+          "32:0",
+          "31:0",
+          "30:0"
+        ],
+        "cue_count": 1
+      },
+      "fusion": {
+        "any_source": true,
+        "complete": false,
+        "correct_span_count": 2,
+        "windows": [
+          "32:0",
+          "35:0",
+          "31:0",
+          "43:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "35:0",
+          "23:0",
+          "43:0",
+          "42:0"
+        ],
+        "cue_count": 4
+      }
+    }
+  },
+  {
+    "id": 497,
+    "hypothesis": "nda-20",
+    "label": "Contradiction",
+    "gold_spans": 1,
+    "methods": {
+      "bm25": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "12:0",
+          "31:0",
+          "16:0"
+        ],
+        "cue_count": 2
+      },
+      "dense": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "25:0",
+          "21:0",
+          "22:0"
+        ],
+        "cue_count": 2
+      },
+      "fusion": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "25:0",
+          "22:0",
+          "21:0"
+        ],
+        "cue_count": 2
+      },
+      "scope_cue": {
+        "any_source": false,
+        "complete": false,
+        "correct_span_count": 0,
+        "windows": [
+          "18:0",
+          "21:0",
+          "25:0",
+          "20:0"
+        ],
+        "cue_count": 3
+      }
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "16913": {
+    "conflicts": 180,
+    "full_refs": 920,
+    "minimal_refs": 360,
+    "n": 300,
+    "resolved_after": 100,
+    "reopened": 180
+  },
+  "16939": {
+    "conflicts": 180,
+    "full_refs": 920,
+    "minimal_refs": 360,
+    "n": 300,
+    "resolved_after": 100,
+    "reopened": 180
+  },
+  "16971": {
+    "conflicts": 180,
+    "full_refs": 920,
+    "minimal_refs": 360,
+    "n": 300,
+    "resolved_after": 100,
+    "reopened": 180
+  }
+}

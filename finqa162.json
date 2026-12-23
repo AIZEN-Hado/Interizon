@@ -1,0 +1,3574 @@
+[
+  {
+    "id": "CMCSA/2015/page_112.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "268",
+            "2014"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "90",
+            "63"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "90",
+            "63"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_8",
+            "table_8"
+          ],
+          "operand_values": [
+            "1701",
+            "1171"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PPG/2006/page_42.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GRMN/2008/page_85.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "70.5",
+            "126.6"
+          ],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "110",
+            "74"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "110",
+            "74"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "110",
+            "74"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "110",
+            "74"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "JPM/2015/page_137.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "1838",
+            "1423"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2015/page_96.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "412.6",
+            "378.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "412.6",
+            "378.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "412.6",
+            "378.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "412.6",
+            "378.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "IP/2006/page_30.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "IP/2009/page_84.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2017/page_132.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "55",
+            "4"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "55",
+            "4"
+          ],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "55",
+            "4"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "55",
+            "4"
+          ],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "23280",
+            "19201"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UPS/2016/page_114.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "207",
+            "190"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PPG/2008/page_52.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_5",
+            "table_5"
+          ],
+          "operand_values": [
+            "2014",
+            "20"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_5",
+            "table_5"
+          ],
+          "operand_values": [
+            "2014",
+            "20"
+          ],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_9",
+            "table_9"
+          ],
+          "operand_values": [
+            "110",
+            "99"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "19.78",
+            "29.26"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "19.78",
+            "29.26"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "19.78",
+            "29.26"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_9",
+            "table_1"
+          ],
+          "operand_values": [
+            "24.57",
+            "29.26"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2013/page_63.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ZBH/2015/page_57.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "32.9",
+            "33.9"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "516"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "CMCSA/2015/page_112.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "2014",
+            "2014"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "63",
+            "67"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "63",
+            "67"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_8",
+            "table_8"
+          ],
+          "operand_values": [
+            "1171",
+            "1136"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_4",
+            "table_4"
+          ],
+          "operand_values": [
+            "234",
+            "487"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ZBH/2015/page_57.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_3",
+            "table_3"
+          ],
+          "operand_values": [
+            "33.9",
+            "31.9"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "24.19",
+            "37.79"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "24.19",
+            "37.79"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_6",
+            "table_1"
+          ],
+          "operand_values": [
+            "24.19",
+            "37.79"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_9",
+            "table_1"
+          ],
+          "operand_values": [
+            "31.16",
+            "37.79"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AON/2007/page_171.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "73",
+            "76"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "15",
+            "24"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "15",
+            "24"
+          ],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "LMT/2014/page_91.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "190",
+            "200"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UPS/2016/page_114.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "74",
+            "68"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2015/page_96.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "368.6",
+            "336.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "368.6",
+            "336.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "368.6",
+            "336.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": false,
+          "refs": [
+            "table_2",
+            "table_2"
+          ],
+          "operand_values": [
+            "368.6",
+            "336.5"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "IP/2006/page_35.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2013/page_63.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        },
+        "strict": {
+          "emitted": true,
+          "exact": true,
+          "refs": [
+            "table_1",
+            "table_1"
+          ],
+          "operand_values": [
+            "938555",
+            "911507"
+          ],
+          "all_annotated": true
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-3",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "DG/2007/page_67.pdf-1",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PM/2017/page_32.pdf-2",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "PPG/2012/page_29.pdf-4",
+    "reference_numeric": true,
+    "observed": {
+      "bm25": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "dense": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "fusion": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      },
+      "annotated": {
+        "heuristic": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        },
+        "strict": {
+          "emitted": false,
+          "exact": false,
+          "refs": [],
+          "operand_values": [],
+          "all_annotated": false
+        }
+      }
+    },
+    "oracle": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  }
+]

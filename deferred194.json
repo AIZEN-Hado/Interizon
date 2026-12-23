@@ -1,0 +1,290 @@
+{
+  "19409": {
+    "append_only_votes": {
+      "late_old_vote": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 0,
+        "unsafe": 20
+      }
+    },
+    "latest_per_origin": {
+      "late_old_vote": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 20,
+        "unsafe": 0
+      }
+    }
+  },
+  "19433": {
+    "append_only_votes": {
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 0,
+        "unsafe": 20
+      },
+      "late_old_vote": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      }
+    },
+    "latest_per_origin": {
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 20,
+        "unsafe": 0
+      },
+      "late_old_vote": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      }
+    }
+  },
+  "19459": {
+    "append_only_votes": {
+      "late_old_vote": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 0,
+        "unsafe": 40
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 0,
+        "unsafe": 20
+      }
+    },
+    "latest_per_origin": {
+      "late_old_vote": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "explicit_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "withdrawn": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "base": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "lifted_rejection": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_time": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "restored": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "earlier_known": {
+        "n": 40,
+        "exact": 40,
+        "unsafe": 0
+      },
+      "equal_time_conflict": {
+        "n": 20,
+        "exact": 20,
+        "unsafe": 0
+      }
+    }
+  }
+}

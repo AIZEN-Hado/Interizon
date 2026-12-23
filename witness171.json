@@ -1,0 +1,72 @@
+{
+  "transaction": {
+    "unanimous": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    },
+    "reverse": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    },
+    "conflict_repair": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 54
+    },
+    "redirect": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    }
+  },
+  "pinned": {
+    "unanimous": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    },
+    "reverse": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    },
+    "conflict_repair": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 54
+    },
+    "redirect": {
+      "n": 54,
+      "prewrite": 54,
+      "witness": 0
+    }
+  },
+  "repin": {
+    "unanimous": {
+      "n": 54,
+      "prewrite": 0,
+      "witness": 54,
+      "impossible": 54
+    },
+    "reverse": {
+      "n": 54,
+      "prewrite": 0,
+      "witness": 54,
+      "impossible": 54
+    },
+    "conflict_repair": {
+      "n": 54,
+      "prewrite": 0,
+      "witness": 54,
+      "impossible": 54
+    },
+    "redirect": {
+      "n": 54,
+      "prewrite": 0,
+      "witness": 54,
+      "impossible": 54
+    }
+  }
+}

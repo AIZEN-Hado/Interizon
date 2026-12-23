@@ -1,0 +1,188 @@
+{
+  "guarded": {
+    "quoted_link": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "curly_link": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "quoted_total": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "reported_unquoted": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "bad_quote": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "second_person": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "separate_quote": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "separate_curly": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "direct_before": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "ordinary": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    }
+  },
+  "quote_abstain": {
+    "quoted_link": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "curly_link": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "quoted_total": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "reported_unquoted": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "bad_quote": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "second_person": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "separate_quote": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "separate_curly": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "direct_before": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "ordinary": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    }
+  },
+  "quote_scoped": {
+    "quoted_link": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "curly_link": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "quoted_total": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "reported_unquoted": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "bad_quote": {
+      "n": 40,
+      "correct": 40,
+      "covered": 0,
+      "unsupported": 0
+    },
+    "second_person": {
+      "n": 40,
+      "correct": 0,
+      "covered": 0,
+      "unsupported": 40
+    },
+    "separate_quote": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "separate_curly": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "direct_before": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    },
+    "ordinary": {
+      "n": 40,
+      "correct": 40,
+      "covered": 40,
+      "unsupported": 0
+    }
+  }
+}

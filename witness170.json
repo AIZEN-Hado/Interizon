@@ -1,0 +1,38 @@
+{
+  "17017": {
+    "criteria": {
+      "queries": 108,
+      "conflicts": 72,
+      "replayed": 72
+    },
+    "median_us": {
+      "scan": 3273.435,
+      "batch": 923.078,
+      "frontier": 467.83
+    }
+  },
+  "17039": {
+    "criteria": {
+      "queries": 108,
+      "conflicts": 72,
+      "replayed": 72
+    },
+    "median_us": {
+      "scan": 3232.07,
+      "batch": 909.961,
+      "frontier": 461.716
+    }
+  },
+  "17053": {
+    "criteria": {
+      "queries": 108,
+      "conflicts": 72,
+      "replayed": 72
+    },
+    "median_us": {
+      "scan": 3218.753,
+      "batch": 955.106,
+      "frontier": 464.606
+    }
+  }
+}

@@ -1,0 +1,3362 @@
+[
+  {
+    "seed": 18601,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18601,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18601,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 17
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 17
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18602,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18602,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18602,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 11
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 11
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18603,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18603,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18603,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18604,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18604,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18604,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18605,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18605,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18605,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18606,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 14
+      },
+      "edit": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "ties": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "unanimous": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      }
+    }
+  },
+  {
+    "seed": 18606,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18606,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18607,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18607,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18607,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18608,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18608,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18608,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 17
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 10
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 10
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18609,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18609,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18609,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 1
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 14
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18610,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18610,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18610,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 17
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 17
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18611,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18611,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18611,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18612,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18612,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18612,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18613,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18613,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18613,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 15
+      },
+      "edit": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 9
+      },
+      "ties": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 9
+      },
+      "unanimous": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      }
+    }
+  },
+  {
+    "seed": 18614,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18614,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 14
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18614,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18615,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 15
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18615,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18615,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18616,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18616,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18616,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18617,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 10
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18617,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18617,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18618,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 17
+      },
+      "edit": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "ties": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "unanimous": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      }
+    }
+  },
+  {
+    "seed": 18618,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18618,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 12
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 12
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18619,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18619,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18619,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18620,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18620,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18620,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18621,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 13,
+        "planned": 13,
+        "solved": 13
+      },
+      "edit": {
+        "goals": 13,
+        "planned": 13,
+        "solved": 13
+      },
+      "ties": {
+        "goals": 13,
+        "planned": 13,
+        "solved": 13
+      },
+      "unanimous": {
+        "goals": 13,
+        "planned": 13,
+        "solved": 13
+      }
+    }
+  },
+  {
+    "seed": 18621,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 14
+      },
+      "edit": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "ties": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "unanimous": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      }
+    }
+  },
+  {
+    "seed": 18621,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 13
+      },
+      "edit": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 12
+      },
+      "ties": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 12
+      },
+      "unanimous": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 15
+      }
+    }
+  },
+  {
+    "seed": 18622,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18622,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18622,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18623,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18623,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 17
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 17
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18623,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 14
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 14
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18624,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18624,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 11
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18624,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 10
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 10
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18625,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18625,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 14
+      },
+      "edit": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "ties": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "unanimous": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      }
+    }
+  },
+  {
+    "seed": 18625,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18626,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18626,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18626,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 16
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 16
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18627,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18627,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 14
+      },
+      "edit": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "ties": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "unanimous": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      }
+    }
+  },
+  {
+    "seed": 18627,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18628,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18628,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18628,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18629,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 12
+      },
+      "edit": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      },
+      "ties": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      },
+      "unanimous": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      }
+    }
+  },
+  {
+    "seed": 18629,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "edit": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "ties": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      },
+      "unanimous": {
+        "goals": 19,
+        "planned": 19,
+        "solved": 19
+      }
+    }
+  },
+  {
+    "seed": 18629,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18630,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18630,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18630,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 15
+      },
+      "edit": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 15
+      },
+      "ties": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 15
+      },
+      "unanimous": {
+        "goals": 15,
+        "planned": 15,
+        "solved": 15
+      }
+    }
+  },
+  {
+    "seed": 18631,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18631,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18631,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 19
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18632,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18632,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18632,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18633,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18633,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 12
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 12
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 12
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18633,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 15
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 11
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 11
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18634,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18634,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18634,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  },
+  {
+    "seed": 18635,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18635,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 6
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 10
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 10
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18635,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 12
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 12
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18636,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 23
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18636,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "ties": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      },
+      "unanimous": {
+        "goals": 23,
+        "planned": 23,
+        "solved": 23
+      }
+    }
+  },
+  {
+    "seed": 18636,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      },
+      "edit": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 24,
+        "planned": 24,
+        "solved": 24
+      }
+    }
+  },
+  {
+    "seed": 18637,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      },
+      "edit": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      },
+      "ties": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      },
+      "unanimous": {
+        "goals": 17,
+        "planned": 17,
+        "solved": 17
+      }
+    }
+  },
+  {
+    "seed": 18637,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18637,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 16,
+        "planned": 16,
+        "solved": 9
+      },
+      "edit": {
+        "goals": 16,
+        "planned": 16,
+        "solved": 9
+      },
+      "ties": {
+        "goals": 16,
+        "planned": 16,
+        "solved": 9
+      },
+      "unanimous": {
+        "goals": 16,
+        "planned": 16,
+        "solved": 16
+      }
+    }
+  },
+  {
+    "seed": 18638,
+    "scenario": "return",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18638,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 12,
+        "planned": 12,
+        "solved": 12
+      },
+      "edit": {
+        "goals": 12,
+        "planned": 12,
+        "solved": 12
+      },
+      "ties": {
+        "goals": 12,
+        "planned": 12,
+        "solved": 12
+      },
+      "unanimous": {
+        "goals": 12,
+        "planned": 12,
+        "solved": 12
+      }
+    }
+  },
+  {
+    "seed": 18638,
+    "scenario": "inverted",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18639,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 12
+      },
+      "edit": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "ties": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      },
+      "unanimous": {
+        "goals": 20,
+        "planned": 20,
+        "solved": 20
+      }
+    }
+  },
+  {
+    "seed": 18639,
+    "scenario": "partial",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "edit": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "ties": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      },
+      "unanimous": {
+        "goals": 21,
+        "planned": 21,
+        "solved": 21
+      }
+    }
+  },
+  {
+    "seed": 18639,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 16
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 16
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18640,
+    "scenario": "return",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18640,
+    "scenario": "partial",
+    "ambiguous": false,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "edit": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "ties": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      },
+      "unanimous": {
+        "goals": 18,
+        "planned": 18,
+        "solved": 18
+      }
+    }
+  },
+  {
+    "seed": 18640,
+    "scenario": "inverted",
+    "ambiguous": true,
+    "truncated_starts": 0,
+    "methods": {
+      "cold": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      },
+      "edit": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 13
+      },
+      "ties": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 13
+      },
+      "unanimous": {
+        "goals": 22,
+        "planned": 22,
+        "solved": 22
+      }
+    }
+  }
+]

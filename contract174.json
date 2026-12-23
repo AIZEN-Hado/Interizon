@@ -1,0 +1,3228 @@
+{
+  "thresholds": {
+    "confidence": 0.5,
+    "guard": 0.5
+  },
+  "rows": [
+    {
+      "id": 36,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 36,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 157,
+      "hypothesis": "nda-7",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 157,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 584,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 584,
+      "hypothesis": "nda-20",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 50,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 50,
+      "hypothesis": "nda-20",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 523,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 523,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 336,
+      "hypothesis": "nda-7",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 336,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 65,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 65,
+      "hypothesis": "nda-20",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 74,
+      "hypothesis": "nda-7",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 74,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 25,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 25,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 24,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 24,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 585,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 585,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 218,
+      "hypothesis": "nda-7",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 218,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 52,
+      "hypothesis": "nda-7",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 52,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 565,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 565,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 310,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 310,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 544,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 544,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 83,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 83,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 493,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 493,
+      "hypothesis": "nda-20",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 66,
+      "hypothesis": "nda-7",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 66,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 190,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 190,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 413,
+      "hypothesis": "nda-7",
+      "label": "Contradiction",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 413,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 212,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 212,
+      "hypothesis": "nda-20",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        }
+      }
+    },
+    {
+      "id": 84,
+      "hypothesis": "nda-7",
+      "label": "Entailment",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": true,
+          "asserted": true,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": true
+        },
+        "trained_confidence": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": false,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    },
+    {
+      "id": 84,
+      "hypothesis": "nda-20",
+      "label": "NotMentioned",
+      "metrics": {
+        "bm25_raw": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "bm25_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "dense_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "dense_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_raw": {
+          "exact": false,
+          "asserted": true,
+          "wrong_assertion": true,
+          "unsupported_assertion": true,
+          "evidence_correct": false
+        },
+        "trained_confidence": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        },
+        "trained_guard": {
+          "exact": true,
+          "asserted": false,
+          "wrong_assertion": false,
+          "unsupported_assertion": false,
+          "evidence_correct": false
+        }
+      }
+    }
+  ]
+}

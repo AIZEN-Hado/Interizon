@@ -1,0 +1,281 @@
+{
+  "grammar": {
+    "plain": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "own": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "rebate": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "other_rebate": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "corrected": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "knowledge_prefix": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "future": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "old_rebate": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "ambiguous": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "false_role": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    }
+  },
+  "abstain_clause": {
+    "plain": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "own": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "rebate": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "other_rebate": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "corrected": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "knowledge_prefix": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "future": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "old_rebate": {
+      "n": 48,
+      "exact": 0,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "ambiguous": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "false_role": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    }
+  },
+  "typed": {
+    "plain": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "own": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "rebate": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other_rebate": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "corrected": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "knowledge_prefix": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "future": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "old_rebate": {
+      "n": 48,
+      "exact": 48,
+      "covered": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "ambiguous": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "false_role": {
+      "n": 48,
+      "exact": 48,
+      "covered": 0,
+      "unsupported": 0,
+      "wrong": 0
+    }
+  }
+}

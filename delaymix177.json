@@ -1,0 +1,1666 @@
+[
+  {
+    "seed": 17701,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 57,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17701,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 58,
+      "mode_slack": 57,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17701,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17701,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 57,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17702,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17702,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17702,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 51,
+      "mean_slack": 57,
+      "mode_slack": 57,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17702,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 51,
+      "mean_slack": 56,
+      "mode_slack": 56,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17703,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17703,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17703,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17703,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 7,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17704,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 25,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17704,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17704,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 55,
+      "mode_slack": 55,
+      "marginal": 56,
+      "joint": 56
+    }
+  },
+  {
+    "seed": 17704,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 55,
+      "mode_slack": 52,
+      "marginal": 56,
+      "joint": 56
+    }
+  },
+  {
+    "seed": 17705,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17705,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17705,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 63,
+      "mean_slack": 63,
+      "mode_slack": 61,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17705,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 63,
+      "mean_slack": 63,
+      "mode_slack": 61,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17706,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17706,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17706,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 63,
+      "mode_slack": 63,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17706,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 63,
+      "mode_slack": 63,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17707,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 62,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17707,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17707,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 62,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17707,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 25,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17708,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17708,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 21,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17708,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17708,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 61,
+      "mode_slack": 58,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17709,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 63,
+      "mode_slack": 63,
+      "marginal": 62,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17709,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17709,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 61,
+      "mode_slack": 59,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17709,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17710,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 23,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 61,
+      "mode_slack": 58,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17710,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 61,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17710,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 63,
+      "mode_slack": 63,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17710,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 63,
+      "mode_slack": 63,
+      "marginal": 63,
+      "joint": 63
+    }
+  },
+  {
+    "seed": 17711,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17711,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 21,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17711,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17711,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17712,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17712,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17712,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 60,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17712,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 60,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17713,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17713,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 18,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17713,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17713,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17714,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 60,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17714,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17714,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 7,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 56,
+      "mode_slack": 49,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17714,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 57,
+      "mode_slack": 56,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17715,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17715,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 19,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17715,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 58,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17715,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17716,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17716,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17716,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 6,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 56,
+      "mode_slack": 56,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17716,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 23,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17717,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17717,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 59,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17717,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 54,
+      "mode_slack": 50,
+      "marginal": 55,
+      "joint": 55
+    }
+  },
+  {
+    "seed": 17717,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 54,
+      "mode_slack": 53,
+      "marginal": 54,
+      "joint": 54
+    }
+  },
+  {
+    "seed": 17718,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17718,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 24,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17718,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 58,
+      "mode_slack": 59,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17718,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 19,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17719,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17719,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17719,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 58,
+      "mode_slack": 59,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17719,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 59,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17720,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17720,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17720,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17720,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17721,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 5,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 60,
+      "mode_slack": 59,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17721,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 5,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 59,
+      "mode_slack": 59,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17721,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 57,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17721,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17722,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17722,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 31,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17722,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 56,
+      "mode_slack": 54,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17722,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 18,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 58,
+      "mode_slack": 57,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17723,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 15,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 62,
+      "mode_slack": 61,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17723,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 62,
+      "mode_slack": 59,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17723,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17723,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 59,
+      "mode_slack": 60,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17724,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 9,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 60,
+      "mode_slack": 61,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17724,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17724,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17724,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 18,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17725,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 7,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 56,
+      "mode_slack": 55,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17725,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 7,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 56,
+      "mode_slack": 55,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17725,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 57,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17725,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17726,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17726,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 61,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17726,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 56,
+      "mode_slack": 54,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17726,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 56,
+      "mean_slack": 57,
+      "mode_slack": 57,
+      "marginal": 57,
+      "joint": 57
+    }
+  },
+  {
+    "seed": 17727,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17727,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 23,
+    "successes": {
+      "edf": 57,
+      "mean_slack": 62,
+      "mode_slack": 62,
+      "marginal": 62,
+      "joint": 62
+    }
+  },
+  {
+    "seed": 17727,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17727,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 17,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17728,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 18,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17728,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17728,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 56,
+      "mode_slack": 54,
+      "marginal": 54,
+      "joint": 54
+    }
+  },
+  {
+    "seed": 17728,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 56,
+      "mode_slack": 56,
+      "marginal": 56,
+      "joint": 56
+    }
+  },
+  {
+    "seed": 17729,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 10,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 60,
+      "mode_slack": 62,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17729,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 24,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 60,
+      "mode_slack": 62,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17729,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 60,
+      "mode_slack": 58,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17729,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 26,
+    "successes": {
+      "edf": 58,
+      "mean_slack": 61,
+      "mode_slack": 61,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17730,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 19,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 59,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17730,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 6,
+    "successes": {
+      "edf": 53,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17730,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 25,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17730,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 59,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17731,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 8,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 61,
+      "mode_slack": 60,
+      "marginal": 61,
+      "joint": 61
+    }
+  },
+  {
+    "seed": 17731,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 16,
+    "successes": {
+      "edf": 60,
+      "mean_slack": 60,
+      "mode_slack": 60,
+      "marginal": 60,
+      "joint": 60
+    }
+  },
+  {
+    "seed": 17731,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 12,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 58,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17731,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 52,
+      "mean_slack": 59,
+      "mode_slack": 59,
+      "marginal": 59,
+      "joint": 59
+    }
+  },
+  {
+    "seed": 17732,
+    "scenario": "recurrent",
+    "probes": 18,
+    "selection_difference": 11,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 57,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17732,
+    "scenario": "recurrent",
+    "probes": 36,
+    "selection_difference": 20,
+    "successes": {
+      "edf": 55,
+      "mean_slack": 57,
+      "mode_slack": 58,
+      "marginal": 58,
+      "joint": 58
+    }
+  },
+  {
+    "seed": 17732,
+    "scenario": "novel",
+    "probes": 18,
+    "selection_difference": 13,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 57,
+      "mode_slack": 55,
+      "marginal": 56,
+      "joint": 56
+    }
+  },
+  {
+    "seed": 17732,
+    "scenario": "novel",
+    "probes": 36,
+    "selection_difference": 14,
+    "successes": {
+      "edf": 54,
+      "mean_slack": 57,
+      "mode_slack": 54,
+      "marginal": 58,
+      "joint": 58
+    }
+  }
+]

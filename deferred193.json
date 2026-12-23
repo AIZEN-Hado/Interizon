@@ -1,0 +1,752 @@
+{
+  "19313": {
+    "eager": {
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "one": {
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "fallback": {
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 10,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "pending": {
+      "effective_delay": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    }
+  },
+  "19331": {
+    "eager": {
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "one": {
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "fallback": {
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 10,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "pending": {
+      "duplicate": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    }
+  },
+  "19351": {
+    "eager": {
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "one": {
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 0,
+        "false_conflict": 10
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "fallback": {
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 0,
+        "wrong_claim": 10,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 0,
+        "wrong_claim": 30,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    },
+    "pending": {
+      "rejected": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "effective_delay": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "incomplete_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "base": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "confirmed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "future_rejection": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "duplicate": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "proposed": {
+        "n": 30,
+        "exact": 30,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "verified_conflict": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      },
+      "late_old": {
+        "n": 10,
+        "exact": 10,
+        "wrong_claim": 0,
+        "false_conflict": 0
+      }
+    }
+  }
+}

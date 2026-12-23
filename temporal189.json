@@ -1,0 +1,564 @@
+{
+  "n_fit": 8956,
+  "groups": 34,
+  "metrics": {
+    "recency_single": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 8,
+        "false_support": 8,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 3
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 10,
+        "false_support": 10,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 29,
+        "false_support": 29,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 10
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 26,
+        "correct": 26,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "recency_corroborate": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 8,
+        "false_support": 8,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 3
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 10,
+        "false_support": 10,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 30,
+        "false_support": 30,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 10
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 26,
+        "correct": 26,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "recency_veto": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 5,
+        "false_support": 5,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 3
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 5,
+        "false_support": 5,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 15,
+        "false_support": 15,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 20,
+        "false_support": 20,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 10
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 21,
+        "correct": 21,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 5
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "temporal_bm25_single": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 27,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 2,
+        "correct": 2,
+        "wrong": 26,
+        "false_support": 26,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 29,
+        "false_support": 29,
+        "unknown_issued": 0,
+        "conflict": 1,
+        "contested": 15
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 29,
+        "correct": 29,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "temporal_bm25_corroborate": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 27,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 2,
+        "correct": 2,
+        "wrong": 26,
+        "false_support": 26,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 30,
+        "false_support": 30,
+        "unknown_issued": 0,
+        "conflict": 1,
+        "contested": 16
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 30,
+        "correct": 30,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "temporal_bm25_veto": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 15,
+        "false_support": 15,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 13,
+        "false_support": 13,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 15,
+        "false_support": 15,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 14,
+        "false_support": 14,
+        "unknown_issued": 0,
+        "conflict": 1,
+        "contested": 16
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 21,
+        "correct": 21,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "dense_single": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 27,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 26,
+        "false_support": 26,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 30,
+        "false_support": 30,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 16
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 29,
+        "correct": 29,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "dense_corroborate": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 27,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 26,
+        "false_support": 26,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 28,
+        "false_support": 27,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 31,
+        "false_support": 31,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 17
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 30,
+        "correct": 30,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    },
+    "dense_veto": {
+      "single_update": {
+        "n": 34,
+        "exact": 1,
+        "correct": 1,
+        "wrong": 15,
+        "false_support": 15,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 12
+      },
+      "double_update": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 13,
+        "false_support": 13,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 14
+      },
+      "conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 15,
+        "false_support": 15,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 13
+      },
+      "double_conflict": {
+        "n": 34,
+        "exact": 0,
+        "correct": 0,
+        "wrong": 14,
+        "false_support": 14,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 17
+      },
+      "late_report": {
+        "n": 34,
+        "exact": 21,
+        "correct": 21,
+        "wrong": 0,
+        "false_support": 0,
+        "unknown_issued": 0,
+        "conflict": 0,
+        "contested": 9
+      },
+      "not_applicable": {
+        "n": 34,
+        "exact": 33,
+        "correct": 0,
+        "wrong": 1,
+        "false_support": 0,
+        "unknown_issued": 1,
+        "conflict": 0,
+        "contested": 0
+      }
+    }
+  }
+}

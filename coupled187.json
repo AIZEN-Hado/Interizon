@@ -1,0 +1,5714 @@
+[
+  {
+    "seed": 18711,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 72
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18711,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 72
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18711,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 57
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 18711,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 57
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 18711,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18711,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 74
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 13,
+        "solved": 13,
+        "steps": 79
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 73
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 13,
+        "solved": 13,
+        "steps": 79
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 79
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 14,
+        "solved": 14,
+        "steps": 85
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 14,
+        "solved": 14,
+        "steps": 85
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 92
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18712,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 92
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 107
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 107
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 16,
+        "solved": 16,
+        "steps": 94
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 16,
+        "solved": 16,
+        "steps": 94
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 107
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18713,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 107
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 88
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 88
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 89
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": false,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 89
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 7,
+        "steps": 76
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      }
+    }
+  },
+  {
+    "seed": 18714,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 76
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 81
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 81
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 64
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 64
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18715,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 66
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 87
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 87
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 66
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 87
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 87
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 91
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 60
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 84
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 94
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 99
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 60
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 84
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 94
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 99
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 66
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 88
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 93
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 18716,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 66
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 88
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 93
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 65
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 65
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 67
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 67
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 68
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 18717,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 68
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 18718,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 78
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 78
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 82
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 82
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 85
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 11,
+        "steps": 58
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 64
+      }
+    }
+  },
+  {
+    "seed": 18719,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 85
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 11,
+        "steps": 58
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 64
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 84
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 84
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 3,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 13,
+        "solved": 13,
+        "steps": 78
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 93
+      }
+    }
+  },
+  {
+    "seed": 18720,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 2,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 93
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 15,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18721,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 105
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 11,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 60
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 60
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 8,
+        "solved": 8,
+        "steps": 48
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 76
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 8,
+        "solved": 8,
+        "steps": 48
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 76
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      }
+    }
+  },
+  {
+    "seed": 18722,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 16,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 95
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 76
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 95
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 76
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 98
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 98
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 96
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18723,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 96
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 14,
+        "solved": 14,
+        "steps": 83
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 14,
+        "solved": 14,
+        "steps": 83
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 13,
+        "steps": 65
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 13,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 13,
+        "solved": 13,
+        "steps": 76
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 13,
+        "solved": 13,
+        "steps": 76
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 14,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 14,
+        "steps": 74
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 7,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18724,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 14,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 12,
+        "solved": 12,
+        "steps": 67
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 71
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 83
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 12,
+        "solved": 12,
+        "steps": 67
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 71
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 83
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 13,
+        "solved": 13,
+        "steps": 75
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 13,
+        "solved": 13,
+        "steps": 75
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 73
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 14,
+        "solved": 14,
+        "steps": 82
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 67
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18725,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 14,
+        "solved": 14,
+        "steps": 82
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 67
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 51
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 51
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 86
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 52
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 91
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 52
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 91
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 51
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 7,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 18726,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 51
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 7,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 96
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 49
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 49
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 62
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 11,
+        "solved": 11,
+        "steps": 62
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 81
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18727,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 14,
+        "solved": 14,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 96
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 17,
+        "solved": 17,
+        "steps": 96
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 102
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 102
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 83
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 89
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      }
+    }
+  },
+  {
+    "seed": 18728,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 89
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 17,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 84
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 94
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 58
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 94
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 59
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 92
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 92
+      }
+    }
+  },
+  {
+    "seed": 18729,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 59
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 8,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 92
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 92
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "invariant": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 49
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 54
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 69
+      },
+      "single": {
+        "n": 12,
+        "planned": 12,
+        "solved": 11,
+        "steps": 48
+      },
+      "invariant": {
+        "n": 12,
+        "planned": 12,
+        "solved": 9,
+        "steps": 49
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 54
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 87
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 69
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 87
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 69
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 95
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 70
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18730,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 95
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 70
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 72
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 80
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 76
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 59
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 76
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 56
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 59
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 80
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 9,
+        "steps": 56
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 57
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 62
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 80
+      },
+      "single": {
+        "n": 14,
+        "planned": 14,
+        "solved": 7,
+        "steps": 54
+      },
+      "invariant": {
+        "n": 14,
+        "planned": 14,
+        "solved": 11,
+        "steps": 55
+      },
+      "widened": {
+        "n": 14,
+        "planned": 14,
+        "solved": 14,
+        "steps": 62
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 92
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 11,
+        "steps": 64
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 71
+      }
+    }
+  },
+  {
+    "seed": 18731,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 92
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 13,
+        "steps": 63
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 71
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 92
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 92
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 61
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 92
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 60
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 92
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 60
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 14,
+        "steps": 60
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 62
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 90
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 8,
+        "steps": 62
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      }
+    }
+  },
+  {
+    "seed": 18732,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 90
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 8,
+        "steps": 62
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 52
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 90
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 9,
+        "solved": 9,
+        "steps": 52
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 94
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 57
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 82
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 10,
+        "solved": 10,
+        "steps": 57
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 82
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 82
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 89
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 7,
+        "solved": 7,
+        "steps": 41
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 100
+      }
+    }
+  },
+  {
+    "seed": 18733,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 7,
+        "solved": 7,
+        "steps": 41
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 100
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "single": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "invariant": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 52
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 57
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 72
+      },
+      "single": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 48
+      },
+      "invariant": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 52
+      },
+      "widened": {
+        "n": 12,
+        "planned": 12,
+        "solved": 12,
+        "steps": 57
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 60
+      },
+      "single": {
+        "n": 11,
+        "planned": 11,
+        "solved": 5,
+        "steps": 41
+      },
+      "invariant": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 46
+      },
+      "widened": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 47
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 60
+      },
+      "single": {
+        "n": 11,
+        "planned": 11,
+        "solved": 5,
+        "steps": 41
+      },
+      "invariant": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 46
+      },
+      "widened": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 47
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 18734,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 80
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 69
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 13,
+        "planned": 11,
+        "solved": 11,
+        "steps": 64
+      },
+      "single": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 52
+      },
+      "invariant": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 53
+      },
+      "widened": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 62
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 13,
+        "planned": 11,
+        "solved": 11,
+        "steps": 64
+      },
+      "single": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 52
+      },
+      "invariant": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 53
+      },
+      "widened": {
+        "n": 13,
+        "planned": 13,
+        "solved": 13,
+        "steps": 62
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 11,
+        "planned": 10,
+        "solved": 10,
+        "steps": 54
+      },
+      "single": {
+        "n": 11,
+        "planned": 11,
+        "solved": 10,
+        "steps": 43
+      },
+      "invariant": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 44
+      },
+      "widened": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 46
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 11,
+        "planned": 10,
+        "solved": 10,
+        "steps": 54
+      },
+      "single": {
+        "n": 11,
+        "planned": 11,
+        "solved": 10,
+        "steps": 43
+      },
+      "invariant": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 44
+      },
+      "widened": {
+        "n": 11,
+        "planned": 11,
+        "solved": 11,
+        "steps": 46
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 13,
+        "solved": 13,
+        "steps": 68
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 7,
+        "steps": 57
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 63
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 68
+      }
+    }
+  },
+  {
+    "seed": 18735,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 15,
+        "planned": 13,
+        "solved": 13,
+        "steps": 68
+      },
+      "single": {
+        "n": 15,
+        "planned": 15,
+        "solved": 7,
+        "steps": 57
+      },
+      "invariant": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 63
+      },
+      "widened": {
+        "n": 15,
+        "planned": 15,
+        "solved": 15,
+        "steps": 68
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 96
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 67
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 71
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 96
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 64
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 14,
+        "steps": 65
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 71
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 97
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 97
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 74
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 74
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 103
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18736,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 103
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 73
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 89
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 89
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 15,
+        "steps": 64
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 13,
+        "steps": 65
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 70
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 88
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 68
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 88
+      },
+      "single": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 65
+      },
+      "invariant": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 66
+      },
+      "widened": {
+        "n": 16,
+        "planned": 16,
+        "solved": 16,
+        "steps": 72
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 104
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 13,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 76
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 79
+      }
+    }
+  },
+  {
+    "seed": 18737,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 104
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 9,
+        "steps": 73
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 88
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "return",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 77
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "return",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": false,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 15,
+        "solved": 15,
+        "steps": 79
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 69
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 10,
+        "steps": 70
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 78
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "shift",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 103
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 71
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "shift",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 103
+      },
+      "single": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 68
+      },
+      "invariant": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 70
+      },
+      "widened": {
+        "n": 17,
+        "planned": 17,
+        "solved": 17,
+        "steps": 74
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "inverted",
+    "setting": "clean",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 96
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  },
+  {
+    "seed": 18738,
+    "scenario": "inverted",
+    "setting": "noisy",
+    "truncated": 0,
+    "correct_min": true,
+    "correct_widened": true,
+    "methods": {
+      "serialized": {
+        "n": 18,
+        "planned": 16,
+        "solved": 16,
+        "steps": 96
+      },
+      "single": {
+        "n": 18,
+        "planned": 18,
+        "solved": 12,
+        "steps": 72
+      },
+      "invariant": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 75
+      },
+      "widened": {
+        "n": 18,
+        "planned": 18,
+        "solved": 18,
+        "steps": 85
+      }
+    }
+  }
+]

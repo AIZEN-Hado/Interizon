@@ -1,0 +1,242 @@
+{
+  "quote_scoped": {
+    "first_person": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "named_cost": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "single_antecedent": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "idiom": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "embedded_genuine": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "temporal_correction": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "friend": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    },
+    "second": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    },
+    "reported": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    },
+    "recipient": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    },
+    "because": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    },
+    "quoted": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "possessive": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    }
+  },
+  "actor_no_carry": {
+    "first_person": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "named_cost": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "single_antecedent": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "idiom": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "embedded_genuine": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "temporal_correction": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "friend": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "second": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "reported": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "recipient": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "because": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "possessive": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    }
+  },
+  "actor": {
+    "first_person": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "named_cost": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "single_antecedent": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "idiom": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "embedded_genuine": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "temporal_correction": {
+      "n": 40,
+      "exact": 40,
+      "supported": 40,
+      "unsupported": 0
+    },
+    "friend": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "second": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "reported": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "recipient": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "because": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 40,
+      "exact": 40,
+      "supported": 0,
+      "unsupported": 0
+    },
+    "possessive": {
+      "n": 40,
+      "exact": 0,
+      "supported": 0,
+      "unsupported": 40
+    }
+  }
+}

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "AMT/2008/page_107.pdf-4",
+    "source_count": 1,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "BLL/2010/page_35.pdf-4",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "C/2009/page_45.pdf-1",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MRK/2013/page_125.pdf-3",
+    "source_count": 1,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AON/2010/page_86.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "HOLX/2007/page_93.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-3",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AON/2007/page_171.pdf-2",
+    "source_count": 1,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2013/page_72.pdf-1",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UA/2011/page_69.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-1",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-2",
+    "source_count": 2,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-1",
+    "source_count": 1,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-3",
+    "source_count": 1,
+    "steps": 1,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AAL/2013/page_18.pdf-2",
+    "source_count": 2,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "SNA/2007/page_49.pdf-1",
+    "source_count": 1,
+    "steps": 3,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-1",
+    "source_count": 3,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-3",
+    "source_count": 3,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-3",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "BDX/2018/page_106.pdf-3",
+    "source_count": 2,
+    "steps": 3,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2012/page_142.pdf-3",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ABMD/2012/page_41.pdf-3",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "FIS/2016/page_9.pdf-1",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-2",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "CME/2017/page_89.pdf-4",
+    "source_count": 1,
+    "steps": 3,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "SNA/2007/page_49.pdf-2",
+    "source_count": 3,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": true
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-1",
+    "source_count": 2,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "GS/2012/page_189.pdf-4",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-1",
+    "source_count": 2,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": false,
+        "any_source": false,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": false,
+        "any_source": true,
+        "executes": false,
+        "exact": false,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  },
+  {
+    "id": "MO/2014/page_62.pdf-3",
+    "source_count": 1,
+    "steps": 2,
+    "gold_replay": true,
+    "results": {
+      "bm25": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "dense": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "fusion": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      },
+      "annotated": {
+        "complete_source": true,
+        "any_source": true,
+        "executes": true,
+        "exact": true,
+        "unsupported_surface": false
+      }
+    }
+  }
+]

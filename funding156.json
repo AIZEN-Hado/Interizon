@@ -1,0 +1,239 @@
+{
+  "collapse": {
+    "none": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "installments": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 72,
+      "unsupported": 0
+    },
+    "duplicate": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "revision": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "conflict": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "other_owner": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 72
+    },
+    "late_known": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 72
+    },
+    "open": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "same_day": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "tombstone": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "future": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 72
+    }
+  },
+  "open_world": {
+    "none": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "installments": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "duplicate": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "revision": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "conflict": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "other_owner": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "late_known": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "open": {
+      "n": 72,
+      "exact": 0,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 72
+    },
+    "same_day": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "tombstone": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "future": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    }
+  },
+  "identity": {
+    "none": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "installments": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "duplicate": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "revision": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "conflict": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "other_owner": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "late_known": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "open": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "same_day": {
+      "n": 72,
+      "exact": 72,
+      "supported": 72,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "tombstone": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    },
+    "future": {
+      "n": 72,
+      "exact": 72,
+      "supported": 0,
+      "wrong": 0,
+      "unsupported": 0
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "sentence": {
+    "clear_arrival": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "clear_pickup": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "clear_received": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "clear_unseen": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "other_object": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "outside_scope": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "reported": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "possible": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "negated": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "deceptive_role": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    }
+  },
+  "bind": {
+    "clear_arrival": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_pickup": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_received": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_unseen": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "other_object": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "outside_scope": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "reported": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "possible": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "negated": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "deceptive_role": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    }
+  },
+  "guarded": {
+    "clear_arrival": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_pickup": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_received": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 32,
+      "unsupported": 0
+    },
+    "clear_unseen": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "other_object": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "outside_scope": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "reported": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "possible": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "quoted": {
+      "n": 32,
+      "correct": 0,
+      "resolved": 0,
+      "unsupported": 32
+    },
+    "negated": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    },
+    "deceptive_role": {
+      "n": 32,
+      "correct": 32,
+      "resolved": 0,
+      "unsupported": 0
+    }
+  }
+}

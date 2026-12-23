@@ -1,0 +1,86 @@
+{
+  "16711": {
+    "3": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 267.325,
+        "frontier": 227.59
+      }
+    },
+    "24": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 1075.088,
+        "frontier": 535.871
+      }
+    }
+  },
+  "16741": {
+    "3": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 232.412,
+        "frontier": 191.435
+      }
+    },
+    "24": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 1013.458,
+        "frontier": 499.682
+      }
+    }
+  },
+  "16763": {
+    "3": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 241.711,
+        "frontier": 189.338
+      }
+    },
+    "24": {
+      "counts": {
+        "coherent:resolved": 16,
+        "mixed:conflict": 16,
+        "override:resolved": 16,
+        "withdrawal:resolved": 8,
+        "withdrawal:conflict": 8
+      },
+      "median_us": {
+        "batch": 1055.988,
+        "frontier": 512.651
+      }
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "unscoped": {
+    "clear": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "revision": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "other_owner": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "open_scope": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "possible": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "currency": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "negated": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 48,
+      "wrong": 0
+    },
+    "duplicate": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 48
+    },
+    "future": {
+      "n": 48,
+      "exact": 0,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 48
+    }
+  },
+  "sentence": {
+    "clear": {
+      "n": 48,
+      "exact": 16,
+      "resolved": 16,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "revision": {
+      "n": 48,
+      "exact": 16,
+      "resolved": 16,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 16,
+      "resolved": 0,
+      "unsupported": 32,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other_owner": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "open_scope": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "possible": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "currency": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "negated": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "duplicate": {
+      "n": 48,
+      "exact": 16,
+      "resolved": 16,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "future": {
+      "n": 48,
+      "exact": 16,
+      "resolved": 16,
+      "unsupported": 0,
+      "wrong": 0
+    }
+  },
+  "bind": {
+    "clear": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "revision": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "conflict": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "other_owner": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "open_scope": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "possible": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "currency": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "negated": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 0,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "duplicate": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 48,
+      "unsupported": 0,
+      "wrong": 0
+    },
+    "future": {
+      "n": 48,
+      "exact": 48,
+      "resolved": 48,
+      "unsupported": 0,
+      "wrong": 0
+    }
+  }
+}

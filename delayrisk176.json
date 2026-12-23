@@ -1,0 +1,1666 @@
+[
+  {
+    "seed": 17601,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17601,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 58,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17601,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17601,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17602,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17602,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17602,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 61,
+      "posterior_mean": 60,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17602,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 47,
+      "posterior_mode": 56,
+      "posterior_mean": 52,
+      "marginal_assignment": 55,
+      "joint_assignment": 55
+    }
+  },
+  {
+    "seed": 17603,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17603,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17603,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17603,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17604,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 59,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17604,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17604,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 56,
+      "posterior_mode": 56,
+      "posterior_mean": 56,
+      "marginal_assignment": 55,
+      "joint_assignment": 55
+    }
+  },
+  {
+    "seed": 17604,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17605,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17605,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17605,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 58,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17605,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 52,
+      "posterior_mean": 56,
+      "marginal_assignment": 52,
+      "joint_assignment": 52
+    }
+  },
+  {
+    "seed": 17606,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 51,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17606,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 55,
+      "posterior_mode": 55,
+      "posterior_mean": 58,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17606,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 51,
+      "posterior_mode": 54,
+      "posterior_mean": 54,
+      "marginal_assignment": 57,
+      "joint_assignment": 57
+    }
+  },
+  {
+    "seed": 17606,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17607,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 51,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17607,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17607,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 59,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17607,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17608,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17608,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17608,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17608,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17609,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17609,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 55,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17609,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17609,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 53,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17610,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17610,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 53,
+      "posterior_mode": 57,
+      "posterior_mean": 57,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17610,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17610,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17611,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17611,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 47,
+      "posterior_mode": 61,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17611,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17611,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 61,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17612,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17612,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17612,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17612,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17613,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 54,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17613,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17613,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17613,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17614,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17614,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17614,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 57,
+      "posterior_mean": 55,
+      "marginal_assignment": 54,
+      "joint_assignment": 54
+    }
+  },
+  {
+    "seed": 17614,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 50,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 57,
+      "joint_assignment": 57
+    }
+  },
+  {
+    "seed": 17615,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17615,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 55,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17615,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17615,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17616,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17616,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17616,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 45,
+      "posterior_mode": 51,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17616,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17617,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17617,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17617,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17617,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17618,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17618,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 52,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17618,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 59,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17618,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 58,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17619,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17619,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17619,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 53,
+      "posterior_mean": 58,
+      "marginal_assignment": 54,
+      "joint_assignment": 54
+    }
+  },
+  {
+    "seed": 17619,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 45,
+      "posterior_mode": 45,
+      "posterior_mean": 44,
+      "marginal_assignment": 52,
+      "joint_assignment": 52
+    }
+  },
+  {
+    "seed": 17620,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17620,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 48,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17620,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 58,
+      "marginal_assignment": 58,
+      "joint_assignment": 58
+    }
+  },
+  {
+    "seed": 17620,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 57,
+      "posterior_mean": 55,
+      "marginal_assignment": 55,
+      "joint_assignment": 55
+    }
+  },
+  {
+    "seed": 17621,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17621,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17621,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17621,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17622,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17622,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 58,
+      "posterior_mode": 58,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17622,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 51,
+      "posterior_mode": 52,
+      "posterior_mean": 54,
+      "marginal_assignment": 56,
+      "joint_assignment": 56
+    }
+  },
+  {
+    "seed": 17622,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 54,
+      "posterior_mode": 54,
+      "posterior_mean": 54,
+      "marginal_assignment": 55,
+      "joint_assignment": 55
+    }
+  },
+  {
+    "seed": 17623,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 56,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17623,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17623,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17623,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 53,
+      "posterior_mode": 53,
+      "posterior_mean": 49,
+      "marginal_assignment": 49,
+      "joint_assignment": 49
+    }
+  },
+  {
+    "seed": 17624,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 54,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17624,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 55,
+      "posterior_mode": 55,
+      "posterior_mean": 58,
+      "marginal_assignment": 56,
+      "joint_assignment": 56
+    }
+  },
+  {
+    "seed": 17624,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17624,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 45,
+      "posterior_mode": 45,
+      "posterior_mean": 52,
+      "marginal_assignment": 52,
+      "joint_assignment": 52
+    }
+  },
+  {
+    "seed": 17625,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17625,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 61,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17625,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 46,
+      "posterior_mode": 61,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17625,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 53,
+      "posterior_mode": 54,
+      "posterior_mean": 49,
+      "marginal_assignment": 54,
+      "joint_assignment": 54
+    }
+  },
+  {
+    "seed": 17626,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 61,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17626,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17626,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 59,
+      "marginal_assignment": 59,
+      "joint_assignment": 59
+    }
+  },
+  {
+    "seed": 17626,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17627,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17627,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17627,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17627,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17628,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17628,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17628,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 56,
+      "posterior_mode": 56,
+      "posterior_mean": 56,
+      "marginal_assignment": 55,
+      "joint_assignment": 55
+    }
+  },
+  {
+    "seed": 17628,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17629,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17629,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 62,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17629,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 56,
+      "posterior_mode": 56,
+      "posterior_mean": 56,
+      "marginal_assignment": 56,
+      "joint_assignment": 56
+    }
+  },
+  {
+    "seed": 17629,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 59,
+      "posterior_mode": 59,
+      "posterior_mean": 61,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17630,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17630,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17630,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 59,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17630,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17631,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 62,
+      "posterior_mean": 60,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17631,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 62,
+      "marginal_assignment": 62,
+      "joint_assignment": 62
+    }
+  },
+  {
+    "seed": 17631,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 57,
+      "posterior_mean": 60,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17631,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 57,
+      "posterior_mean": 53,
+      "marginal_assignment": 53,
+      "joint_assignment": 53
+    }
+  },
+  {
+    "seed": 17632,
+    "scenario": "recent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 62,
+      "posterior_mode": 62,
+      "posterior_mean": 61,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17632,
+    "scenario": "recurrent",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 60,
+      "posterior_mode": 60,
+      "posterior_mean": 60,
+      "marginal_assignment": 61,
+      "joint_assignment": 61
+    }
+  },
+  {
+    "seed": 17632,
+    "scenario": "partial",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 61,
+      "posterior_mode": 61,
+      "posterior_mean": 61,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  },
+  {
+    "seed": 17632,
+    "scenario": "novel",
+    "deadline": 5,
+    "probes": 18,
+    "successes": {
+      "cold_mode": 57,
+      "posterior_mode": 57,
+      "posterior_mean": 58,
+      "marginal_assignment": 60,
+      "joint_assignment": 60
+    }
+  }
+]

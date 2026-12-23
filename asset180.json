@@ -1,0 +1,10 @@
+{
+  "dnli_dev": {
+    "url": "https://huggingface.co/datasets/xksteven/dialogue_nli/resolve/34a0a57/dialogue_nli/dialogue_nli/dialogue_nli_dev.jsonl",
+    "sha256": "113b532f4ccd0afd51f205f6f836a955d438540b8c2f479acae7a3e979f3ad8a"
+  },
+  "dnli_test": {
+    "url": "https://huggingface.co/datasets/xksteven/dialogue_nli/resolve/34a0a57/dialogue_nli/dialogue_nli/dialogue_nli_test.jsonl",
+    "sha256": "543cfb9692920e24793741116c232e90d86bb6a36ff92c80f11a5dd5b39166b1"
+  }
+}

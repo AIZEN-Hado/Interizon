@@ -1,0 +1,118 @@
+{
+  "1c549ce4": {
+    "scope": "named_query",
+    "spans": [
+      {
+        "ref": [
+          "answer_4cb841a8_2",
+          10,
+          0
+        ],
+        "lo": 150,
+        "hi": 179,
+        "sha256": "e6107a7cf5a9b5d42898a927e8743d9ae8dc0a7278b2b8fae878a5f3c69a73dd",
+        "cents": 2000
+      },
+      {
+        "ref": [
+          "answer_4cb841a8_1",
+          8,
+          0
+        ],
+        "lo": 156,
+        "hi": 171,
+        "sha256": "e9023233e6a06f203d596d6af10076a6c5437046417974332077abfd745746b0",
+        "cents": 12000
+      }
+    ],
+    "visible_subtotal": 14000,
+    "oracle_named_manifest": {
+      "value": 14000,
+      "reason": "resolved"
+    }
+  },
+  "36b9f61e": {
+    "scope": "open_category",
+    "spans": [
+      {
+        "ref": [
+          "answer_ef74281f_2",
+          2,
+          0
+        ],
+        "lo": 224,
+        "hi": 251,
+        "sha256": "dd6704b4a1d9962dcdbd9bc1f733f0283b9e089cdadac1c0d6473c9e24dfb302",
+        "cents": 80000
+      },
+      {
+        "ref": [
+          "answer_ef74281f_1",
+          0,
+          0
+        ],
+        "lo": 209,
+        "hi": 249,
+        "sha256": "5dc61322beaa66dc6fa9af9a85835ba04bc2c5c8174193819bd38733abb98ba3",
+        "cents": 120000
+      },
+      {
+        "ref": [
+          "answer_ef74281f_3",
+          2,
+          0
+        ],
+        "lo": 319,
+        "hi": 347,
+        "sha256": "5140ccae6c381132b2e9ffd93cfb3ec05afc587689366a53497d6a84da280f44",
+        "cents": 50000
+      }
+    ],
+    "visible_subtotal": 250000,
+    "oracle_named_manifest": {
+      "value": null,
+      "reason": "open_scope"
+    }
+  },
+  "f0e564bc": {
+    "scope": "named_query",
+    "spans": [
+      {
+        "ref": [
+          "answer_cfcf5340_2",
+          0,
+          0
+        ],
+        "lo": 64,
+        "hi": 103,
+        "sha256": "8401a12c71587469a88e97aa688f369ccb09babe2d9f197a27f5f549119611c2",
+        "cents": 50000
+      },
+      {
+        "ref": [
+          "answer_cfcf5340_1",
+          0,
+          0
+        ],
+        "lo": 234,
+        "hi": 266,
+        "sha256": "a08043fd1b24c560725019e7c7f3ea8436b828514b8415e82538924015fa26b4",
+        "cents": 80000
+      }
+    ],
+    "visible_subtotal": 130000,
+    "oracle_named_manifest": {
+      "value": 130000,
+      "reason": "resolved"
+    }
+  },
+  "e5ba910e_abs": {
+    "scope": "missing_named_item",
+    "spans": [],
+    "visible_subtotal": null,
+    "oracle_named_manifest": {
+      "value": null,
+      "reason": "open_scope"
+    }
+  }
+}
