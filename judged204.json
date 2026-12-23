@@ -1,0 +1,33 @@
+{
+ "question": "Is the sentence still true of the new code?",
+ "judge": "Claude, shown sentence and code diff only; it may remember these public libraries",
+ "defect": "The first print showed the word 'statement' in place of each sentence, so diffs were seen before sentences; same sample, no label or score seen",
+ "false": {
+  "10": "warnings filters are no longer reset",
+  "15": "parameter Xt removed",
+  "19": "parameter normed removed",
+  "28": "check_pickle is deprecated",
+  "35": "contains is no longer used here",
+  "41": "parameter errors removed",
+  "43": "default is now 0, not 16KB",
+  "76": "checks SciPy now, not array_api_compat or NumPy",
+  "77": "list no longer complete: number underscores added",
+  "99": "num_proxies no longer used",
+  "100": "sample_weight is no longer a parameter",
+  "114": "now depends on show_exception, not args",
+  "117": "only spaces and tabs are stripped now"
+ },
+ "unclear": [
+  38,
+  47,
+  48,
+  49,
+  65,
+  72,
+  83,
+  89,
+  111,
+  118
+ ],
+ "n": 120
+}
