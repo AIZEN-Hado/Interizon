@@ -116,3 +116,42 @@ Smaller diffs make edit size less varied, so we expect less this time.
 4. It is within .05 of the engine trained on docstring labels.
 If 3 fails, the engine is not shown to beat the simplest rule and we say
 so.
+
+## 205. Result
+125 sentences could be judged; 30 had become false.
+
+| Rule | AUC against the reading |
+|---|---|
+| size of the edit | .684 [.581, .786] |
+| change shape, trained on docstring labels | .692 [.598, .781] |
+| engine, trained on docstring labels | .769 [.672, .859] |
+| **engine, trained on checkable facts only** | **.760 [.650, .854]** |
+| equation, trained on checkable facts only | .748 [.634, .848] |
+
+1. Held: 24% are false.
+2. Held: .760, lower limit .650.
+3. **Failed**: the lead over edit size is .076 [-.054, .204].
+4. Held: .009 below the engine trained on docstring labels.
+
+## What stands and what does not
+- Stands: a small model trained only on facts a parser can check detects
+  false prose on unseen projects, and does about as well as one trained
+  on thousands of docstring edits. The first version failed at this.
+- Stands: about a quarter of a function's changes are cosmetic, and only
+  about 2% of its statements become false after a real change. Expiring
+  memories because code changed discards almost only good ones.
+- Does not stand: that the engine beats the size of the edit. The lead
+  was positive in both readings and not significant in either.
+- Not a breakthrough. It ranks what to recheck; it cannot delete alone.
+- Not tested: agent notes, other languages, functions that vanished, or
+  whether an agent does better work with it. Both readings used one
+  judge, who saw the same seven projects.
+
+For the semantic tier this suggests: never expire on change; skip
+cosmetic edits; order the rest by this score and spend expensive checks
+(tests or a language model) from the top.
+
+Replay: clone the 20 projects as bare repositories, then
+`mine204.py REPOS OUT train`, `mine204.py REPOS OUT test`,
+`decay204.py TRAIN TEST`, `score204.py TRAIN TEST judge204_key.json`,
+`confirm205.py score TRAIN TEST judge205_key.json`.
