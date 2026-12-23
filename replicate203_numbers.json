@@ -1,0 +1,140 @@
+{
+ "dlg-cf6cd9c1-1127-444e-99b7-b65d428cb23e:25:num.pax": {
+  "slip": false
+ },
+ "dlg-1b698433-0f34-40b7-aa70-51be5aefe849:12:num.guests": {
+  "slip": false
+ },
+ "dlg-8170e994-dc88-4b69-8a89-49a216d71c6a:7:num.guests": {
+  "slip": false
+ },
+ "dlg-945cddc2-6f42-48ea-9e83-d4ec717a8a7d:24:num.rooms": {
+  "slip": false
+ },
+ "dlg-0fc44cc1-9a85-469d-97fa-8c128130f9dc:8:time.start": {
+  "slip": false
+ },
+ "dlg-16e57b3d-225b-468e-894d-0da1c8b45a5d:8:time.start": {
+  "slip": false
+ },
+ "dlg-1f4588c5-0e0e-4ff6-96aa-0eb634c6fd35:16:time.start": {
+  "slip": false
+ },
+ "dlg-217d4887-9a2a-41e6-b153-fdaabe7ca310:11:time.start": {
+  "slip": false
+ },
+ "dlg-2592a210-64c6-448a-b21a-e0074e90cf30:16:time.start": {
+  "slip": false
+ },
+ "dlg-2db45d02-43f7-473d-8c21-abd420d6f7b1:9:time.start": {
+  "slip": false
+ },
+ "dlg-2fbfe296-4bd7-468a-ad57-c89bef840a00:24:time.start": {
+  "slip": true
+ },
+ "dlg-30f2845f-6cd9-44e3-9128-407e44435aee:10:time.start": {
+  "slip": true
+ },
+ "dlg-380b2c0e-547f-4e86-b693-650b1d73f596:10:time.start": {
+  "slip": false
+ },
+ "dlg-4438a248-3308-497a-9a8c-4695c5d27f13:7:time.start": {
+  "slip": false
+ },
+ "dlg-47bc4878-7b27-4c64-bbb5-d0f55c389d64:12:time.start": {
+  "slip": false
+ },
+ "dlg-50865edd-c4e9-4d8a-a629-cbe95e22b43c:10:time.start": {
+  "slip": false
+ },
+ "dlg-5680fb58-f99c-4c67-a29e-5a85a3e65f88:9:time.start": {
+  "slip": false
+ },
+ "dlg-58ac198a-f563-4bc4-8d8a-acf0512c532f:10:time.start": {
+  "slip": true
+ },
+ "dlg-65de227a-9a07-4fa4-a36e-3bf511927c9e:5:time.start": {
+  "slip": false
+ },
+ "dlg-6b6164cf-92b8-4148-b3ed-0aec823ff111:12:time.start": {
+  "slip": false
+ },
+ "dlg-77be0c28-cf3e-483b-83cf-b74a1b807a99:13:time.start": {
+  "slip": false
+ },
+ "dlg-78cf5263-2b89-462b-adc5-3499071d2de7:21:time.start": {
+  "slip": true
+ },
+ "dlg-7b65af9f-c477-422a-a9a5-4333e47b2324:8:time.start": {
+  "slip": false
+ },
+ "dlg-81f25244-fec3-4c92-8b78-7cc4512ea425:23:time.start": {
+  "slip": false
+ },
+ "dlg-89b74ac4-94d1-49b3-baec-311ef43bc404:12:time.start": {
+  "slip": false
+ },
+ "dlg-8ab1a6cd-73b8-49da-8969-d7541f2cf91e:9:time.start": {
+  "slip": false
+ },
+ "dlg-9659337a-1bc9-4e04-af63-714fb9020a4e:10:time.start": {
+  "slip": false
+ },
+ "dlg-9bb8909b-c210-4b7a-a740-f45314fb7157:17:num.tickets": {
+  "slip": true
+ },
+ "dlg-9dd3508f-422e-4d6f-acf4-1ae46887e9ff:9:time.start": {
+  "slip": true
+ },
+ "dlg-a82f8685-d128-47c6-952d-f74e4ad7b763:9:time.start": {
+  "slip": false
+ },
+ "dlg-aefc40aa-5316-489f-9313-197bec5e8952:11:time.start": {
+  "slip": false
+ },
+ "dlg-b8fff904-8781-470c-99d1-67ff0e894fb0:22:time.start": {
+  "slip": true
+ },
+ "dlg-bbde7dde-e014-4262-a68c-0e86d48848c3:10:time.start": {
+  "slip": false
+ },
+ "dlg-be62bc62-e3d8-4b24-bb7b-463485a55cc2:8:time.start": {
+  "slip": false
+ },
+ "dlg-c24e74fc-8bc7-42c8-82df-222bddb80343:23:time.start": {
+  "slip": true
+ },
+ "dlg-c318fac1-675d-49e1-8262-ae82941912b4:19:time.start": {
+  "slip": true
+ },
+ "dlg-c8317d6e-894d-4601-999f-17fa7c82f601:12:time.start": {
+  "slip": false
+ },
+ "dlg-d14a9763-e3d3-48cb-a9fb-516aceeef9dd:8:time.start": {
+  "slip": false
+ },
+ "dlg-d563d79e-16b9-4040-a094-6323c3137783:11:time.start": {
+  "slip": false
+ },
+ "dlg-d8db67a5-bc53-446b-970a-cd593da2df82:12:time.start": {
+  "slip": false
+ },
+ "dlg-d97d94c8-c994-4b10-a76c-4327458faabf:14:time.start": {
+  "slip": true
+ },
+ "dlg-dd594d4b-69e7-44fa-b3e9-aacdf6651555:23:time.start": {
+  "slip": false
+ },
+ "dlg-dd594d4b-69e7-44fa-b3e9-aacdf6651555:25:time.start": {
+  "slip": false
+ },
+ "dlg-e872185d-9e66-4e9c-a7fe-dea8d05556f2:24:time.start": {
+  "slip": false
+ },
+ "dlg-ec05d523-36fb-4ef5-8ae8-511ccfd92079:9:time.start": {
+  "slip": false
+ },
+ "dlg-f78f4261-6922-46ea-86e5-a87f0f14d888:29:time.start": {
+  "slip": false
+ }
+}
