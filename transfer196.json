@@ -1,0 +1,317 @@
+{
+ "data": {
+  "sgd_train": "a4e78490f3013e116d186cc822d77343f1874269aff1e1f82aa1d9071c73b1da",
+  "train": "47f149175abf3bff2520cc4d625ed46444dfe11d5ab292ed8939daa6b88b3886",
+  "held": "182511bf526907e6a2c0a5201c95804583e49cda21714217577b4d57503b28b9",
+  "states": "d4c66523614af016c1d2dafa35b4a548c96cb9ffadb71338937b60ac51272fe5"
+ },
+ "split": "test",
+ "dialogues": 1000,
+ "n_fit": 74145,
+ "arms": {
+  "latest_any": {
+   "n": 48681,
+   "exact": 36851,
+   "false_memory": 10420,
+   "missed": 1410,
+   "known": 42328,
+   "answered": 47271,
+   "accuracy": 0.757,
+   "false_rate": 0.214,
+   "missed_rate": 0.029,
+   "gap_closed": -2.267
+  },
+  "latest_user": {
+   "n": 48681,
+   "exact": 42757,
+   "false_memory": 1398,
+   "missed": 4526,
+   "known": 42328,
+   "answered": 38381,
+   "accuracy": 0.8783,
+   "false_rate": 0.0287,
+   "missed_rate": 0.093,
+   "gap_closed": 0.0
+  },
+  "keyword": {
+   "n": 48681,
+   "exact": 39952,
+   "false_memory": 6304,
+   "missed": 2425,
+   "known": 42328,
+   "answered": 43395,
+   "accuracy": 0.8207,
+   "false_rate": 0.1295,
+   "missed_rate": 0.0498,
+   "gap_closed": -1.077
+  },
+  "proposal_only": {
+   "n": 48681,
+   "exact": 43718,
+   "false_memory": 1902,
+   "missed": 3061,
+   "known": 42328,
+   "answered": 40120,
+   "accuracy": 0.8981,
+   "false_rate": 0.0391,
+   "missed_rate": 0.0629,
+   "gap_closed": 0.37
+  },
+  "reply_only": {
+   "n": 48681,
+   "exact": 42655,
+   "false_memory": 1789,
+   "missed": 4237,
+   "known": 42328,
+   "answered": 38942,
+   "accuracy": 0.8762,
+   "false_rate": 0.0367,
+   "missed_rate": 0.087,
+   "gap_closed": -0.039
+  },
+  "grounded_expiring": {
+   "n": 48681,
+   "exact": 44104,
+   "false_memory": 1739,
+   "missed": 2838,
+   "known": 42328,
+   "answered": 40216,
+   "accuracy": 0.906,
+   "false_rate": 0.0357,
+   "missed_rate": 0.0583,
+   "gap_closed": 0.518
+  },
+  "grounded": {
+   "n": 48681,
+   "exact": 44171,
+   "false_memory": 1786,
+   "missed": 2724,
+   "known": 42328,
+   "answered": 40350,
+   "accuracy": 0.9074,
+   "false_rate": 0.0367,
+   "missed_rate": 0.056,
+   "gap_closed": 0.544
+  },
+  "oracle": {
+   "n": 48681,
+   "exact": 45362,
+   "false_memory": 1323,
+   "missed": 1996,
+   "known": 42328,
+   "answered": 40953,
+   "accuracy": 0.9318,
+   "false_rate": 0.0272,
+   "missed_rate": 0.041,
+   "gap_closed": 1.0
+  },
+  "transferred": {
+   "n": 48681,
+   "exact": 39693,
+   "false_memory": 5775,
+   "missed": 3213,
+   "known": 42328,
+   "answered": 41678,
+   "accuracy": 0.8154,
+   "false_rate": 0.1186,
+   "missed_rate": 0.066,
+   "gap_closed": -1.176
+  },
+  "ask_proposal": {
+   "n": 48681,
+   "exact": 45052,
+   "false_memory": 1411,
+   "missed": 2218,
+   "known": 42328,
+   "answered": 40731,
+   "accuracy": 0.9255,
+   "false_rate": 0.029,
+   "missed_rate": 0.0456,
+   "questions_per_dialogue": 0.965,
+   "gap_closed": 0.882
+  },
+  "ask_reply": {
+   "n": 48681,
+   "exact": 44174,
+   "false_memory": 1399,
+   "missed": 3108,
+   "known": 42328,
+   "answered": 39837,
+   "accuracy": 0.9074,
+   "false_rate": 0.0287,
+   "missed_rate": 0.0638,
+   "questions_per_dialogue": 0.998,
+   "gap_closed": 0.544
+  },
+  "ask_combined": {
+   "n": 48681,
+   "exact": 44990,
+   "false_memory": 1435,
+   "missed": 2256,
+   "known": 42328,
+   "answered": 40693,
+   "accuracy": 0.9242,
+   "false_rate": 0.0295,
+   "missed_rate": 0.0463,
+   "questions_per_dialogue": 0.949,
+   "gap_closed": 0.858
+  },
+  "ask_venue": {
+   "n": 48681,
+   "exact": 44997,
+   "false_memory": 1411,
+   "missed": 2273,
+   "known": 42328,
+   "answered": 40676,
+   "accuracy": 0.9243,
+   "false_rate": 0.029,
+   "missed_rate": 0.0467,
+   "questions_per_dialogue": 0.904,
+   "gap_closed": 0.86
+  },
+  "scarce_proposal": {
+   "n": 48681,
+   "exact": 44662,
+   "false_memory": 1468,
+   "missed": 2551,
+   "known": 42328,
+   "answered": 40395,
+   "accuracy": 0.9174,
+   "false_rate": 0.0302,
+   "missed_rate": 0.0524,
+   "questions_per_dialogue": 0.7,
+   "gap_closed": 0.731
+  },
+  "scarce_combined": {
+   "n": 48681,
+   "exact": 44912,
+   "false_memory": 1440,
+   "missed": 2329,
+   "known": 42328,
+   "answered": 40620,
+   "accuracy": 0.9226,
+   "false_rate": 0.0296,
+   "missed_rate": 0.0478,
+   "questions_per_dialogue": 0.745,
+   "gap_closed": 0.828
+  },
+  "ask_everything": {
+   "n": 48681,
+   "exact": 45294,
+   "false_memory": 1337,
+   "missed": 2050,
+   "known": 42328,
+   "answered": 40899,
+   "accuracy": 0.9304,
+   "false_rate": 0.0275,
+   "missed_rate": 0.0421,
+   "questions_per_dialogue": 3.015,
+   "gap_closed": 0.974
+  },
+  "ask_random": {
+   "n": 48681,
+   "exact": 43393,
+   "false_memory": 1367,
+   "missed": 3921,
+   "known": 42328,
+   "answered": 38991,
+   "accuracy": 0.8914,
+   "false_rate": 0.0281,
+   "missed_rate": 0.0805,
+   "questions_per_dialogue": 0.967,
+   "gap_closed": 0.245
+  }
+ },
+ "contrasts": {
+  "transferred-latest_user:exact": [
+   -6.294,
+   -6.979,
+   -5.644
+  ],
+  "transferred-latest_user:false_memory": [
+   8.991,
+   8.377,
+   9.573
+  ],
+  "grounded-latest_user:exact": [
+   2.905,
+   2.564,
+   3.262
+  ],
+  "grounded-latest_user:false_memory": [
+   0.797,
+   0.617,
+   0.987
+  ],
+  "grounded-proposal_only:exact": [
+   0.931,
+   0.61,
+   1.242
+  ],
+  "grounded-proposal_only:false_memory": [
+   -0.238,
+   -0.44,
+   -0.041
+  ],
+  "ask_proposal-latest_user:exact": [
+   4.714,
+   4.345,
+   5.081
+  ],
+  "ask_proposal-latest_user:false_memory": [
+   0.027,
+   -0.07,
+   0.121
+  ],
+  "ask_proposal-ask_random:exact": [
+   3.408,
+   3.065,
+   3.746
+  ],
+  "ask_proposal-ask_random:false_memory": [
+   0.09,
+   -0.015,
+   0.196
+  ],
+  "ask_proposal-grounded:exact": [
+   1.81,
+   1.535,
+   2.09
+  ],
+  "ask_proposal-grounded:false_memory": [
+   -0.77,
+   -0.963,
+   -0.583
+  ],
+  "ask_combined-ask_proposal:exact": [
+   -0.127,
+   -0.24,
+   -0.018
+  ],
+  "ask_combined-ask_proposal:false_memory": [
+   0.049,
+   -0.006,
+   0.113
+  ],
+  "ask_proposal-ask_venue:exact": [
+   0.113,
+   0.051,
+   0.195
+  ],
+  "ask_proposal-ask_venue:false_memory": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scarce_combined-scarce_proposal:exact": [
+   0.514,
+   0.329,
+   0.705
+  ],
+  "scarce_combined-scarce_proposal:false_memory": [
+   -0.058,
+   -0.124,
+   0.004
+  ]
+ }
+}

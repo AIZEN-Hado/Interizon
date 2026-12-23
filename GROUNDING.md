@@ -106,3 +106,55 @@ Frozen predictions for test, thresholds fixed in ASK:
 5. Reading the reply does not improve question choice at that budget
    (combined minus proposal within .5 points), and a rule with no
    learning, "ask when a venue is named", is within .5 points.
+
+### Result 196
+Frozen bc3d4bb, run once on 1,000 human test dialogues (48,681 reads).
+"Gap" is the share of the distance from user only to the oracle.
+
+| Arm | Accuracy | False memory | Gap | Questions per dialogue |
+|---|---:|---:|---:|---:|
+| Latest mention | .7570 | .2140 | below 0 | 0 |
+| User statements only | .8783 | .0287 | 0 | 0 |
+| Transferred from 195 | .8154 | .1186 | below 0 | 0 |
+| Pair, trained on human dialogues | .9074 | .0367 | .54 | 0 |
+| Random questions | .8914 | .0281 | .25 | .97 |
+| Ask by proposal type | .9255 | .0290 | .88 | .97 |
+| Ask when a venue is named | .9243 | .0290 | .86 | .90 |
+| Ask about everything | .9304 | .0275 | .97 | 3.02 |
+| Oracle admission | .9318 | .0272 | 1 | 0 |
+
+All five predictions held, including the failure. The transferred model
+lost 6.29 points to user only (95% bootstrap 5.64 to 6.98). Trained on
+human dialogues, automatic admission gained 2.91 points but added .80
+points of false memory. Targeted questions gained 4.71 points (4.35 to
+5.08) with no detectable change in false memory (.03, -.07 to .12), and
+beat equally many random questions by 3.41 (3.07 to 3.75).
+
+Reading the reply did not improve the choice of question at this
+budget (-.13). It helped only when questions were scarcer (+.51 at
+about .75 per dialogue). A rule with no learning was within .11 points.
+So the useful part is holding a proposal and asking about it, and the
+simplest question rule is nearly enough. Questions receive a truthful
+answer that the other arms never see, so gains over arms that do not
+ask are the value of asking, not of a better model. The matched random
+control is the fair comparison for the choice of question.
+
+## 197. Remove annotated user values
+Why trust 196 if user statements came from annotations? Read them from
+the raw message instead. The agent's own proposals and requests stay
+structured, because an agent knows what it said; the annotated list of
+domains in each dialogue is also kept. A linear reader scores values
+from a training lexicon, times, yes/no amenities and "don't care"
+replies. Admission models are cross-fitted on read rather than
+annotated values, and thresholds are unchanged from 196. Dev reading
+precision was .9215 and recall .8356. The 196 test dialogues are reused;
+their outcomes informed this design only through the decision to run it.
+
+Frozen predictions for test:
+
+1. Asking by proposal type gains at least 4 points over user only with
+   at most .5 points more false memory and 1.3 questions per dialogue.
+2. It beats equally many random questions by at least 2 points.
+3. It closes at least 60% of the gap to oracle admission.
+4. Automatic admission gains 1.5 to 4 points over user only and adds
+   at least .5 points of false memory.
