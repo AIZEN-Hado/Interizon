@@ -413,3 +413,27 @@ truth. Hold it as a new pending claim of user origin and look for a
 second independent mention later in the dialogue before asking again.
 Then test on people, not simulated answers: the same question in both
 forms, assigned at random.
+
+## 201. Does a second look help?
+Why does agree still miss facts? One slip of the tongue discards a
+correct proposal. On a mismatch, ask once more. "Recheck" keeps any
+value that two of three sources share: the proposal and both answers.
+"Strict" lets the second answer count only when it matches the
+proposal, because one person repeating a mistake is still one origin.
+The second answer copies the first with chance .5 (1 for recheck and .5
+for strict in the worst case, so those two rows are not comparable).
+"Same budget" spends the extra questions on more claims instead.
+
+Recheck was designed first and strict only after its dev result, so
+strict is a development choice. On dev, recheck gained .93 points over
+agree but added .53 of false memory. Strict gained .30 and added .05.
+The same simulated answers and reused test dialogues as 200 apply.
+Frozen predictions for test:
+
+1. Recheck is more accurate than agree but adds at least .3 points of
+   false memory.
+2. Strict gains .15 to .5 points over agree and adds at most .1 points
+   of false memory.
+3. Strict is no worse than agree at the same number of questions on
+   either measure (accuracy interval above zero, false-memory interval
+   not above zero).

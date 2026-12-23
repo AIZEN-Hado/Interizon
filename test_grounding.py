@@ -72,6 +72,13 @@ class Grounding(unittest.TestCase):
         self.assertEqual(clock('7:30 p.m.'),clock('at 7:30pm'))
         self.assertEqual(parse('num.tickets','Two tickets'),2)
         self.assertIsNone(parse('time.start','7:10pm or 9pm'))
+    def test_repeating_oneself_is_not_a_second_origin(self):
+        other=dialogue({'x-name':'a'},('great',{},{'x-name':'b'}))
+        run=lambda d,policy,repeat,same:play(d,venue,policy,0,repeat,0,0,.25,same)[1:4]
+        self.assertEqual(run(other,'recheck',0,1),[0,1,0])
+        self.assertEqual(run(other,'strict',0,1),[0,0,1])
+        self.assertEqual(run(other,'recheck',1,1),[1,0,0])
+        self.assertEqual(play(other,venue,'strict',0,1,0,0,.25,1)[-1],2)
 
 if __name__=='__main__':
     unittest.main()

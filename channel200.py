@@ -50,7 +50,19 @@ def build(root,out):
 def chance(*key):
     return int(sha256('|'.join(map(str,key)).encode()).hexdigest()[:12],16)/16**12
 
-def play(d,score,policy,catch,repeat,echo,draw,cut):
+def second_look(first,truth,proposal,right,repeat,echo,same,*key):
+    """Ask once more; keep a value only if two of proposal and both answers agree."""
+    if chance(*key,'same')<same:
+        again=first
+    elif chance(*key,'again')<repeat:
+        again=truth or None
+    else:
+        again=proposal if not right and chance(*key,'echo again')<echo else frozenset(('a third value',))
+    if again and again&proposal:
+        return proposal
+    return first if again and again&first else None
+
+def play(d,score,policy,catch,repeat,echo,draw,cut,same=0):
     pending=defaultdict(dict)
     memory=defaultdict(dict)
     seen=defaultdict(set)
@@ -84,8 +96,14 @@ def play(d,score,policy,catch,repeat,echo,draw,cut):
             else:
                 parrot=not right and chance(draw,d['id'],s,slot,step['turn'],'echo')<echo
                 answer=(truth or None) if u<repeat else p['value'] if parrot else OTHER
-                if policy=='agree' and answer and not answer&p['value']:
-                    answer=None
+                if policy in ('agree','recheck','strict') and answer and not answer&p['value']:
+                    first,answer=answer,None
+                    if policy!='agree':
+                        c['open']+=1
+                        answer=second_look(first,truth,p['value'],right,repeat,echo,same,
+                                           draw,d['id'],s,slot,step['turn'])
+                        if policy=='strict' and answer and not answer&p['value']:
+                            answer=None
             if answer:
                 memory[s][slot]=answer
                 pending[s].pop(slot,None)
@@ -98,9 +116,9 @@ def play(d,score,policy,catch,repeat,echo,draw,cut):
                      missed=guess is None and gold is not None,known=gold is not None,answered=guess is not None)
     return [c[f] for f in FIELDS]+[c['confirm'],c['open']]
 
-def table(data,score,policy,catch,repeat,echo,cut=ASK['ask_proposal'][1]):
+def table(data,score,policy,catch,repeat,echo,cut=ASK['ask_proposal'][1],same=0):
     draws=1 if policy=='never' or policy=='confirm' and catch in (0,1) else DRAWS
-    return np.mean([[play(d,score,policy,catch,repeat,echo,i,cut) for d in data] for i in range(draws)],0)
+    return np.mean([[play(d,score,policy,catch,repeat,echo,i,cut,same) for d in data] for i in range(draws)],0)
 
 def rates(t):
     a=t.sum(0)
