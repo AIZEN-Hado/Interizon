@@ -58,3 +58,61 @@ Then, blind to labels and scores, one judge (Claude) reads 120 test
 statements, half labelled dead, with the code before and after, and says
 whether each is still true. 7. Engine AUC against that judgment is at
 least .70.
+
+## 204. Result on the 7 unseen projects
+20,377 statements and 120,176 facts after real changes. Replay under a
+different hash seed is byte-identical.
+
+| Rule, statements | AUC | mean per project | inside one change |
+|---|---|---|---|
+| age | .580 | .557 | .500 |
+| size of the edit | .680 | .672 | .500 |
+| change shape, trained on docstring labels | .709 | .690 | .500 |
+| engine, trained on docstring labels | .735 | .730 | .638 |
+| **engine, trained on checkable facts only** | **.709** | **.696** | **.642 [.610, .674]** |
+| equation, trained on checkable facts only | .656 | .644 | .647 [.615, .679] |
+
+1. Held: 92.0% survive; 24.8% of changes are cosmetic, with .022 deaths
+   against .080.
+2. **Failed**: age AUC .580, above the .55 limit. Still weak.
+3. Held narrowly: .696 against .672. It lost to edit size on httpx,
+   sqlalchemy and werkzeug.
+4. Held: .647, lower limit .615.
+5. Held on the overall AUC (.026 below), but not on the per-project mean
+   (.034 below). We had not said which one counted.
+6. Held: .982. Not impressive: a removed name nearly decides it.
+7. Held: .782 [.614, .942] against the blind reading.
+
+### What the blind reading found
+Of 53 judged sentences labelled dead, only 13 had become false; 40 were
+rewordings of sentences that stayed true. Of 57 labelled alive, none was
+false. So about 1.8% of statements became false after a real change, not
+8%, and "expire whatever changed" would be wrong about 98% of the time.
+arXiv 2609.25130 reports a natural rate of 1.8% for test claims too.
+
+Edit size scored .632 on the same reading. The engine's lead of .150 has
+an interval of [-.037, .356], so it is **not established**. To catch 10
+of the 13, the engine would recheck about 17% of statements and edit size
+about 43%; that threshold was chosen after seeing the answers.
+
+Limits: one judge, a language model that may remember these libraries; a
+display bug showed diffs before sentences (labels and scores were unseen);
+120 sentences, 13 false; Python docstrings only.
+
+## 205. Confirming the lead: frozen before drawing the sample
+Why again? The number that matters, real falsehood, rested on 13 cases.
+The engine, its training data and its features stay exactly as in 204.
+We draw 130 new sentences from the 921 that were reworded or removed,
+since the reading found no falsehood elsewhere. We skip sentences already
+used, code examples, bare cross-references and diffs over 30 lines, so
+that each can be judged. The judge sees the sentence and the diff only.
+
+Among the 53 such cases in 204, engine AUC was .710 and edit size .516.
+Smaller diffs make edit size less varied, so we expect less this time.
+1. Between 15% and 40% of judged sentences are false.
+2. Engine trained only on checkable facts: AUC at least .62, lower 95%
+   limit above .50.
+3. Its lead over edit size is positive with the lower limit above 0.
+4. It is within .05 of the engine trained on docstring labels.
+If 3 fails, the engine is not shown to beat the simplest rule and we say
+so.

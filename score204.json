@@ -1,0 +1,48 @@
+{
+ "labelled dead: read as false / still true": [
+  13,
+  40
+ ],
+ "labelled alive: read as false / still true": [
+  0,
+  57
+ ],
+ "estimated share truly false after a real change": 0.0183,
+ "auc against the reading": {
+  "age": [
+   0.535,
+   0.353,
+   0.713
+  ],
+  "commits touching the file": [
+   0.479,
+   0.328,
+   0.647
+  ],
+  "size of the edit": [
+   0.632,
+   0.455,
+   0.786
+  ],
+  "change shape, human labels": [
+   0.684,
+   0.514,
+   0.837
+  ],
+  "engine, human labels": [
+   0.756,
+   0.581,
+   0.903
+  ],
+  "engine, checkable facts only": [
+   0.782,
+   0.614,
+   0.942
+  ],
+  "equation, checkable facts only": [
+   0.769,
+   0.579,
+   0.94
+  ]
+ }
+}
