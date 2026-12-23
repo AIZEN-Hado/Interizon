@@ -339,3 +339,38 @@ in 194. The callers were paid, followed scenarios and lost nothing if
 the booking was wrong, so people with real stakes may check more. One
 model judged the slips. Open re-asks measure repetition, not detected
 errors, and are not randomized against read-backs.
+
+## 200. Is a yes a second witness?
+Experiments 196-198 answered every question truthfully. 199 says people
+often accept a wrong value they hear. Why? A yes only echoes what the
+agent just said. In the terms of 193-194, it carries the agent's origin,
+not a new one. An answer to an open question ("which hotel did you
+want?") is produced by the listener, so it can be a second origin.
+
+Re-score the 198 reader with its frozen question rule under four
+policies. "Confirm" voices the proposal: a wrong value is rejected with
+chance 1/3. "Open" asks without voicing it and stores the answer, which
+is the settled value (or "none yet") with chance 39/46. "Agree" asks the
+same open question but remembers the answer only if it equals the
+proposal already held. Half of wrong open answers are assumed to echo
+the proposal anyway. "Worst" uses the 199 interval limits kindest to
+confirm (.5625) and harshest to open (.7178), with every wrong answer
+echoing. Twenty hash-seeded draws are averaged.
+
+These rates come from spoken order slips about times and counts, and
+are applied here to typed suggestions of places. That is an assumption,
+not a measurement; correct proposals are assumed always accepted. The
+comparison is a simulation on the reused 1,000 test dialogues.
+
+On dev, confirm gained 3.72 points of accuracy but added 2.15 points of
+false memory; open gained 4.73 and added 1.32; agree gained 4.12 and
+added .34. Frozen predictions for test:
+
+1. Confirm adds at least 1.5 points of false memory over no question.
+   This corrects the near-zero figure reported in 196-198.
+2. Agree adds at most .6 points of false memory while gaining at least
+   3 points of accuracy over no question.
+3. Agree is no less accurate than confirm (interval above zero) and
+   has at least 1.2 points less false memory.
+4. In the worst case agree still has less false memory than confirm
+   but is less accurate.

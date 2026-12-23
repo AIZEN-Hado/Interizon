@@ -1,7 +1,9 @@
 import unittest
 
+from channel200 import play
 from grounding195 import replay
 from memory198 import MemoryReader,stem
+from readback199 import clock,parse
 from transfer196 import ask_dialogue,canon,venue
 
 def dialogue(*steps):
@@ -54,6 +56,22 @@ class Grounding(unittest.TestCase):
         found={(k,v) for k,v,_ in reader.candidates(step,None,dict(requests={}),known)}
         self.assertEqual(found,{('taxi-departure','acorn'),('taxi-destination','acorn')})
         self.assertEqual([stem(w) for w in ('southern','museums','moderately','class')],['south','museum','moderate','class'])
+    def test_a_yes_is_weaker_than_an_independent_answer(self):
+        wrong=dialogue({'x-name':'a'},('great',{},{}))
+        run=lambda d,policy,catch=0,repeat=0,echo=0:play(d,venue,policy,catch,repeat,echo,0,.25)[1:4]
+        self.assertEqual(run(wrong,'confirm'),[0,1,0])
+        self.assertEqual(run(wrong,'open'),[0,1,0])
+        self.assertEqual(run(wrong,'agree'),[1,0,0])
+        self.assertEqual(run(wrong,'agree',echo=1),[0,1,0])
+        right=dialogue({'x-name':'a'},('great',{},{'x-name':'a'}))
+        self.assertEqual(run(right,'agree',repeat=1),[1,0,0])
+        other=dialogue({'x-name':'a'},('great',{},{'x-name':'b'}))
+        self.assertEqual(run(other,'agree',repeat=1),[0,0,1])
+        self.assertEqual(run(other,'open',repeat=1),[1,0,0])
+    def test_spoken_times_and_counts(self):
+        self.assertEqual(clock('7:30 p.m.'),clock('at 7:30pm'))
+        self.assertEqual(parse('num.tickets','Two tickets'),2)
+        self.assertIsNone(parse('time.start','7:10pm or 9pm'))
 
 if __name__=='__main__':
     unittest.main()
