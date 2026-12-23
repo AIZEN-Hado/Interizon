@@ -200,7 +200,8 @@ so reading user statements is now the larger problem.
 
 ## Reproduction and next experiment
 Run python -m unittest discover -q, then
-python verify_grounding.py SGD_ROOT MULTIWOZ_ROOT. MULTIWOZ_ROOT holds
+python verify_grounding.py SGD_ROOT MULTIWOZ_ROOT WOZ_DIALOGS_JSON.
+The last is Taskmaster-1 woz-dialogs.json. MULTIWOZ_ROOT holds
 2.2 train/dev/test folders, dialog_acts.json and v24/m24.zip.
 
 NEXT 198. Why does reading lose 16% of user statements? Split misses by
@@ -374,3 +375,41 @@ added .34. Frozen predictions for test:
    has at least 1.2 points less false memory.
 4. In the worst case agree still has less false memory than confirm
    but is less accurate.
+
+### Result 200
+Frozen 963773a, run once on test and reproduced under another hash seed.
+
+| Policy, about one question per dialogue | Accuracy | False memory | Missed |
+|---|---:|---:|---:|
+| No question | .8282 | .0336 | .1382 |
+| Confirm, truthful (assumed in 196-198) | .8794 | .0348 | .0858 |
+| Confirm, measured answers | .8668 | .0546 | .0787 |
+| Open, measured answers | .8763 | .0466 | .0771 |
+| Agree, measured answers | .8706 | .0369 | .0925 |
+| Confirm, worst case | .8708 | .0483 | .0809 |
+| Agree, worst case | .8601 | .0435 | .0964 |
+
+All four predictions held. Under measured answers, confirm adds 2.10
+points of false memory (95% dialogue bootstrap 1.86 to 2.34) and agree
+.33 (.26 to .41). Agree is also .38 points more accurate than confirm
+(.19 to .58). Intervals cover dialogue sampling only, not uncertainty in
+the 199 rates; the worst case covers that, and there agree loses 1.07
+points of accuracy while keeping .48 points less false memory. Open
+without the agreement check is the most accurate choice (.8763) when a
+false memory costs no more than a missing one.
+
+Correction to 196-198: their gains from asking assumed truthful
+answers. With measured answers the gain on this reader is 3.85 points,
+not 5.12, and false memory rises by 2.10 points, not .12.
+
+That people tend to agree with what they are told is well known outside
+this project, and no literature search was done, so no novelty is
+claimed. What is new here is a measured rate from calls and its effect
+on this memory rule: a yes should not count as a second origin.
+
+NEXT 201. Why should the agreement rule cost missed facts? When the open
+answer differs from the proposal it is discarded, though it may be the
+truth. Hold it as a new pending claim of user origin and look for a
+second independent mention later in the dialogue before asking again.
+Then test on people, not simulated answers: the same question in both
+forms, assigned at random.
