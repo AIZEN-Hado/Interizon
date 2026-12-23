@@ -1,6 +1,7 @@
 import unittest
 
 from grounding195 import replay
+from memory198 import MemoryReader,stem
 from transfer196 import ask_dialogue,canon,venue
 
 def dialogue(*steps):
@@ -45,6 +46,14 @@ class Grounding(unittest.TestCase):
         self.assertEqual(canon('The Guest Houses'),canon('guesthouse'))
         self.assertEqual(canon('centre of town'),'centre')
         self.assertNotEqual(canon('9:15'),canon('19:15'))
+    def test_reader_may_look_up_other_domains_only(self):
+        reader=MemoryReader.__new__(MemoryReader)
+        reader.forms,reader.memory,reader.lexicon=True,True,{}
+        step=dict(text='a taxi from the hotel',service='taxi',turn=4)
+        known={'hotel-name':('acorn',2,'user'),'taxi-destination':('museum',2,'user'),'hotel-area':('north',2,'user')}
+        found={(k,v) for k,v,_ in reader.candidates(step,None,dict(requests={}),known)}
+        self.assertEqual(found,{('taxi-departure','acorn'),('taxi-destination','acorn')})
+        self.assertEqual([stem(w) for w in ('southern','museums','moderately','class')],['south','museum','moderate','class'])
 
 if __name__=='__main__':
     unittest.main()

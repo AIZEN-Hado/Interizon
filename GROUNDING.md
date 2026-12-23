@@ -210,3 +210,37 @@ one under the same frozen admission rule, and price questions with an
 explicit cost and an answer-error rate. Use a dataset not opened here
 for the next confirmatory test. DNLI and MiniLM replays need a
 network that can reach huggingface.co.
+
+## 198. Let the reader use wording variants and its own memory
+Why did 197 miss 16% of user statements? On dev, 43% of misses had no
+matching surface form. Some were wordings the reader never considered
+("price isn't important", "southern part", "churches"). Others name
+nothing because the listener already knows: "a taxi from the hotel to
+the restaurant", "the same day". Beyond annotated statements, 255 dev
+values were already known under another slot. A reader without access to
+memory cannot recover them, whatever its size.
+
+Compare the 197 candidate set, the same plus wording forms and open or
+negative answers, the same plus typed values known from other domains,
+and both. Memory candidates use only strictly earlier turns: the
+agent's own proposals and first-pass readings, never annotations. All
+four share one learner, training target (values newly entering the
+state), admission model form and the frozen 196 question threshold.
+"base" therefore differs from 197 in its training target. One extra
+development look was spent; no threshold was tuned. The first attempt
+was stopped by a time limit without giving a result.
+
+Dev accuracy with questions was .8529 base, .8645 memory, .8689 forms
+and .8818 both. Dev reading recall rose from .7998 to .8467 on a wider
+denominator than 197. The test dialogues are the same 1,000 as 196-197,
+so this is a held-out but reused set. Frozen predictions for test:
+
+1. Both fixes gain 2 to 4 points over base with questions, with the
+   95% interval above zero.
+2. Forms alone gain at least 1 point without adding more than .3
+   points of false memory at the upper interval end.
+3. Memory alone gains at least .5 points but adds at least .2 points
+   of false memory. This is a predicted cost.
+4. Both fixes with one question beat the base reader storing only user
+   statements by at least 6.5 points, adding at most .8 points of
+   false memory.
