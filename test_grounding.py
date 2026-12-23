@@ -4,6 +4,7 @@ from channel200 import play
 from grounding195 import replay
 from memory198 import MemoryReader,stem
 from readback199 import clock,parse
+from study202 import counts,judge,times
 from transfer196 import ask_dialogue,canon,venue
 
 def dialogue(*steps):
@@ -79,6 +80,17 @@ class Grounding(unittest.TestCase):
         self.assertEqual(run(other,'strict',0,1),[0,0,1])
         self.assertEqual(run(other,'recheck',1,1),[1,0,0])
         self.assertEqual(play(other,venue,'strict',0,1,0,0,.25,1)[-1],2)
+    def test_volunteer_answers(self):
+        first='table at Luma friday 7:30 pm for four people'
+        row=lambda form,held,kind,reply:judge([0,form,held,kind,reply,900,first])
+        self.assertTrue(row('c','w','t','yes')['stored'])
+        self.assertFalse(row('c','w','t','it was 7:30')['stored'])
+        self.assertFalse(row('c','w','c','No, four')['stored'])
+        self.assertTrue(row('c','r','c','yep no problem')['stored'])
+        self.assertFalse(row('o','w','t','7.30 pm')['stored'])
+        self.assertTrue(row('o','r','c','4 people, 7:30pm')['stored'])
+        self.assertIsNone(judge([0,'c','w','t','yes',900,'a table please']))
+        self.assertEqual((times('four at 7:30'),counts('4 at 7:30 pm')),({450},{4}))
 
 if __name__=='__main__':
     unittest.main()

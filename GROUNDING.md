@@ -456,3 +456,34 @@ dialogue bootstrap .26 to .32) and added .05 of false memory (.04 to
 and added .55. If callers always repeat their first answer, recheck
 becomes plain open asking: its extra accuracy buys false memory from
 one origin counted twice. These are small effects inside a simulation.
+
+## 202. The same question to people, in both forms
+Why trust 200-201 if their answer rates came from 18 slips in phone
+orders? Do not: ask people. study/index.html is a five-minute practice
+chat. Each volunteer types eight given plans, then answers one check
+per plan: "I have 7:00 pm for the time. Is that right?" or "What time
+was that for?" Form, held value (right or wrong) and detail (time or
+count) are fully crossed within each person in random order. Nothing is
+transmitted; volunteers may send a results code. The page says before
+starting that something is withheld and explains the planted errors
+before any code is shared. study202.py scores codes. A plan is excluded
+when the volunteer's own request lacked the planned value.
+
+Stop at 40 codes or on 31 January 2027, whichever is first, and analyze
+once. No volunteer data exists yet; only simulated ones tested the
+pipeline. Frozen predictions:
+
+1. A wrong value is stored after a yes/no check at least 20% of the time.
+2. Under agree it is stored at most 5% of the time.
+3. The difference has a 95% person bootstrap interval above zero.
+4. Open answers are correct at least 80% of the time.
+
+Volunteers have no real stake, their own message stays visible, and a
+convenience sample is not a population. If prediction 1 fails, typed
+yes/no checks are safer than 200 assumed and its conclusion must change.
+
+A short literature look found that independent corroboration before
+trusting agent memory is an established idea, and that question form in
+spoken error handling has been studied for decades. It found no paper
+stating that a user's yes to an agent-voiced claim is not a second
+origin, but two searches cannot establish novelty.

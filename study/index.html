@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Practice bookings</title>
+<meta name="claude:search" content="A five-minute volunteer study shown as a practice booking chat. A person reads eight made-up plans, such as a table or cinema tickets, types each request to a scripted assistant and answers its follow-up question. At the end the page explains what was tested and gives a results code to copy. Bright yellow page with a paper ticket and chat bubbles; also a survey or experiment form.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffcb3d,#231541);--ink:light-dark(#22143f,#fff3d1);--card:light-dark(#fff,#342259);--soft:light-dark(#ffe59b,#46317a);--act:light-dark(#22143f,#ffcb3d);--on:light-dark(#fff,#22143f);--hot:light-dark(#b3125e,#ff8fc0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+main{max-width:620px;margin:auto;padding:28px 18px 48px}
+h1{font-size:clamp(34px,9vw,50px);line-height:1.05;margin:0 0 14px}h2{font-size:26px;line-height:1.15;margin:0 0 12px}p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 18px}li{margin-bottom:6px}
+button{font:inherit;font-weight:700;line-height:1.2;min-height:50px;padding:0 24px;border:0;border-radius:12px;background:var(--act);color:var(--on);cursor:pointer}
+button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.card{background:var(--card);border-radius:18px;padding:22px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<section id="intro">
+<h1>Practice bookings</h1>
+<p>Help with a small study of how booking assistants double-check details. You'll read eight made-up plans and book each one by typing to a simple scripted assistant.</p>
+<div class="card"><h2>Before you start</h2>
+<ul><li>It takes about five minutes. You must be 18 or older.</li>
+<li>Taking part is your choice. You can close the page at any time.</li>
+<li>No real bookings are made. Please don't type personal details.</li>
+<li>The page sends nothing. At the end it gives you a code holding your typed messages and answer times. You decide whether to send it to the person who shared this link.</li>
+<li>We can't tell you everything we're testing until the end. We explain it all there, before you share anything.</li></ul>
+<button id="go">I'm 18 or older, start</button></div>
+</section>
+
+<style>
+.ticket{position:relative;padding:26px 24px}.ticket::before,.ticket::after{content:"";position:absolute;top:92px;width:26px;height:26px;border-radius:50%;background:var(--bg)}.ticket::before{left:-13px}.ticket::after{right:-13px}
+.ticket h2{height:66px;display:flex;align-items:center;margin:0 0 26px}dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0 0 22px}dt{opacity:.75}dd{margin:0;font-weight:700;font-size:21px;line-height:1.25}
+</style>
+<section id="plan" hidden><p id="count1"></p><div class="card ticket"><h2 id="what"></h2><dl id="facts"></dl><p>Pretend this is your plan. You won't see it again once the chat opens.</p><button id="ready">I've got it, open the chat</button></div></section>
+
+<style>
+#log{display:flex;flex-direction:column;gap:10px;min-height:270px;margin-bottom:16px}
+#log p{margin:0;padding:11px 15px;border-radius:16px;max-width:84%;overflow-wrap:anywhere}
+#log .a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:4px}#log .u{align-self:flex-end;background:var(--act);color:var(--on);border-bottom-right-radius:4px}
+form{display:flex;gap:8px}input{flex:1;font:inherit;min-height:50px;padding:0 14px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
+#code{width:100%;height:120px;font:14px/1.4 ui-monospace,monospace;padding:12px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);overflow-wrap:anywhere;margin-bottom:12px}
+</style>
+<section id="chat" hidden><p id="count2"></p><div class="card"><div id="log" role="log" aria-live="polite"></div><form id="form" autocomplete="off"><input id="say" aria-label="Your message" maxlength="200"><button id="send">Send</button></form><button id="next" hidden>Next plan</button></div></section>
+
+<section id="done" hidden><h1>Thank you</h1>
+<div class="card"><h2>What this was really about</h2>
+<p>Some assistants check a detail by saying it and asking "is that right?". Others ask you to say it again. We want to know which one catches more mistakes.</p>
+<p><b>In two of your eight bookings the assistant told you a wrong time or number on purpose.</b> In two more it held a wrong detail without showing it. Many people miss these, and missing one says nothing bad about you.</p>
+<p>We couldn't say so at the start, because knowing would change how you answered. Please don't tell others before they try it.</p>
+<p>If you're happy to share your answers, copy this code and send it to the person who gave you the link. If not, just close the page.</p>
+<label for="code">Your results code</label><textarea id="code" readonly></textarea><button id="copy">Copy code</button> <span id="copied" role="status"></span></div></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i)
+const PLANS=[
+['A table at Luma','Friday',['7:30 pm','7:00 pm'],['4 people','5 people'],'Would you like to sit indoors or outdoors?'],
+['Cinema tickets for The Long Tide','Saturday',['6:20 pm','6:50 pm'],['3 tickets','2 tickets'],'Seats near the front or the back?'],
+['A taxi to the airport','Monday',['5:15 am','5:45 am'],['2 passengers','3 passengers'],'Will you have large bags?'],
+['A table at Sora Noodles','Sunday',['1:00 pm','2:00 pm'],['6 people','5 people'],'Is anyone vegetarian?'],
+['A bowling lane at Pinhouse','Thursday',['8:10 pm','8:40 pm'],['5 players','6 players'],'Do you need to hire shoes?'],
+['A boat tour from the harbour','Wednesday',['10:30 am','11:00 am'],['2 seats','4 seats'],'Upper deck or lower deck?'],
+['Museum tickets at the Old Mint','Tuesday',['11:45 am','11:15 am'],['4 tickets','3 tickets'],'Would you like an audio guide?'],
+['A badminton court at Northside','Friday',['9:00 pm','8:00 pm'],['3 players','4 players'],'Do you need to borrow rackets?']]
+const shuffle=a=>{for(let i=a.length;i>1;){const j=Math.floor(Math.random()*i--);[a[i],a[j]]=[a[j],a[i]]}return a}
+let S={at:'intro',n:0,step:0,log:[],out:[],draft:'',t:0}
+function begin(){
+  const cells=[];for(const form of['confirm','open'])for(const held of['right','wrong'])for(const kind of['time','count'])cells.push({form,held,kind})
+  shuffle(cells);S={...S,at:'plan',id:Math.random().toString(36).slice(2,10),trials:shuffle([0,1,2,3,4,5,6,7]).map((p,i)=>({p,...cells[i]}))};draw()
+}
+const trial=()=>{const t=S.trials[S.n],P=PLANS[t.p],v=P[t.kind==='time'?2:3];return{...t,P,truth:v[0],value:t.held==='right'?v[0]:v[1]}}
+const say=(who,text)=>S.log.push([who,text])
+function probe(t){
+  const unit=t.truth.split(' ')[1]
+  if(t.form==='confirm')return t.kind==='time'?`Thanks. I have ${t.value} for the time. Is that right?`:`Thanks. I have ${t.value}. Is that right?`
+  return t.kind==='time'?'Thanks. What time was that for?':`Thanks. How many ${unit} was that?`
+}
+function reply(text){
+  const t=trial();say('u',text)
+  if(S.step===0){S.first=text;say('a',t.P[4])}
+  else if(S.step===1){say('a',probe(t));S.t=Date.now()}
+  else{S.out.push([t.p,t.form[0],t.held[0],t.kind[0],text.slice(0,100),Date.now()-S.t,S.first.slice(0,120)]);say('a',"Thanks, that's everything for this booking.")}
+  S.step++;S.draft='';draw();$('say').focus()
+}
+function draw(){
+  for(const s of['intro','plan','chat','done'])$(s).hidden=s!==S.at
+  if(S.at==='intro')return
+  if(S.at==='done'){$('code').value='BL202.'+btoa(unescape(encodeURIComponent(JSON.stringify({v:1,id:S.id,r:S.out}))));return}
+  const t=trial(),label=`Booking ${S.n+1} of 8`
+  $('count1').textContent=$('count2').textContent=label
+  if(S.at==='plan'){$('what').textContent=t.P[0];$('facts').replaceChildren(...[['Day',t.P[1]],['Time',t.P[2][0]],['For',t.P[3][0]]].flatMap(([a,b])=>{const x=document.createElement('dt'),y=document.createElement('dd');x.textContent=a;y.textContent=b;return[x,y]}))}
+  else{$('log').replaceChildren(...S.log.map(([w,x])=>{const p=document.createElement('p');p.className=w;p.textContent=x;return p}));$('form').hidden=S.step>2;$('next').hidden=S.step<=2;$('next').textContent=S.n<7?'Next plan':'Finish';if($('say').value!==S.draft)$('say').value=S.draft}
+}
+const move=at=>{S.at=at;draw();scrollTo(0,0)}
+$('go').onclick=begin
+$('ready').onclick=()=>{S.log=[['a','Hi! What would you like to book? Please include the day, time and how many.']];S.step=0;S.draft='';move('chat');$('say').focus()}
+$('say').oninput=e=>{S.draft=e.target.value}
+$('form').onsubmit=e=>{e.preventDefault();const x=$('say').value.trim();if(x)reply(x)}
+$('next').onclick=()=>{if(S.n<7){S.n++;move('plan')}else move('done')}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('code').value);$('copied').textContent='Copied'}catch{$('code').select();$('copied').textContent='Select the code above and copy it'}}
+const hot=window.claude?.hot;hot?.snapshot(()=>S)
+const start=d=>{if(d&&d.at)S=d;draw()}
+if(hot?.ready)hot.ready(start);else start(hot?.data)
+}</script></body></html>
