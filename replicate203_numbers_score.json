@@ -1,0 +1,40 @@
+{
+ "split": "test",
+ "calls": 8548,
+ "data": {
+  "flights": "86b37b5ae25f530fd18ced78800d30c3b54f7b34bb208ecb51842718f04e760b",
+  "food-ordering": "0a042e566a816a5d0abebe6f7e8cfd6abaa89729ffc42f433d327df7342b12f8",
+  "hotels": "975b0242f1e37ea1ab94ccedd7e0d6ee5831599d5df1f16143e71110d6c6006a",
+  "movies": "6f67c9a1f04abc111186e5bcfbe3050be01d0737fd6422901402715bc1f3dd0d",
+  "restaurant-search": "fb9735f89e7ebc7c877f976da4c30391af6a6277991b597c0755564657ff8f47"
+ },
+ "counts": {
+  "correct": 259,
+  "false_dispute": 0,
+  "reasked": 19,
+  "repeated": 16,
+  "slips": 10,
+  "caught_next": 1,
+  "caught_ever": 1
+ },
+ "false_dispute": [
+  0.0,
+  0.0,
+  0.0146
+ ],
+ "repeated": [
+  0.8421,
+  0.6243,
+  0.9448
+ ],
+ "caught_next": [
+  0.1,
+  0.0179,
+  0.4042
+ ],
+ "caught_ever": [
+  0.1,
+  0.0179,
+  0.4042
+ ]
+}

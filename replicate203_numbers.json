@@ -30,10 +30,12 @@
   "slip": false
  },
  "dlg-2fbfe296-4bd7-468a-ad57-c89bef840a00:24:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-30f2845f-6cd9-44e3-9128-407e44435aee:10:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-380b2c0e-547f-4e86-b693-650b1d73f596:10:time.start": {
   "slip": false
@@ -51,7 +53,8 @@
   "slip": false
  },
  "dlg-58ac198a-f563-4bc4-8d8a-acf0512c532f:10:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-65de227a-9a07-4fa4-a36e-3bf511927c9e:5:time.start": {
   "slip": false
@@ -63,7 +66,8 @@
   "slip": false
  },
  "dlg-78cf5263-2b89-462b-adc5-3499071d2de7:21:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-7b65af9f-c477-422a-a9a5-4333e47b2324:8:time.start": {
   "slip": false
@@ -81,10 +85,12 @@
   "slip": false
  },
  "dlg-9bb8909b-c210-4b7a-a740-f45314fb7157:17:num.tickets": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-9dd3508f-422e-4d6f-acf4-1ae46887e9ff:9:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-a82f8685-d128-47c6-952d-f74e4ad7b763:9:time.start": {
   "slip": false
@@ -93,7 +99,8 @@
   "slip": false
  },
  "dlg-b8fff904-8781-470c-99d1-67ff0e894fb0:22:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-bbde7dde-e014-4262-a68c-0e86d48848c3:10:time.start": {
   "slip": false
@@ -102,10 +109,12 @@
   "slip": false
  },
  "dlg-c24e74fc-8bc7-42c8-82df-222bddb80343:23:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-c318fac1-675d-49e1-8262-ae82941912b4:19:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-c8317d6e-894d-4601-999f-17fa7c82f601:12:time.start": {
   "slip": false
@@ -120,7 +129,8 @@
   "slip": false
  },
  "dlg-d97d94c8-c994-4b10-a76c-4327458faabf:14:time.start": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-dd594d4b-69e7-44fa-b3e9-aacdf6651555:23:time.start": {
   "slip": false

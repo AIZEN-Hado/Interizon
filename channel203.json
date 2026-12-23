@@ -1,0 +1,91 @@
+{
+ "catch": [
+  0.2195,
+  0.12,
+  0.3671
+ ],
+ "repeat": [
+  0.8462,
+  0.7394,
+  0.9142
+ ],
+ "arms": {
+  "never": {
+   "accuracy": 0.8282,
+   "false_rate": 0.0336,
+   "missed_rate": 0.1382,
+   "confirm_questions": 0.0,
+   "open_questions": 0.0
+  },
+  "confirm": {
+   "accuracy": 0.8647,
+   "false_rate": 0.0576,
+   "missed_rate": 0.0777,
+   "confirm_questions": 1.039,
+   "open_questions": 0.0
+  },
+  "agree": {
+   "accuracy": 0.8705,
+   "false_rate": 0.0369,
+   "missed_rate": 0.0926,
+   "confirm_questions": 0.0,
+   "open_questions": 1.042
+  },
+  "confirm, kindest limit": {
+   "accuracy": 0.8674,
+   "false_rate": 0.0536,
+   "missed_rate": 0.079,
+   "confirm_questions": 1.04,
+   "open_questions": 0.0
+  },
+  "agree, harshest limit": {
+   "accuracy": 0.8616,
+   "false_rate": 0.0428,
+   "missed_rate": 0.0956,
+   "confirm_questions": 0.0,
+   "open_questions": 1.042
+  }
+ },
+ "contrasts": {
+  "confirm - never: exact": [
+   3.651,
+   3.169,
+   4.122
+  ],
+  "confirm - never: false_memory": [
+   2.399,
+   2.13,
+   2.671
+  ],
+  "agree - never: exact": [
+   4.228,
+   3.888,
+   4.563
+  ],
+  "agree - never: false_memory": [
+   0.332,
+   0.262,
+   0.408
+  ],
+  "agree - confirm: exact": [
+   0.577,
+   0.362,
+   0.795
+  ],
+  "agree - confirm: false_memory": [
+   -2.066,
+   -2.299,
+   -1.833
+  ],
+  "agree, harshest limit - confirm, kindest limit: exact": [
+   -0.573,
+   -0.741,
+   -0.411
+  ],
+  "agree, harshest limit - confirm, kindest limit: false_memory": [
+   -1.085,
+   -1.22,
+   -0.958
+  ]
+ }
+}

@@ -508,3 +508,39 @@ predictions:
 2. Pooled with the 199 test slips, the upper 95% limit is under 50%.
    This is the part of prediction 1 that failed in 199.
 3. Under 1% of correct read-backs are disputed.
+
+### Result 203
+Frozen e89e1fc; blind judgments committed at 19cc829 before replies.
+
+| Real answers | Slips | Caught next turn | 95% Wilson | Correct disputed |
+|---|---:|---:|---:|---:|
+| 199, times and counts | 18 | 6 (.33) | .16 to .56 | 1/876 |
+| 203, choices | 13 | 2 (.15) | .04 to .42 | 2/1,136 |
+| 203, numbers | 10 | 1 (.10) | .02 to .40 | 0/259 |
+| 203 alone | 23 | 3 (.13) | .05 to .32 | 2/1,395 |
+| Pooled | 41 | 9 (.22) | .12 to .37 | 3/2,271 |
+
+All three predictions held. Two slips had no later caller turn; without
+them the pooled rate is 9/39 = .23 (.13 to .38). Open re-asks repeated
+the earlier value 55 of 65 times (.85, .74 to .91). Some judgments are
+debatable, mainly where a caller named a time and the agent booked the
+nearest showing. One model judged all cases, callers had no real stake,
+and pooling was specified after 199 was known.
+
+Exploratory update of 200 with pooled rates (channel203.py): confirm
+adds 2.40 points of false memory over no question and agree .33. Agree
+is .58 points more accurate (.36 to .80). With the limits kindest to
+confirm and harshest to agree, agree is .57 points less accurate but
+has 1.09 less false memory.
+
+Published experiments on people agree in direction. Altered political
+survey answers were detected no more than 22% of the time (Hall et al.,
+PMC3622694), and most voters missed altered printed ballots in a
+241-person study (Bernhard et al., 2020). They also show the limit of
+the claim: 76% of voters who examined the printout noticed (arXiv
+2003.04997), and people required to compare with a slate were almost
+perfect (arXiv 2204.09780). People can check; mostly they do not.
+
+NEXT. 202 still needs volunteers and is unchanged. Consider a third
+form for a later study: an instruction to compare one named detail
+carefully, since attention rather than ability appears to be the limit.

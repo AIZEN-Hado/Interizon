@@ -1,0 +1,30 @@
+{
+ "split": "test",
+ "calls": 2171,
+ "data": {
+  "woz-dialogs": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f"
+ },
+ "counts": {
+  "correct": 1136,
+  "false_dispute": 2,
+  "slips": 13,
+  "caught_next": 2,
+  "caught_ever": 2
+ },
+ "false_dispute": [
+  0.0018,
+  0.0005,
+  0.0064
+ ],
+ "repeated": null,
+ "caught_next": [
+  0.1538,
+  0.0433,
+  0.4224
+ ],
+ "caught_ever": [
+  0.1538,
+  0.0433,
+  0.4224
+ ]
+}

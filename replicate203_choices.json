@@ -1,18 +1,22 @@
 {
  "dlg-06d112bd-9e58-43b9-b13e-3759b39e2d02:10:size.drink": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-132bfd63-4156-47cd-b73c-0511c998af6f:6:type.milk": {
   "slip": false
  },
  "dlg-1c72444d-3100-449a-8dc2-ed12cd294164:12:type.ride": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-1e58c3d4-6c08-43cc-bd9c-da771b8c3a8d:4:size.drink": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-35c0681c-f9f0-44e9-b149-cb4684ee9c4a:12:type.crust": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-36db22ab-4c68-41b9-bb8e-3b43a5c3d7fc:24:date.appt": {
   "slip": false
@@ -21,19 +25,23 @@
   "slip": false
  },
  "dlg-42a72a7d-57ce-4253-ac60-ebd938d8f631:10:type.crust": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-474b6430-5392-4593-a564-31b42ed270f1:8:size.drink": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-5245ffae-ae57-4ff7-a71e-2d329aa8f353:6:type.crust": {
   "slip": false
  },
  "dlg-5c397b33-6f74-46a2-b973-4053c6f915f3:12:type.ride": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-774d566f-b34c-4780-b87a-a6027b390066:4:type.crust": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-7ffeeaee-09d7-49ec-b670-d3642c9a9d2a:20:date.appt": {
   "slip": false
@@ -51,7 +59,8 @@
   "slip": false
  },
  "dlg-aa771081-538f-4644-98da-c335b7144b78:12:type.ride": {
-  "slip": true
+  "slip": true,
+  "caught": "next"
  },
  "dlg-acc3108c-8184-43b9-a478-161095515b9a:12:type.ride": {
   "slip": false
@@ -60,22 +69,26 @@
   "slip": false
  },
  "dlg-b6105c94-aee7-4457-b9da-6307a3403df5:11:type.ride": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-b865995a-074a-4e14-8e1e-8df5f644b0a4:8:size.drink": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-bbda564e-1348-4e10-bd26-57d696ea5a41:12:type.ride": {
   "slip": false
  },
  "dlg-d25ec4d5-6d08-40ab-8d60-c4a64066b054:6:type.crust": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-d73ca647-9d75-45d6-b94a-14df20519d40:22:type.ride": {
   "slip": false
  },
  "dlg-d7be9a47-cc41-43a7-b2bf-479217e6ba6f:12:type.milk": {
-  "slip": true
+  "slip": true,
+  "caught": "no"
  },
  "dlg-dfbaaa03-2eb7-4970-93d6-a1853f0d0d06:11:type.ride": {
   "slip": false

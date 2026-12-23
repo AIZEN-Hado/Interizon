@@ -1,0 +1,49 @@
+{
+ "new": {
+  "counts": {
+   "correct": 1395,
+   "false_dispute": 2,
+   "slips": 23,
+   "caught_next": 3,
+   "caught_ever": 3,
+   "reasked": 19,
+   "repeated": 16
+  },
+  "caught_next": [
+   0.1304,
+   0.0454,
+   0.3213
+  ],
+  "false_dispute": [
+   0.0014,
+   0.0004,
+   0.0052
+  ]
+ },
+ "with_199": {
+  "counts": {
+   "correct": 2271,
+   "false_dispute": 3,
+   "reasked": 65,
+   "repeated": 55,
+   "slips": 41,
+   "caught_next": 9,
+   "caught_ever": 9
+  },
+  "caught_next": [
+   0.2195,
+   0.12,
+   0.3671
+  ],
+  "false_dispute": [
+   0.0013,
+   0.0004,
+   0.0039
+  ],
+  "repeated": [
+   0.8462,
+   0.7394,
+   0.9142
+  ]
+ }
+}
