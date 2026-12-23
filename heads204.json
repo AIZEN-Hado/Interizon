@@ -1,0 +1,22 @@
+{
+ "flask": "49943b5a94413a530761350f04e896f76e8d620e",
+ "requests": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+ "click": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+ "jinja": "b09c8735acaa4c2672efd24a254c417c161c0ded",
+ "scrapy": "5a327c210739f002b1ab422f1d1a4b332df826a3",
+ "celery": "e24fb61da5c4f12feb76c4480422cbde993db64d",
+ "pytest": "efd04fef10e267b3d2c5e91f918a297f73483adb",
+ "networkx": "b8ddbea92fd41f6c6086d73197922bceed6d9924",
+ "pandas": "08e83311ecba725f0b3d8a00c90f160c0e7abb51",
+ "django": "bb4be85f88aa6535bcebf2cf2f7ea5661d8b45b5",
+ "aiohttp": "b58012db0672725ba8b3d6ba8894b8431ffa7519",
+ "rich": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+ "sphinx": "456bf308c6fdf530a7f3e03098462470381bca93",
+ "werkzeug": "48d43973bb934b4dd918a071f88c59deea84fdf0",
+ "httpx": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+ "black": "4f532033590f2d116c921e9572df98036193ff19",
+ "pydantic": "fb76d3a1accd9ecd7ba8782362b4844cec228d8c",
+ "matplotlib": "f0f561f78a85c3cf04c7560b9891dca1a4573e0a",
+ "scikit-learn": "7f59323fe242cffb6eadf198f24b37e5cc5d768d",
+ "sqlalchemy": "ee6b3f96209770b7f491e0d87604255829d666c9"
+}
