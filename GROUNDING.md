@@ -158,3 +158,55 @@ Frozen predictions for test:
 3. It closes at least 60% of the gap to oracle admission.
 4. Automatic admission gains 1.5 to 4 points over user only and adds
    at least .5 points of false memory.
+
+### Result 197
+Frozen 805a8e9, run on the same 1,000 human dialogues (49,053 reads).
+Reading precision was .9230 and recall .8385.
+
+| Arm | Accuracy | False memory | Gap | Questions per dialogue |
+|---|---:|---:|---:|---:|
+| Latest mention | .7542 | .2219 | below 0 | 0 |
+| User statements only | .7999 | .0308 | 0 | 0 |
+| Pair, trained on human dialogues | .8317 | .0405 | .47 | 0 |
+| Random questions | .8180 | .0303 | .27 | 1.07 |
+| Ask when a venue is named | .8481 | .0318 | .71 | .96 |
+| Ask by proposal type | .8505 | .0318 | .75 | 1.07 |
+| Ask about everything | .8658 | .0289 | .97 | 3.25 |
+| Oracle admission | .8677 | .0288 | 1 | 0 |
+
+All four predictions held. Asking gained 5.06 points over user only
+(4.68 to 5.43) and 3.25 over random questions (2.91 to 3.58). False
+memory rose slightly, by .11 points (.03 to .19), so it is not free.
+Automatic admission gained 3.18 points and added .97 false memory.
+
+The first replay did not match: tied spellings were broken by set order,
+moving scores by up to .04 points between processes. Ties are now
+sorted. Two runs under different hash seeds agree with each other and
+with the numbers first recorded. No threshold or feature changed.
+
+## What is and is not established
+Established here: an agent's proposal must stay out of memory until it
+is grounded; acceptance learned from simulated talk does not carry to
+people; and one targeted question per dialogue recovers most of what
+admission can recover, with little learning needed to choose it.
+
+Not established: that people answer such questions truthfully or accept
+being asked; behavior outside English task-oriented booking dialogues; personal,
+long-term or multi-session memory; or any gain from a stronger reader.
+The MULTISTEP.md gates for multihop F1 and storage were not tested, and
+against the strongest non-asking control the +5 point gate is unmet.
+About 13 points of error remain even with oracle admission on raw text,
+so reading user statements is now the larger problem.
+
+## Reproduction and next experiment
+Run python -m unittest discover -q, then
+python verify_grounding.py SGD_ROOT MULTIWOZ_ROOT. MULTIWOZ_ROOT holds
+2.2 train/dev/test folders, dialog_acts.json and v24/m24.zip.
+
+NEXT 198. Why does reading lose 16% of user statements? Split misses by
+values absent from the lexicon, references ("the same day"), and values
+carried between domains. Replace the linear reader with a pretrained
+one under the same frozen admission rule, and price questions with an
+explicit cost and an answer-error rate. Use a dataset not opened here
+for the next confirmatory test. DNLI and MiniLM replays need a
+network that can reach huggingface.co.

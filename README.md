@@ -97,6 +97,7 @@ limitations. The original corpus must be obtained separately as
 described in [the conversation study](CONVERSATION.md).
 
 ## Research logs
+See [grounding claims in replies](GROUNDING.md) for held-out simulated and human dialogue tests, a failed transfer, and the value of one targeted question.
 See [local instruction-model tests](INSTRUCTION_EVAL.md) for typed proposals, evidence checks and natural update failures.
 See [typed temporal and arithmetic reading](TEMPORAL_READER.md) for the source-cited results and coverage limits.
 See [independent LongMemEval results](INDEPENDENT_EVAL.md) for a pretrained CPU control and the remaining answer-level gap.

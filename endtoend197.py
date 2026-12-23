@@ -72,7 +72,7 @@ class Reader:
         spans=defaultdict(list)
         for i in range(len(w)):
             for j in range(i+1,min(i+8,len(w))+1):
-                for slot,value in self.lexicon.get(' '.join(w[i:j]),()):
+                for slot,value in sorted(self.lexicon.get(' '.join(w[i:j]),())):
                     if slot.startswith(service+'-'):
                         spans[slot,value].append((i,j))
             if re.fullmatch(r'\d{1,2}:\d\d',w[i]):
@@ -85,7 +85,7 @@ class Reader:
                 for i,x in enumerate(w):
                     if x in cues:
                         spans[slot,'yes'].append((i,i+1))
-        for slot in asks:
+        for slot in sorted(asks):
             if slot in TRACKED and slot.startswith(service+'-'):
                 spans[slot,'dontcare'].append((0,0))
                 if slot.split('-')[1] in HINT:
