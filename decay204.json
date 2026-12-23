@@ -1,0 +1,246 @@
+{
+ "train_items": 290449,
+ "test_items": 183854,
+ "survival": {
+  "function unchanged, statements": {
+   "n": 7060,
+   "dead": 0.0068
+  },
+  "cosmetic change, facts": {
+   "n": 30703,
+   "dead": 0.0146
+  },
+  "cosmetic change, statements": {
+   "n": 5538,
+   "dead": 0.022
+  },
+  "real change, facts": {
+   "n": 120176,
+   "dead": 0.1571
+  },
+  "real change, statements": {
+   "n": 20377,
+   "dead": 0.0798
+  },
+  "share of changes that are cosmetic": 0.248
+ },
+ "statements": {
+  "age": {
+   "auc": 0.5799,
+   "ap": 0.1252,
+   "project_auc": 0.557,
+   "inside_change": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.7484,
+   "by_project": {
+    "black": 0.4754,
+    "httpx": 0.5521,
+    "matplotlib": 0.5924,
+    "pydantic": 0.5758,
+    "scikit-learn": 0.555,
+    "sqlalchemy": 0.5683,
+    "werkzeug": 0.5803
+   }
+  },
+  "commits touching the file": {
+   "auc": 0.5944,
+   "ap": 0.1187,
+   "project_auc": 0.6137,
+   "inside_change": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.7057,
+   "by_project": {
+    "black": 0.693,
+    "httpx": 0.5679,
+    "matplotlib": 0.6253,
+    "pydantic": 0.6347,
+    "scikit-learn": 0.539,
+    "sqlalchemy": 0.6123,
+    "werkzeug": 0.6239
+   }
+  },
+  "size of the edit": {
+   "auc": 0.6802,
+   "ap": 0.1475,
+   "project_auc": 0.6721,
+   "inside_change": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.5306,
+   "by_project": {
+    "black": 0.6108,
+    "httpx": 0.7039,
+    "matplotlib": 0.6358,
+    "pydantic": 0.6908,
+    "scikit-learn": 0.6487,
+    "sqlalchemy": 0.6584,
+    "werkzeug": 0.7563
+   }
+  },
+  "change shape, human labels": {
+   "auc": 0.7089,
+   "ap": 0.1539,
+   "project_auc": 0.69,
+   "inside_change": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.5109,
+   "by_project": {
+    "black": 0.7151,
+    "httpx": 0.6282,
+    "matplotlib": 0.6744,
+    "pydantic": 0.6991,
+    "scikit-learn": 0.7028,
+    "sqlalchemy": 0.6406,
+    "werkzeug": 0.7696
+   }
+  },
+  "engine, human labels": {
+   "auc": 0.7349,
+   "ap": 0.2063,
+   "project_auc": 0.73,
+   "inside_change": [
+    0.6379,
+    0.608,
+    0.6678
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.4845,
+   "by_project": {
+    "black": 0.7953,
+    "httpx": 0.6902,
+    "matplotlib": 0.6777,
+    "pydantic": 0.7672,
+    "scikit-learn": 0.7444,
+    "sqlalchemy": 0.6694,
+    "werkzeug": 0.766
+   }
+  },
+  "engine, checkable facts only": {
+   "auc": 0.7088,
+   "ap": 0.2062,
+   "project_auc": 0.696,
+   "inside_change": [
+    0.6415,
+    0.6095,
+    0.6736
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.5248,
+   "by_project": {
+    "black": 0.7942,
+    "httpx": 0.6237,
+    "matplotlib": 0.652,
+    "pydantic": 0.7416,
+    "scikit-learn": 0.73,
+    "sqlalchemy": 0.6101,
+    "werkzeug": 0.7203
+   }
+  },
+  "equation, checkable facts only": {
+   "auc": 0.6565,
+   "ap": 0.172,
+   "project_auc": 0.6445,
+   "inside_change": [
+    0.6474,
+    0.6148,
+    0.679
+   ],
+   "inside_n": 606,
+   "good_flagged_to_catch_80": 0.601,
+   "by_project": {
+    "black": 0.7717,
+    "httpx": 0.5077,
+    "matplotlib": 0.6003,
+    "pydantic": 0.7183,
+    "scikit-learn": 0.6575,
+    "sqlalchemy": 0.5783,
+    "werkzeug": 0.6775
+   }
+  }
+ },
+ "facts": {
+  "size of the edit": {
+   "auc": 0.7103,
+   "ap": 0.2566,
+   "project_auc": 0.702,
+   "inside_change": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "inside_n": 9028,
+   "good_flagged_to_catch_80": 0.4886,
+   "by_project": {
+    "black": 0.698,
+    "httpx": 0.6528,
+    "matplotlib": 0.7136,
+    "pydantic": 0.6901,
+    "scikit-learn": 0.6907,
+    "sqlalchemy": 0.7295,
+    "werkzeug": 0.7391
+   }
+  },
+  "engine, checkable facts only": {
+   "auc": 0.9822,
+   "ap": 0.9529,
+   "project_auc": 0.98,
+   "inside_change": [
+    0.9653,
+    0.9629,
+    0.9677
+   ],
+   "inside_n": 9028,
+   "good_flagged_to_catch_80": 0.0007,
+   "by_project": {
+    "black": 0.9815,
+    "httpx": 0.9631,
+    "matplotlib": 0.9812,
+    "pydantic": 0.9821,
+    "scikit-learn": 0.9853,
+    "sqlalchemy": 0.9798,
+    "werkzeug": 0.987
+   }
+  },
+  "equation, checkable facts only": {
+   "auc": 0.9776,
+   "ap": 0.9436,
+   "project_auc": 0.9747,
+   "inside_change": [
+    0.9564,
+    0.9535,
+    0.9593
+   ],
+   "inside_n": 9028,
+   "good_flagged_to_catch_80": 0.001,
+   "by_project": {
+    "black": 0.9759,
+    "httpx": 0.9553,
+    "matplotlib": 0.9763,
+    "pydantic": 0.9771,
+    "scikit-learn": 0.9813,
+    "sqlalchemy": 0.9739,
+    "werkzeug": 0.9831
+   }
+  }
+ },
+ "inside-change: facts equation minus human-label engine": [
+  0.0095,
+  -0.019,
+  0.0376
+ ]
+}
