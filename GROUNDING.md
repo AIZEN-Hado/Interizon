@@ -487,3 +487,24 @@ trusting agent memory is an established idea, and that question form in
 spoken error handling has been studied for decades. It found no paper
 stating that a user's yes to an agent-voiced claim is not a second
 origin, but two searches cannot establish novelty.
+
+## 203. More real answers, without new volunteers
+Why not generate answers for the 202 volunteers? A model playing people
+would return its own assumptions, so 202 stays open until people take
+it. Real answers that 199 did not examine do exist. "Numbers" repeats
+199 on Taskmaster-2 (Google, CC BY 4.0), 12,219 recorded calls in five
+domains, split by ID hash into 30% design and 70% test. "Choices" uses
+Taskmaster-1 with the 199 split, on sizes, ride types, milk, crust,
+seating and days, which 199 skipped. Its callers overlap those in 199,
+so pooled intervals treat dependent calls as independent.
+
+Design data were read with some replies from earlier work known. The
+slip rule, blind procedure, single model judge and Wilson intervals are
+those of 199. Test has 29 choice and 46 number mismatches. Taskmaster-2
+is mostly recommendation, so few slips are expected there. Frozen
+predictions:
+
+1. In the new test slips, under 50% are caught in the next turn.
+2. Pooled with the 199 test slips, the upper 95% limit is under 50%.
+   This is the part of prediction 1 that failed in 199.
+3. Under 1% of correct read-backs are disputed.
