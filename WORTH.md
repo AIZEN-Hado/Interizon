@@ -87,3 +87,79 @@ too few for the side measure "needed within 1000 commits"; a project with
 no needs to count was scored as zero (it already happened to click in
 design). Such projects are now left out of that side measure. The model,
 rules, predictions and main measures did not change.
+
+## 209. Result
+Share of later needs met on the seven sealed projects:
+
+| Rule | 5% | 10% | 25% |
+|---|---|---|---|
+| chance | .052 | .099 | .247 |
+| most recent | .130 | .235 | .472 |
+| most edits | .216 | .327 | .545 |
+| longest function | .220 | .337 | .579 |
+| fading edits | .234 | .349 | .565 |
+| simple (fading edits x lines x busy file^.3) | .253 | .380 | .610 |
+| **learned** | **.263** | **.395** | **.628** |
+| perfect foresight | .537 | .740 | .932 |
+
+1. **Failed.** Learned leads simple by .014 [.008, .022] at 10%, on 7 of
+   7 projects; we predicted under .010. By the rule fixed beforehand the
+   learned rule replaces the simple one.
+2. Held: .380 [.370, .390].
+3. Held: +.031 [.013, .046] over fading edits. It lost on httpx.
+4. Held: +.145 [.123, .167] over most recent, +.053 [.026, .075] over
+   most edits.
+5. Held: +.018 [.013, .024] at 25%.
+6. Held: the longest function is .012 below fading edits.
+7. Held: with room counted in lines, .196 [.183, .209]; learned leads by
+   .014 [.006, .024].
+
+Outputs are byte-identical under other hash seeds. The versions in
+worth.py were written or extended after the result; they give the same
+scores as the experiment to within rounding (test_worth.py, and by hand
+on flask and scrapy).
+
+### Trying to break it (after seeing the result)
+- At 10% the learned lead survives leaving out any one project (lowest
+  limit .007).
+- It shrinks to .006 [.001, .011], 5 of 7 projects, when commits editing
+  more than 50 functions count too, and to .007 [.001, .013] when each
+  needed function counts once. Both are under our own .010 bar.
+- Over all 20 projects, design ones scored by models that had not seen
+  them, the lead at 10% is .008 [.004, .012]. The sealed figure is
+  probably on the lucky side.
+- Needs within 50 commits: +.015 [.004, .023]. Within 1000: +.012
+  [-.000, .026], unproven (six projects).
+- If a dropped note can only return after a new edit, nothing changes.
+
+## What stands and what does not
+- Stands: keeping what was edited often, not too long ago, and is long
+  meets about 38% of later needs in a tenth of the room. Keeping the most
+  recent meets 24%, chance 10%.
+- Stands, small: the learned rule adds about one need in seventy at 10%
+  room (.014), and less under other ways of counting. It needs every
+  commit of the project since its start. The simple rule needs only which
+  functions a commit edited and their length, and reaches 96% as much.
+- Does not stand: "training is not worth anything here", our prediction.
+- Even the best rule reaches about half of what perfect foresight would.
+
+## Limits
+- "Edited again" stands in for "the note was needed". Knowledge is also
+  needed when code is only read or called, and a needed note may be wrong
+  or useless. No agent and no notes were tested.
+- About 27% of edits touch a function never seen before; no memory of
+  this kind helps there, and the shares above do not include them.
+- Long functions are edited more partly because they are bigger targets.
+- Room is counted in notes. If long functions need long notes, use
+  keep(lines=...), where length counts against an item.
+- Twenty popular open-source Python projects; history from many people,
+  not from one agent.
+- Fading counts are the known LRFU cache rule, and size as a predictor of
+  change is old news in defect prediction. Neither is our invention.
+
+Replay (heads are pinned in heads204.json):
+
+    mine209.py REPOS HARVEST name name ...    about 25 minutes for all 20
+    worth209.py design HARVEST                writes model209.json, design209.json
+    worth209.py test HARVEST                  writes worth209.json
+    python -m unittest test_worth

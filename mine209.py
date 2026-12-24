@@ -110,8 +110,9 @@ def commits(repo,head):
     if commit: yield commit
     if p.wait(): raise RuntimeError(f'git log failed on {repo}')
 
-def mine(repo,head):
-    blobs,names=Blobs(repo),{}                   # names: path -> names its latest version mentions
+def mine(repo,head,names=None):
+    """One record per commit. To follow a live project, keep the names dict and pass it again with 'last..new' as head."""
+    blobs,names=Blobs(repo),{} if names is None else names      # path -> names its latest version mentions
     for c in commits(repo,head):
         edited,gone,moved,spread,sizes={},[],[],{},{}
         for f in c['files']:

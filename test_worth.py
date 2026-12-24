@@ -1,3 +1,4 @@
+import json
 import random
 import subprocess
 import tempfile
@@ -8,7 +9,7 @@ import numpy as np
 
 import mine209
 import worth209
-from worth import Worth
+from worth import LearnedWorth,Worth
 
 def history(n,seed,names=60):
     """A made-up project: some functions are edited far more often than others; files get renamed, functions deleted."""
@@ -80,6 +81,17 @@ class ExperimentTests(unittest.TestCase):
                     mine=sorted(w.score(k) for k in w.keep(1.0));theirs=sorted(worth209.shipped(X,at))
                     np.testing.assert_allclose(mine,theirs,atol=1e-5)
 
+    def test_learned_module_and_experiment_agree(self):
+        rule=worth209.learned(json.loads((Path(worth209.__file__).parent/'model209.json').read_text()));past=history(600,4)
+        shots={s[0]:s for s in worth209.replay(past,horizon=0)[0]};w=LearnedWorth()
+        for t,c in enumerate(past,1):
+            w.commit(c)
+            if t==300: w=LearnedWorth.load(w.dump())
+            if t in shots:
+                at,live,X,_=shots[t]
+                np.testing.assert_allclose(sorted(w.scores().values()),sorted(rule(X,at)),atol=1e-4)
+                self.assertEqual(len(w.keep(.10)),-(-len(live)//10))
+
     def test_functions_are_found_and_matched_to_edits(self):
         text='import x\n\nclass A:\n    @p\n    def f(\n        self,\n    ):\n        def inner(): pass\n        return 1\n\n    def g(self): return 2\n\ndef h():\n    """doc\n    """\n    return 3\nX = 1\n'
         self.assertEqual(sorted(mine209.spans(text)),[('A.f',4,9),('A.g',11,11),('h',13,16)])
@@ -95,6 +107,8 @@ class ExperimentTests(unittest.TestCase):
             git('mv','m.py','n.py');git('commit','-qm','three')
             (p/'n.py').write_text(body.replace('return 1','return 5').split('def g')[0]);git('commit','-qam','four')
             c=list(mine209.mine(d,git('rev-parse','HEAD').strip()))
+            names={};first,last=git('rev-parse','HEAD~2').strip(),git('rev-parse','HEAD').strip()
+            self.assertEqual(c,list(mine209.mine(d,first,names))+list(mine209.mine(d,f'{first}..{last}',names)))
         self.assertEqual([sorted(x['edited']) for x in c],[['m.py::f','m.py::g'],['m.py::f'],[],[]])
         self.assertEqual(c[2]['moved'],[('m.py','n.py')]);self.assertEqual(c[3]['gone'],['n.py::g'])
 

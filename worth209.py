@@ -8,10 +8,11 @@ import gzip
 import json
 import math
 from pathlib import Path
-import re
 import sys
 
 import numpy as np
+
+from worth import ADD,FIX,TIDY
 
 HERE=Path(__file__).parent
 DESIGN='flask requests click jinja scrapy celery pytest networkx pandas django aiohttp rich sphinx'.split()
@@ -21,10 +22,6 @@ HORIZON=200         # a need: an edit of a known function within the next 200 co
 WARM=200            # commits before the first decision
 BIG=50              # commits editing more functions than this are neither needs nor interest
 HALVES=np.array((25,50,100,200,400,800,1600,3200),float)
-FIX=re.compile(r'\b(fix(e[sd])?|bug|regress\w*|issue|crash|broken|wrong|incorrect)\b|#\d+',re.I)
-ADD=re.compile(r'\b(add(s|ed)?|implement\w*|support|new|allow\w*|feature|introduce\w*)\b',re.I)
-TIDY=re.compile(r'\b(typo|docs?|docstrings?|comments?|pep8|flake8|lint|style|format\w*|black|isort|whitespace|cleanup|clean|'
-                r'annotations?|typing|type|mypy|pyupgrade|rename\w*|remove\w*|deprecat\w*|drop|refactor\w*|simplif\w*)\b',re.I)
 STATE='first last n authors fix add tidy size size0 group lastgroup born gap short live file name time method private dunder'.split()
 AT={n:i for i,n in enumerate(STATE)}
 FEATURES=('age idle days n rate authors fix add tidy size grew group lastgroup born gap short method private dunder used functions '
