@@ -1,0 +1,640 @@
+{
+ "libraries": {
+  "biotite": {
+   "releases": 2,
+   "memories": 43,
+   "uses": 4000
+  },
+  "bitstring": "no use",
+  "category-encoders": "no use",
+  "gensim": {
+   "releases": 5,
+   "memories": 103,
+   "uses": 10000
+  },
+  "geopandas": "no use",
+  "imbalanced-learn": "no use",
+  "libpysal": {
+   "releases": 3,
+   "memories": 292,
+   "uses": 6000
+  },
+  "librosa": "no use",
+  "lifelines": "no use",
+  "mapclassify": {
+   "releases": 1,
+   "memories": 82,
+   "uses": 2000
+  },
+  "nibabel": {
+   "releases": 6,
+   "memories": 159,
+   "uses": 12000
+  },
+  "nilearn": "no use",
+  "numpy": {
+   "releases": 4,
+   "memories": 667,
+   "uses": 8000
+  },
+  "obspy": {
+   "releases": 3,
+   "memories": 267,
+   "uses": 6000
+  },
+  "passlib": "no use",
+  "pgmpy": {
+   "releases": 6,
+   "memories": 253,
+   "uses": 12000
+  },
+  "pydicom": "no use",
+  "pymatgen": "no use",
+  "python-stdnum": {
+   "releases": 6,
+   "memories": 267,
+   "uses": 12000
+  },
+  "qutip": "no use",
+  "rdflib": {
+   "releases": 4,
+   "memories": 99,
+   "uses": 8000
+  },
+  "scikit-bio": {
+   "releases": 1,
+   "memories": 312,
+   "uses": 2000
+  },
+  "shapely": {
+   "releases": 1,
+   "memories": 158,
+   "uses": 2000
+  },
+  "sktime": {
+   "releases": 2,
+   "memories": 134,
+   "uses": 4000
+  },
+  "tabulate": "no use",
+  "textblob": "no use",
+  "tslearn": "no use",
+  "unyt": {
+   "releases": 5,
+   "memories": 84,
+   "uses": 10000
+  },
+  "werkzeug": "no use",
+  "zarr": {
+   "releases": 6,
+   "memories": 51,
+   "uses": 12000
+  }
+ },
+ "1 rechecks of 20": {
+  "mistakes_per_100": {
+   "never": 8.946,
+   "chance": 6.815,
+   "oldest": 5.861,
+   "edited_lines": 5.928,
+   "edited_then_oldest": 5.633,
+   "most_edits": 6.01,
+   "rare_edits": 5.481,
+   "learned": 5.473
+  },
+  "share_of_mistakes_avoided": {
+   "chance": [
+    0.204,
+    0.153,
+    0.265
+   ],
+   "oldest": [
+    0.305,
+    0.223,
+    0.393
+   ],
+   "edited_lines": [
+    0.363,
+    0.288,
+    0.436
+   ],
+   "edited_then_oldest": [
+    0.352,
+    0.277,
+    0.433
+   ],
+   "most_edits": [
+    0.433,
+    0.296,
+    0.585
+   ],
+   "rare_edits": [
+    0.483,
+    0.344,
+    0.63
+   ],
+   "learned": [
+    0.466,
+    0.33,
+    0.615
+   ]
+  },
+  "rare_edits_minus": {
+   "chance": [
+    0.278,
+    0.155,
+    0.411
+   ],
+   "oldest": [
+    0.178,
+    0.053,
+    0.315
+   ],
+   "edited_lines": [
+    0.12,
+    0.003,
+    0.242
+   ],
+   "edited_then_oldest": [
+    0.13,
+    -0.008,
+    0.281
+   ],
+   "most_edits": [
+    0.05,
+    -0.021,
+    0.124
+   ],
+   "learned": [
+    0.017,
+    -0.014,
+    0.06
+   ]
+  },
+  "rechecks_that_found_a_change": {
+   "chance": 0.076,
+   "oldest": 0.106,
+   "edited_lines": 0.092,
+   "edited_then_oldest": 0.12,
+   "most_edits": 0.126,
+   "rare_edits": 0.146,
+   "learned": 0.156
+  },
+  "avoided_by_library": {
+   "biotite": {
+    "oldest": 0.285,
+    "edited_lines": 0.243,
+    "rare_edits": 0.226,
+    "learned": 0.252
+   },
+   "gensim": {
+    "oldest": 0.478,
+    "edited_lines": 0.6,
+    "rare_edits": 0.978,
+    "learned": 0.985
+   },
+   "libpysal": {
+    "oldest": 0.082,
+    "edited_lines": 0.286,
+    "rare_edits": 0.0,
+    "learned": 0.0
+   },
+   "mapclassify": {
+    "oldest": 0.139,
+    "edited_lines": 0.306,
+    "rare_edits": 1.0,
+    "learned": 1.0
+   },
+   "nibabel": {
+    "oldest": 0.318,
+    "edited_lines": 0.559,
+    "rare_edits": 0.62,
+    "learned": 0.623
+   },
+   "numpy": {
+    "oldest": 0.1,
+    "edited_lines": 0.102,
+    "rare_edits": 0.186,
+    "learned": 0.2
+   },
+   "obspy": {
+    "oldest": 0.218,
+    "edited_lines": 0.234,
+    "rare_edits": 0.548,
+    "learned": 0.464
+   },
+   "pgmpy": {
+    "oldest": 0.274,
+    "edited_lines": 0.3,
+    "rare_edits": 0.407,
+    "learned": 0.39
+   },
+   "python-stdnum": {
+    "oldest": 0.317,
+    "edited_lines": 0.562,
+    "rare_edits": 0.719,
+    "learned": 0.659
+   },
+   "rdflib": {
+    "oldest": 0.343,
+    "edited_lines": 0.491,
+    "rare_edits": 0.275,
+    "learned": 0.242
+   },
+   "scikit-bio": {
+    "oldest": 0.069,
+    "edited_lines": 0.116,
+    "rare_edits": 0.275,
+    "learned": 0.318
+   },
+   "shapely": {
+    "oldest": 0.685,
+    "edited_lines": 0.438,
+    "rare_edits": 0.781,
+    "learned": 0.836
+   },
+   "sktime": {
+    "oldest": 0.354,
+    "edited_lines": 0.346,
+    "rare_edits": 0.3,
+    "learned": 0.316
+   },
+   "unyt": {
+    "oldest": 0.518,
+    "edited_lines": 0.425,
+    "rare_edits": 0.375,
+    "learned": 0.413
+   },
+   "zarr": {
+    "oldest": 0.395,
+    "edited_lines": 0.432,
+    "rare_edits": 0.547,
+    "learned": 0.289
+   }
+  }
+ },
+ "2 rechecks of 20": {
+  "mistakes_per_100": {
+   "never": 8.946,
+   "chance": 5.096,
+   "oldest": 4.027,
+   "edited_lines": 4.264,
+   "edited_then_oldest": 3.861,
+   "most_edits": 4.288,
+   "rare_edits": 3.62,
+   "learned": 3.372
+  },
+  "share_of_mistakes_avoided": {
+   "chance": [
+    0.388,
+    0.325,
+    0.457
+   ],
+   "oldest": [
+    0.503,
+    0.403,
+    0.602
+   ],
+   "edited_lines": [
+    0.554,
+    0.464,
+    0.639
+   ],
+   "edited_then_oldest": [
+    0.563,
+    0.464,
+    0.662
+   ],
+   "most_edits": [
+    0.608,
+    0.489,
+    0.73
+   ],
+   "rare_edits": [
+    0.652,
+    0.54,
+    0.763
+   ],
+   "learned": [
+    0.64,
+    0.514,
+    0.76
+   ]
+  },
+  "rare_edits_minus": {
+   "chance": [
+    0.264,
+    0.141,
+    0.383
+   ],
+   "oldest": [
+    0.148,
+    0.022,
+    0.264
+   ],
+   "edited_lines": [
+    0.098,
+    0.013,
+    0.179
+   ],
+   "edited_then_oldest": [
+    0.089,
+    -0.018,
+    0.196
+   ],
+   "most_edits": [
+    0.044,
+    -0.031,
+    0.105
+   ],
+   "learned": [
+    0.012,
+    -0.026,
+    0.055
+   ]
+  },
+  "rechecks_that_found_a_change": {
+   "chance": 0.071,
+   "oldest": 0.089,
+   "edited_lines": 0.078,
+   "edited_then_oldest": 0.092,
+   "most_edits": 0.095,
+   "rare_edits": 0.113,
+   "learned": 0.114
+  },
+  "avoided_by_library": {
+   "biotite": {
+    "oldest": 0.672,
+    "edited_lines": 0.344,
+    "rare_edits": 0.321,
+    "learned": 0.364
+   },
+   "gensim": {
+    "oldest": 0.607,
+    "edited_lines": 0.763,
+    "rare_edits": 1.0,
+    "learned": 0.996
+   },
+   "libpysal": {
+    "oldest": 0.204,
+    "edited_lines": 0.49,
+    "rare_edits": 0.327,
+    "learned": 0.082
+   },
+   "mapclassify": {
+    "oldest": 0.389,
+    "edited_lines": 0.583,
+    "rare_edits": 1.0,
+    "learned": 1.0
+   },
+   "nibabel": {
+    "oldest": 0.512,
+    "edited_lines": 0.741,
+    "rare_edits": 0.809,
+    "learned": 0.775
+   },
+   "numpy": {
+    "oldest": 0.18,
+    "edited_lines": 0.202,
+    "rare_edits": 0.324,
+    "learned": 0.308
+   },
+   "obspy": {
+    "oldest": 0.364,
+    "edited_lines": 0.456,
+    "rare_edits": 0.661,
+    "learned": 0.603
+   },
+   "pgmpy": {
+    "oldest": 0.473,
+    "edited_lines": 0.468,
+    "rare_edits": 0.675,
+    "learned": 0.663
+   },
+   "python-stdnum": {
+    "oldest": 0.494,
+    "edited_lines": 0.699,
+    "rare_edits": 0.827,
+    "learned": 0.775
+   },
+   "rdflib": {
+    "oldest": 0.649,
+    "edited_lines": 0.719,
+    "rare_edits": 0.496,
+    "learned": 0.618
+   },
+   "scikit-bio": {
+    "oldest": 0.18,
+    "edited_lines": 0.253,
+    "rare_edits": 0.545,
+    "learned": 0.571
+   },
+   "shapely": {
+    "oldest": 0.808,
+    "edited_lines": 0.753,
+    "rare_edits": 0.904,
+    "learned": 0.849
+   },
+   "sktime": {
+    "oldest": 0.549,
+    "edited_lines": 0.56,
+    "rare_edits": 0.524,
+    "learned": 0.521
+   },
+   "unyt": {
+    "oldest": 0.744,
+    "edited_lines": 0.64,
+    "rare_edits": 0.617,
+    "learned": 0.709
+   },
+   "zarr": {
+    "oldest": 0.722,
+    "edited_lines": 0.63,
+    "rare_edits": 0.747,
+    "learned": 0.763
+   }
+  }
+ },
+ "4 rechecks of 20": {
+  "mistakes_per_100": {
+   "never": 8.946,
+   "chance": 2.808,
+   "oldest": 2.324,
+   "edited_lines": 2.286,
+   "edited_then_oldest": 2.169,
+   "most_edits": 2.205,
+   "rare_edits": 1.582,
+   "learned": 1.461
+  },
+  "share_of_mistakes_avoided": {
+   "chance": [
+    0.653,
+    0.567,
+    0.738
+   ],
+   "oldest": [
+    0.716,
+    0.625,
+    0.799
+   ],
+   "edited_lines": [
+    0.769,
+    0.684,
+    0.848
+   ],
+   "edited_then_oldest": [
+    0.779,
+    0.692,
+    0.858
+   ],
+   "most_edits": [
+    0.795,
+    0.707,
+    0.877
+   ],
+   "rare_edits": [
+    0.848,
+    0.771,
+    0.915
+   ],
+   "learned": [
+    0.85,
+    0.785,
+    0.906
+   ]
+  },
+  "rare_edits_minus": {
+   "chance": [
+    0.195,
+    0.105,
+    0.289
+   ],
+   "oldest": [
+    0.132,
+    0.038,
+    0.225
+   ],
+   "edited_lines": [
+    0.079,
+    0.029,
+    0.137
+   ],
+   "edited_then_oldest": [
+    0.069,
+    0.024,
+    0.121
+   ],
+   "most_edits": [
+    0.053,
+    0.022,
+    0.098
+   ],
+   "learned": [
+    -0.001,
+    -0.047,
+    0.04
+   ]
+  },
+  "rechecks_that_found_a_change": {
+   "chance": 0.057,
+   "oldest": 0.061,
+   "edited_lines": 0.064,
+   "edited_then_oldest": 0.066,
+   "most_edits": 0.069,
+   "rare_edits": 0.079,
+   "learned": 0.079
+  },
+  "avoided_by_library": {
+   "biotite": {
+    "oldest": 0.856,
+    "edited_lines": 0.548,
+    "rare_edits": 0.557,
+    "learned": 0.784
+   },
+   "gensim": {
+    "oldest": 0.807,
+    "edited_lines": 0.926,
+    "rare_edits": 1.0,
+    "learned": 1.0
+   },
+   "libpysal": {
+    "oldest": 0.592,
+    "edited_lines": 0.898,
+    "rare_edits": 0.857,
+    "learned": 0.673
+   },
+   "mapclassify": {
+    "oldest": 0.806,
+    "edited_lines": 0.694,
+    "rare_edits": 1.0,
+    "learned": 1.0
+   },
+   "nibabel": {
+    "oldest": 0.651,
+    "edited_lines": 0.92,
+    "rare_edits": 0.954,
+    "learned": 0.938
+   },
+   "numpy": {
+    "oldest": 0.343,
+    "edited_lines": 0.379,
+    "rare_edits": 0.489,
+    "learned": 0.511
+   },
+   "obspy": {
+    "oldest": 0.632,
+    "edited_lines": 0.715,
+    "rare_edits": 0.715,
+    "learned": 0.841
+   },
+   "pgmpy": {
+    "oldest": 0.743,
+    "edited_lines": 0.738,
+    "rare_edits": 0.856,
+    "learned": 0.854
+   },
+   "python-stdnum": {
+    "oldest": 0.667,
+    "edited_lines": 0.855,
+    "rare_edits": 0.956,
+    "learned": 0.88
+   },
+   "rdflib": {
+    "oldest": 0.873,
+    "edited_lines": 0.917,
+    "rare_edits": 0.883,
+    "learned": 0.909
+   },
+   "scikit-bio": {
+    "oldest": 0.335,
+    "edited_lines": 0.545,
+    "rare_edits": 0.884,
+    "learned": 0.82
+   },
+   "shapely": {
+    "oldest": 0.849,
+    "edited_lines": 0.932,
+    "rare_edits": 0.959,
+    "learned": 0.918
+   },
+   "sktime": {
+    "oldest": 0.813,
+    "edited_lines": 0.73,
+    "rare_edits": 0.854,
+    "learned": 0.838
+   },
+   "unyt": {
+    "oldest": 0.886,
+    "edited_lines": 0.865,
+    "rare_edits": 0.868,
+    "learned": 0.887
+   },
+   "zarr": {
+    "oldest": 0.885,
+    "edited_lines": 0.879,
+    "rare_edits": 0.891,
+    "learned": 0.89
+   }
+  }
+ }
+}
