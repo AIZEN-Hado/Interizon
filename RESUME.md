@@ -127,3 +127,43 @@ opened the hidden tests is void and is repeated once.
 5. Function tests differ by less than .10 between all conditions.
 If 2 fails, the handover does not carry what is needed. If 3 holds, the
 barrier is crossed on short jobs, but not because of anything we invented.
+
+### 211. Result
+24 runs, none void: no file of the bench was opened during the runs, by
+file access times (the agents' own commands could not be read back).
+
+| | no notes | plain summary | our memory | whole log |
+|---|---|---|---|---|
+| lost knowledge, as scored | 33/43 | 42/43 | 43/43 | 42/43 |
+| **lost knowledge, corrected** | **33/43** | **43/43** | **43/43** | **43/43** |
+| jobs with every lost knowledge test passed | 1/6 | 6/6 | 6/6 | 6/6 |
+| function tests, corrected | 26/27 | 27/27 | 27/27 | 26/27 |
+| tokens per run, thousand | 139 | 144 | 150 | 156 |
+
+Correction: two failures each of summary and log on palimpsest came from
+our test, which replaces standard output by an object without
+`reconfigure`. Through the real command line both programs behave as
+asked. The raw scores are kept in scores211.jsonl. Tokens include a large
+fixed part that every run pays.
+
+1. **Failed**: without notes .761 [.663, .869] of the lost knowledge
+   tests (mean over tasks), not at most .60. Agents worked much out from
+   samples and code, and never fell for a known failure.
+2. **Failed as stated**: memory leads by +.239 [.131, .337], above 0 but
+   under .30.
+3. Held: memory and summary are equal.
+4. Held: memory and whole log are equal.
+5. Held: at most .075 between conditions as scored.
+
+What was lost without notes is what the user had said: 7 of the 10 misses
+are user rules, 3 are facts or decisions.
+
+- Stands: on these six jobs a handover of about 500 tokens replaced a
+  6,000 token log with no loss, and without any notes 5 of 6 jobs broke a
+  rule or missed a fact.
+- Does not stand: any advantage of our memory over a good plain summary.
+  It was equal and used slightly more tokens.
+- Limits: one run per cell, one model, jobs written by us, notes filled
+  in by us, everything fits in 600 tokens. Lookup, room and staleness
+  were not under test. A summary can only fail where the history no longer
+  fits in it; that is what has to be tested next.

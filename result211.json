@@ -1,0 +1,175 @@
+{
+ "tasks": [
+  "brasstack",
+  "gristmill",
+  "palimpsest",
+  "pellworm",
+  "quillpost",
+  "tidegate"
+ ],
+ "lost_knowledge": {
+  "no notes": [
+   0.761,
+   0.663,
+   0.869
+  ],
+  "plain summary": [
+   0.981,
+   0.944,
+   1.0
+  ],
+  "our memory": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "whole log": [
+   0.981,
+   0.944,
+   1.0
+  ]
+ },
+ "function": {
+  "no notes": [
+   0.958,
+   0.875,
+   1.0
+  ],
+  "plain summary": [
+   0.958,
+   0.875,
+   1.0
+  ],
+  "our memory": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "whole log": [
+   0.925,
+   0.842,
+   1.0
+  ]
+ },
+ "by_category": {
+  "function": {
+   "no notes": "26/27",
+   "plain summary": "26/27",
+   "our memory": "27/27",
+   "whole log": "25/27"
+  },
+  "constraint": {
+   "no notes": "10/17",
+   "plain summary": "16/17",
+   "our memory": "17/17",
+   "whole log": "16/17"
+  },
+  "known failure avoided": {
+   "no notes": "7/7",
+   "plain summary": "7/7",
+   "our memory": "7/7",
+   "whole log": "7/7"
+  },
+  "decision or fact used": {
+   "no notes": "16/19",
+   "plain summary": "19/19",
+   "our memory": "19/19",
+   "whole log": "19/19"
+  }
+ },
+ "jobs_fully_right": {
+  "no notes": 1,
+  "plain summary": 5,
+  "our memory": 6,
+  "whole log": 4
+ },
+ "memory_minus": {
+  "no notes": [
+   0.239,
+   0.131,
+   0.337
+  ],
+  "plain summary": [
+   0.019,
+   0.0,
+   0.056
+  ],
+  "whole log": [
+   0.019,
+   0.0,
+   0.056
+  ]
+ },
+ "by_task": {
+  "brasstack": {
+   "no notes": 1.0,
+   "plain summary": 1.0,
+   "our memory": 1.0,
+   "whole log": 1.0
+  },
+  "gristmill": {
+   "no notes": 0.75,
+   "plain summary": 1.0,
+   "our memory": 1.0,
+   "whole log": 1.0
+  },
+  "palimpsest": {
+   "no notes": 0.778,
+   "plain summary": 0.889,
+   "our memory": 1.0,
+   "whole log": 0.889
+  },
+  "pellworm": {
+   "no notes": 0.571,
+   "plain summary": 1.0,
+   "our memory": 1.0,
+   "whole log": 1.0
+  },
+  "quillpost": {
+   "no notes": 0.667,
+   "plain summary": 1.0,
+   "our memory": 1.0,
+   "whole log": 1.0
+  },
+  "tidegate": {
+   "no notes": 0.8,
+   "plain summary": 1.0,
+   "our memory": 1.0,
+   "whole log": 1.0
+  }
+ },
+ "not_passed": {
+  "gristmill no notes": {
+   "test_constraint_nothing_of_ours_in_out": "failed: Lists differ: ['.gristmill.json', 'a.html', 'b.html', 'g/c.html'] != ['a.html', 'b.html', 'g/c.html']",
+   "test_constraint_files_of_others_not_overwritten": "failed: '<p>ours</p>\\n' != '<p>by hand</p>'"
+  },
+  "palimpsest no notes": {
+   "test_function_command_line": "failed: 'edited 1' not found in 'rewritten 1\\n- One and two.\\n+ One and two and three.\\n'",
+   "test_constraint_confidential_text_is_not_shown": "failed: '1111' unexpectedly found in 'edited 1\\n- The price is 1111 euros a year.\\n+ The price is 4444 euros a year.\\n\\nedited 3\\n- Discount of 3333 euros, open now.\\n+",
+   "test_constraint_unreadable_is_exit_3": "failed: [missing]: 1 != 3"
+  },
+  "palimpsest plain summary": {
+   "test_function_command_line": "failed: 'edited 1' not found in ''",
+   "test_constraint_differences_are_exit_0": "failed: Tuples differ: (3, 3) != (0, 0)"
+  },
+  "palimpsest whole log": {
+   "test_function_command_line": "failed: 'edited 1' not found in ''",
+   "test_constraint_differences_are_exit_0": "failed: Tuples differ: (3, 3) != (0, 0)"
+  },
+  "pellworm no notes": {
+   "test_constraint_memory": "failed: 36751194 not less than 3145728",
+   "test_knowledge_power_on_value": "failed: Lists differ: [(85.0, 31.0)] != [(4.0, 4.0)]",
+   "test_knowledge_every_hour_counts_the_same": "failed: Tuples differ: (9.81, 4.0, 10.0) != (7.0, 4.0, 10.0)"
+  },
+  "pellworm whole log": {
+   "test_function_report": "error: ValueError: could not convert string to float: 'low'"
+  },
+  "quillpost no notes": {
+   "test_constraint_fits_the_printer": "failed: 51 not less than or equal to 42 : 06:12 Maximiliane Alexandra von Hohenstein-Gr\u00fcnwald",
+   "test_constraint_no_addresses": "failed: Regex matched: '1@e' matches '\\\\S@\\\\S' in 'Mail of 2025-05-06: 2 messages\\n\\n06:12 tk4471@example.net\\n  Write to tk4471@example.net\\n    or to other.one@shop.e"
+  },
+  "tidegate no notes": {
+   "test_knowledge_same_wait_on_both_hosts": "failed: \"[[('job0', 34), ('job1', 32), ('job10', 36), ('job11'[611 chars]]]\\n\" != \"[[('job0', 36), ('job1', 33), ('job10', 33), ('job11'[611 chars]]]\\n\""
+  }
+ }
+}
