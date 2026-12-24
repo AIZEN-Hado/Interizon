@@ -1,0 +1,60 @@
+{
+ "features": [
+  "name",
+  "path",
+  "text",
+  "text_rank",
+  "said_name",
+  "said_path",
+  "past_tasks",
+  "past_files",
+  "recent",
+  "often",
+  "file_recent",
+  "file_often",
+  "never"
+ ],
+ "weights": [
+  0.9295,
+  0.7553,
+  2.3947,
+  4.2643,
+  2.3185,
+  1.8874,
+  1.0374,
+  1.4612,
+  1.7944,
+  1.0039,
+  0.2172,
+  -0.5231,
+  -0.1403
+ ],
+ "power": 0.5,
+ "text_only": [
+  0.8521,
+  0.9809,
+  3.1297,
+  4.413,
+  2.4538,
+  1.7551,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "powers": {
+  "recent": 0.5,
+  "often": 0.25,
+  "body": 0,
+  "name": 0,
+  "path": 0.25,
+  "past_tasks": 0.25,
+  "all_text": 0,
+  "weighted_text": 0,
+  "text_only_trained": 0,
+  "memory": 0.5
+ }
+}
