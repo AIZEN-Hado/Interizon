@@ -55,3 +55,41 @@ is about that case only, and the size where it starts depends on the
 budget.
 
 Readers got their prompt as task.md in their folder, the same way for all.
+
+## 212. Result
+18 readers, none void: no hidden file was opened during the runs, by file
+access times.
+
+| | summary | memory | log |
+|---|---|---|---|
+| things from the history that were followed | 33/48 | **48/48** | 47/48 |
+| mean over tasks | .697 | 1.000 | .979 |
+| tasks with nothing missed | 2/6 | 6/6 | 5/6 |
+| what the request itself asked | 6/6 | 6/6 | 6/6 |
+| tokens per run, thousand | 133 | 157 | 164 |
+
+All five predictions held.
+1. Main: memory over summary +.303 [.125, .481].
+2. Memory 1.000.
+3. Memory minus log +.021 [.000, .062].
+4. 157 against 164 thousand tokens. Nearly all of it is a fixed part every
+   run pays; above the summary runs it is about 24 against 31.
+5. All six changed rules were followed in their new form.
+
+The summary lost whole tasks' worth of detail (quay board 3 of 8) and
+nothing on others (refunds, points): what survives is what the writer
+happened to keep. Its readers filled gaps with sensible guesses, such as
+one hour instead of 45 minutes, and mostly said so.
+
+- Stands: once a history no longer fits in a summary, a journal that is
+  searched by request keeps what the summary drops.
+- Does not stand: that our memory is better than searching the raw log.
+  47 against 48 is a tie; the one miss is a reading of an ambiguous
+  request. An agent that can search all old logs does as well here.
+- Why might that change? The log is 95,000 tokens, uses the same words as
+  the requests, and changes only six rules. Where logs are gone, far
+  larger, worded differently, or full of contradictions, searching should
+  get harder. Not tested.
+- Limits: one run per cell, one model, one invented project, clean and
+  short sentences in the log, tasks and facts by the same author. The
+  test was made harder once, before the readers ran, see the amendment.

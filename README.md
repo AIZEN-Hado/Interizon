@@ -105,6 +105,8 @@ See [memories testify about each other](TESTIMONY.md) for 8,888 executable memor
 
 See [a multi-tier code memory over a whole library life](LIFETIME.md): on 15 unseen libraries it avoided about 65% of stale answers for two rechecks in twenty, without a language model.
 
+See [a project too long for a summary](LONG.md): with fresh agents our memory kept 48 of 48 facts, a summary 33, searching the raw log 47.
+
 See [all parts together](MEMORY.md): one command that gives a fresh agent the handover and the code its task needs, and what is not shown yet.
 
 See [the gate in front of the tiers](GATE.md): safety, proof and worth checks on every update, and why the first small learned judge is switched off.

@@ -29,6 +29,10 @@ of lost knowledge; with our handover 43, with a plain summary 43, with
 the whole log 43. Notes matter. Ours are not better than a good summary
 when everything fits in one.
 
+## A project too long for a summary (experiment 212, LONG.md)
+335 records in 155 sessions, notes written by agents who did not know the
+later tasks. Of 48 things only the history tells, agents followed 33 with
+a 600 token summary, 48 with our memory, 47 by searching the raw log.
+
 ## Not shown
-Whether the memory beats a summary when the history is far too long for
-one: many sessions, many rules and facts, only a few needed at a time.
+Any advantage over searching the raw log, which is the rival to beat now.
