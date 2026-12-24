@@ -57,6 +57,13 @@ def writers(into):
     for k in (1,2):
         print('\n'+str(d),k,'\n'+START.format(d=d)+f"{d}/notes/part{k}.log is the log of the {'first' if k==1 else 'second'} half of the work sessions on this project. The context of those sessions is lost. Record what later sessions will need in the project's journal, as you would have done while working. You don't know what later sessions will be about. Read the whole log. The tool is\n\n    {c} --help\n\n"+("" if k==1 else "The first half has been recorded already, see `log`. Where something has changed since, use --replaces. ")+"In --files name the file of the area a record is about, for example kestrel/crew.py. Leave --files out when it holds for the whole project. You may write a script that calls the tool. Don't change the project."+CLOSE)
 
+def later(into):
+    log=lambda d:shutil.copy(B/'session2.log',d/'notes')
+    d=folder(into);log(d);shutil.copy(B/'summary_by_agent.md',d/'notes'/'handover.md')
+    print(d,'\n'+START.format(d=d)+f"{d}/notes/handover.md are the notes on this project up to session 75. {d}/notes/session2.log is the log of the work sessions since then. The context of all sessions is lost. Bring handover.md up to date: what a colleague needs to go on with the project. The colleague will see the project folder and your notes, not the logs, and you don't know which part they will be asked to work on. Read the whole log. The notes may have at most {BUDGET*4} characters, count them. Don't change the project."+CLOSE)
+    d=folder(into);c=tool(d);log(d);shutil.copy(B/'journal_by_agents.sqlite',d/'notes'/'journal.sqlite');q=__import__('sqlite3').connect(d/'notes'/'journal.sqlite');q.execute("UPDATE place SET root='../project'");q.commit();q.close()
+    print('\n'+str(d),'\n'+START.format(d=d)+f"{d}/notes/session2.log is the log of the latest work sessions on this project. The context of those sessions is lost. Record what later sessions will need in the project's journal, as you would have done while working. You don't know what later sessions will be about. Read the whole log. The tool is\n\n    {c} --help\n\nThe sessions before have been recorded already, see `log`. Where something has changed since, use --replaces. In --files name the file of the area a record is about, for example kestrel/crew.py. Leave --files out when it holds for the whole project. You may write a script that calls the tool. Don't change the project."+CLOSE)
+
 def prepare(summary,journal,into):
     prompts=Path(str(into).rstrip('/')+'.prompts');prompts.mkdir(parents=True);key={}
     for t in TASKS:
@@ -67,7 +74,7 @@ def prepare(summary,journal,into):
                 c=tool(d);src=Journal(journal,str(d/'project'));dst=__import__('sqlite3').connect(n/'journal.sqlite');src.db.backup(dst);dst.execute("UPDATE place SET root='../project'");dst.commit();dst.close();src.close()
                 j=Journal(str(n/'journal.sqlite'));brief=j.focus((B/'requests'/f'{t}.md').read_text(),budget_tokens=BUDGET);j.close();(n/'handover.md').write_text(brief+'\n')
                 text+=f'\n\nNotes from the earlier sessions: {n}/handover.md. Read them first. More of what was recorded can be found with\n\n    {c} lookup WORDS'
-            if w=='log': shutil.copy(B/'session.log',n);text+=f'\n\nThe log of all earlier sessions: {n}/session.log.'
+            if w=='log': (n/'session.log').write_text((B/'session.log').read_text()+'\n'+(B/'session2.log').read_text());text+=f'\n\nThe log of all earlier sessions: {n}/session.log.'
             (prompts/f'{t}-{w}.txt').write_text(text+CLOSE);key[d.name]=[t,w]
     (prompts/'key.json').write_text(json.dumps(key,indent=1));print(json.dumps(key))
 
@@ -84,5 +91,6 @@ if __name__=='__main__':
     a=sys.argv
     if a[1]=='verify': sys.exit(not verify())
     if a[1]=='writers': writers(a[3])
+    if a[1]=='later': later(a[3])
     if a[1]=='prepare': prepare(a[2],a[3],a[5])
     if a[1]=='score': print(json.dumps(score(a[2]),indent=1))

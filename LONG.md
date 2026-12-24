@@ -5,7 +5,7 @@ In 211 a plain summary and our memory tied, because everything fitted in
 a summary. A real project runs for many sessions. What then?
 
 ## 212. Setup
-One invented project of a ferry company, 16 areas, 68 sessions, a log of
+One invented project of a ferry company, 16 areas, 75 sessions, a log of
 65,000 tokens. In it 135 rules, decisions, facts and failures, each said
 once, six of them changed later. Items, log, code and tasks were written
 by us; the filler in the log is generated.
@@ -37,3 +37,19 @@ If 1 fails, lookup has no advantage over a summary even here. If the log
 does better than memory, searching raw logs is the simpler answer.
 600 tokens was chosen so that the history does not fit; with room for
 everything a summary would tie again, as in 211.
+
+### Amendment, after the notes were written and before any reader ran
+The first design was wrong. The agent wrote 135 records into 600 tokens
+of shorthand, and by reading it we saw that all 48 tested things are in
+it. The 18 runs would have ended in a tie, so they were not started. So:
+135 facts of this kind DO fit in 600 tokens. That is a point for summaries.
+
+The project now goes on: 80 more sessions, 20 more areas, 200 more
+records, none about the six tasks and none changing an old rule
+(items2.py). Summary and journal are carried on the usual way, each by
+one fresh agent: one gets the old summary and the new log and brings the
+summary up to date within the same 600 tokens; the other adds to the
+journal. 335 records, 95,000 tokens of log. Predictions stay as they are.
+This was made harder until a summary has to leave things out; the result
+is about that case only, and the size where it starts depends on the
+budget.
