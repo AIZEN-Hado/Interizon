@@ -67,3 +67,58 @@ least 30 memories and one broken.
 5. The stopping rule finds at least 90% of broken memories while
    rechecking at most 45% of the store.
 If 3 fails, memories do not usefully testify and we say so.
+
+## 206. Result on libraries never used for design
+Of 16 named libraries, 9 had a usable jump with a broken memory: 42 jumps.
+The other seven had under 30 usable memories or none broken in the jumps
+that ran. Deviation: the harvest was slow, so before opening any result we
+fixed a rule to stop once astropy was done and sympy had 6 jumps; it had
+7. Replay from the harvested table is byte-identical.
+
+One yearly release on, 283 of 8,888 memories were broken (3.2%). 76% had
+run edited lines; 4.1% of those were broken.
+
+| Order of rechecking | found at 10% | at 20% | store checked to find 80% |
+|---|---|---|---|
+| random | .104 | .182 | .730 |
+| edited lines ran | .128 | .267 | .619 |
+| rarest edits ran (one-line rule) | .307 | .485 | .469 |
+| learned risk, no testimony | .335 | .517 | .477 |
+| neighbour rule on learned risk | .359 | .540 | .419 |
+| **testimony engine** | **.350** | **.536** | **.422** |
+
+1. Held.
+2. Held: +.222 [.149, .287] over "edited lines ran" at 10%, 2.7 times as
+   many broken memories for the same number of checks.
+3. **Failed**: testimony added +.019 [-.019, .056] at 20%. In design it
+   was +.103. On sympy it made things worse (.568 against .674).
+4. Held: -.004 against the neighbour rule. Our equation is not needed.
+5. **Failed narrowly**: found 94.7% but checked 45.4%, over the 45% limit.
+   Rechecking everything that ran edited lines found 98.3% for 65.5%.
+
+### Why did testimony fail? (looked at afterwards, not a test)
+Broken memories do cluster: in the four libraries with most of them, the
+three nearest neighbours of a broken memory were broken 18% to 25% of the
+time against 5% to 8% overall. But the learned risk already ranks those
+high, so a recheck mostly repeats what the risk knew.
+
+### What did the work
+A memory is at risk when it ran an edit that few other memories ran. An
+edit in code everyone uses rarely breaks anyone. The rule needs no
+training: risk = sum over edits of 1 / (memories that ran the edit). It
+found +.179 [.093, .264] more than "edited lines ran" at 10%; this
+comparison was not pre-registered. Learning on top added a little, not
+significantly. Weighting code by how few tests run it is known in fault
+localisation; we have not seen it used to order memory rechecks.
+
+## What stands and what does not
+- Stands: with truth from execution, dependency alarms on memories were
+  96% false, and ordering by learned risk or by rare edits finds far more
+  broken memories for the same checks.
+- Does not stand: memories usefully testify about each other.
+- Not a breakthrough. It is a cheap, tested ordering for rechecks.
+- Limits: docstring examples, not agent notes; Python; memories come from
+  library authors who keep examples working; 9 libraries.
+
+Replay: harvest206.py WORK PYTHON39 test, then table206.py WORK T.pkl,
+then eval206.py test T.pkl model206.json.

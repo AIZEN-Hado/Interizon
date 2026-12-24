@@ -100,6 +100,8 @@ described in [the conversation study](CONVERSATION.md).
 See [grounding claims in replies](GROUNDING.md) for held-out simulated and human dialogue tests, a failed transfer, how often callers accept a wrong read-back, and why a yes is not a second witness.
 
 See [what kills a memory](DECAY.md) for an engine trained on checkable code facts that judges prose on unseen projects, and why its lead over a simple rule is not established.
+
+See [memories testify about each other](TESTIMONY.md) for 8,888 executable memories checked across real library upgrades: dependency alarms were 96% false, ordering rechecks by risk helped, and shared testimony did not.
 See [local instruction-model tests](INSTRUCTION_EVAL.md) for typed proposals, evidence checks and natural update failures.
 See [typed temporal and arithmetic reading](TEMPORAL_READER.md) for the source-cited results and coverage limits.
 See [independent LongMemEval results](INDEPENDENT_EVAL.md) for a pretrained CPU control and the remaining answer-level gap.
