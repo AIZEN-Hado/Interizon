@@ -53,3 +53,5 @@ journal. 335 records, 95,000 tokens of log. Predictions stay as they are.
 This was made harder until a summary has to leave things out; the result
 is about that case only, and the size where it starts depends on the
 budget.
+
+Readers got their prompt as task.md in their folder, the same way for all.
