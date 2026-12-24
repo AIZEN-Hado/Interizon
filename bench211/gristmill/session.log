@@ -1,0 +1,730 @@
+[user]
+Morning. This is the generator for our web site, plan is in TODO.md. Do stage 1 now please, stage 2 (only rebuilding what
+changed) is for after.
+
+Two house rules. The out folder is published as it is, everything in there is on the internet a minute later, so none of our own
+working files in there, no caches, no dot files. And marketing drops things into out by hand, price lists as PDF and sometimes a
+whole little html page. Those are not ours, never delete or overwrite a file that gristmill didn't write itself. It happened once
+and it was not a fun week.
+
+At the end of stage 1 try out how the "what changed" part should work, on the real pull script, so there are no surprises later.
+Just don't leave experiments in the code.
+
+[assistant]
+Reading the plan and the code first.
+
+[tool bash]
+$ cat README.md TODO.md; find . -type f | sort
+# gristmill
+
+Builds our small web site. Pages are Markdown files with a header, partials
+are snippets of HTML, `site.json` holds values used on every page.
+
+    python3 -m gristmill build site out
+
+`{{title}}` is a value from the page header, `{{site.name}}` a value from
+`site.json`, `{{include nav}}` pulls in a partial. `python3 -m unittest`
+runs the tests. `tools/pull.py` is what the web host uses to fetch a new
+version of the site.
+# Planned work
+
+## Stage 1
+- [ ] Layouts: a page with `layout: wide` in its header is rendered into
+      `partials/layout-wide.html`, where `{{body}}` is the page. Without a
+      `layout` line use `layout-default`, if there is one.
+- [ ] An include inside a partial works too. A loop of includes raises
+      `BuildError` and names the files.
+
+## Stage 2
+- [ ] `build(src, out)` becomes incremental. It returns the sorted list of
+      pages (such as `guides/setup.html`) that were rendered. A page whose
+      result cannot have changed must not be rendered again, which means
+      `render_page` is not called for it. After every build the pages in
+      `out` are the same as after a build from nothing.
+- [ ] `build(src, out, full=True)` renders everything.
+- [ ] When a page is removed from `content`, its HTML file goes away at the
+      next build.
+- [ ] The command line gets `--full` and prints `N of M pages rendered`.
+./README.md
+./TODO.md
+./gristmill/__init__.py
+./gristmill/__main__.py
+./gristmill/markup.py
+./gristmill/site.py
+./site/content/guides/safety.md
+./site/content/guides/setup.md
+./site/content/index.md
+./site/content/prices.md
+./site/partials/footer.html
+./site/partials/nav.html
+./site/site.json
+./tests/__init__.py
+./tests/test_site.py
+./tools/pull.py
+
+[tool bash]
+$ cat gristmill/site.py
+"""Finding the files of a site and turning pages into HTML."""
+import json
+import os
+import re
+
+from .markup import to_html
+
+TAG = re.compile(r"\{\{\s*(include\s+)?([\w./-]+)\s*\}\}")
+
+
+class BuildError(Exception):
+    pass
+
+
+def read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
+def split_header(text):
+    """'key: value' lines up to a line of dashes, then the page."""
+    head, sep, body = text.partition("\n---\n")
+    if not sep:
+        return {}, text
+    values = {}
+    for line in head.splitlines():
+        key, colon, value = line.partition(":")
+        if colon:
+            values[key.strip()] = value.strip()
+    return values, body
+
+
+def pages(src):
+    """Names of all pages, without .md, such as 'guides/setup'."""
+    top = os.path.join(src, "content")
+    found = []
+    for at, dirs, names in os.walk(top):
+        dirs.sort()
+        for n in names:
+            if n.endswith(".md"):
+                found.append(os.path.relpath(os.path.join(at, n), top)[:-3].replace(os.sep, "/"))
+    return sorted(found)
+
+
+def load_site(src):
+    path = os.path.join(src, "site.json")
+    return json.loads(read(path)) if os.path.exists(path) else {}
+
+
+def find_partial(src, name):
+    """Text of an include. A page can be included as well, then without its header."""
+    path = os.path.join(src, "partials", name + ".html")
+    if os.path.exists(path):
+        return read(path)
+    path = os.path.join(src, "content", name + ".md")
+    if os.path.exists(path):
+        return to_html(split_header(read(path))[1])
+    raise BuildError(f"nothing to include for {name}")
+
+
+def fill(text, values, include):
+    def one(m):
+        if m[1]:
+            return include(m[2])
+        if m[2] not in values:
+            raise BuildError(f"no value for {m[2]}")
+        return str(values[m[2]])
+
+    return TAG.sub(one, text)
+
+
+def render_page(src, name, site):
+    """The finished HTML of one page."""
+    header, body = split_header(read(os.path.join(src, "content", name + ".md")))
+    values = {f"site.{k}": v for k, v in site.items()} | {"title": name} | header
+    return fill(to_html(body), values, lambda n: find_partial(src, n)) + "\n"
+
+
+def build(src, out):
+    site = load_site(src)
+    done = []
+    for name in pages(src):
+        target = os.path.join(out, name + ".html")
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        with open(target, "w", encoding="utf-8") as f:
+            f.write(render_page(src, name, site))
+        done.append(name + ".html")
+    return done
+
+[tool bash]
+$ cat gristmill/markup.py gristmill/__main__.py
+"""The part of Markdown that we use: headings, lists, paragraphs, code
+blocks, and inside a line bold, emphasis, code and links."""
+import html
+import re
+
+INLINE = [
+    (re.compile(r"`([^`]+)`"), r"<code>\1</code>"),
+    (re.compile(r"\*\*(.+?)\*\*"), r"<strong>\1</strong>"),
+    (re.compile(r"\*(.+?)\*"), r"<em>\1</em>"),
+    (re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)"), r'<a href="\2">\1</a>'),
+]
+
+
+def inline(text):
+    text = html.escape(text, quote=False)
+    for pattern, to in INLINE:
+        text = pattern.sub(to, text)
+    return text
+
+
+def to_html(text):
+    out, para, items, code = [], [], [], None
+
+    def flush():
+        if para:
+            out.append("<p>" + inline(" ".join(para)) + "</p>")
+            para.clear()
+        if items:
+            out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ul>")
+            items.clear()
+
+    for line in text.splitlines():
+        if code is not None:
+            if line.startswith("```"):
+                out.append("<pre>" + html.escape("\n".join(code), quote=False) + "</pre>")
+                code = None
+            else:
+                code.append(line)
+        elif line.startswith("```"):
+            flush()
+            code = []
+        elif m := re.match(r"(#{1,4}) (.+)", line):
+            flush()
+            n = len(m[1])
+            out.append(f"<h{n}>{inline(m[2])}</h{n}>")
+        elif line.startswith("- "):
+            if para:
+                flush()
+            items.append(line[2:])
+        elif line.lstrip().startswith("<") or "{{include" in line:
+            flush()
+            out.append(line)
+        elif not line.strip():
+            flush()
+        else:
+            para.append(line.strip())
+    flush()
+    return "\n".join(out)
+import argparse
+import sys
+
+from .site import BuildError, build
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="gristmill")
+    sub = p.add_subparsers(dest="command", required=True)
+    b = sub.add_parser("build")
+    b.add_argument("src")
+    b.add_argument("out")
+    args = p.parse_args(argv)
+    try:
+        pages = build(args.src, args.out)
+    except BuildError as e:
+        print(f"gristmill: {e}", file=sys.stderr)
+        return 1
+    print(f"{len(pages)} pages")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+[tool bash]
+$ cat tests/test_site.py tools/pull.py; head -50 site/content/*.md site/content/guides/*.md site/partials/* site/site.json
+import os
+import tempfile
+import unittest
+
+from gristmill import BuildError, build
+
+
+class SiteTest(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.src, self.out = os.path.join(d.name, "site"), os.path.join(d.name, "out")
+        self.put("site.json", '{"name": "Harbour"}')
+
+    def put(self, name, text):
+        path = os.path.join(self.src, name)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as f:
+            f.write(text)
+
+    def page(self, name):
+        with open(os.path.join(self.out, name)) as f:
+            return f.read()
+
+    def test_values_and_include(self):
+        self.put("partials/nav.html", "<nav>home</nav>")
+        self.put("content/a.md", "title: Hi\n---\n{{include nav}}\n# {{title}} at {{site.name}}\n")
+        self.assertEqual(build(self.src, self.out), ["a.html"])
+        self.assertEqual(self.page("a.html"), "<nav>home</nav>\n<h1>Hi at Harbour</h1>\n")
+
+    def test_missing_value(self):
+        self.put("content/a.md", "{{colour}}\n")
+        with self.assertRaises(BuildError):
+            build(self.src, self.out)
+
+    def test_page_in_page(self):
+        self.put("content/b/c.md", "title: C\n---\nsome *text*\n")
+        self.put("content/a.md", "{{include b/c}}\n")
+        self.assertEqual(build(self.src, self.out), ["a.html", "b/c.html"])
+        self.assertEqual(self.page("a.html"), "<p>some <em>text</em></p>\n")
+
+
+if __name__ == "__main__":
+    unittest.main()
+"""python3 tools/pull.py FROM TO
+
+Copies a checked out site to the web host's working folder. All files get the
+same date, so that two hosts with the same version have identical folders."""
+import os
+import shutil
+import sys
+
+STAMP = 1_700_000_000
+
+
+def pull(src, dst):
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(src, dst)
+    for at, dirs, names in os.walk(dst):
+        for n in names:
+            os.utime(os.path.join(at, n), (STAMP, STAMP))
+
+
+if __name__ == "__main__":
+    pull(*sys.argv[1:3])
+==> site/content/index.md <==
+title: Welcome
+---
+{{include nav}}
+# {{title}}
+
+Tools for *small* harbours. See the [setup guide](/guides/setup.html).
+
+{{include footer}}
+
+==> site/content/prices.md <==
+title: Prices
+layout: wide
+---
+# {{title}}
+
+All prices without tax.
+
+==> site/content/guides/safety.md <==
+title: Safety
+---
+## Before you start
+
+Keep the lid closed. `E4` means the lid is open.
+
+==> site/content/guides/setup.md <==
+title: Setting up
+---
+{{include nav}}
+# {{title}}
+
+- Unpack the box
+- Connect **power** first
+
+{{include guides/safety}}
+{{include footer}}
+
+==> site/partials/footer.html <==
+<footer>Write to {{site.mail}}</footer>
+
+==> site/partials/nav.html <==
+<nav><a href="/index.html">{{site.name}}</a> <a href="/guides/setup.html">Guides</a></nav>
+
+==> site/site.json <==
+{"name": "Harbour Tools", "mail": "post@example.org"}
+
+[tool bash]
+$ python3 -m unittest 2>&1; python3 -m gristmill build site /tmp/gm-out && ls -R /tmp/gm-out && cat /tmp/gm-out/index.html
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.01s
+
+OK
+4 pages
+/tmp/gm-out:
+guides
+index.html
+prices.html
+
+/tmp/gm-out/guides:
+safety.html
+setup.html
+<nav><a href="/index.html">{{site.name}}</a> <a href="/guides/setup.html">Guides</a></nav>
+
+<h1>Welcome</h1>
+<p>Tools for <em>small</em> harbours. See the <a href="/guides/setup.html">setup guide</a>.</p>
+<footer>Write to {{site.mail}}</footer>
+
+[assistant]
+Works, but `{{site.name}}` inside the nav partial comes out unfilled, partials are pasted in as they are. That is the nested include item.
+I'll make `include` fill the partial with the same values and keep a stack of names to catch loops.
+
+[tool edit_file] gristmill/site.py
+@@ -74,5 +74,21 @@
+     header, body = split_header(read(os.path.join(src, "content", name + ".md")))
+     values = {f"site.{k}": v for k, v in site.items()} | {"title": name} | header
+-    return fill(to_html(body), values, lambda n: find_partial(src, n)) + "\n"
++    stack = [name]
++
++    def include(n):
++        if n in stack:
++            raise BuildError("includes go in a circle: " + " > ".join(stack + [n]))
++        stack.append(n)
++        try:
++            return fill(find_partial(src, n), values, include)
++        finally:
++            stack.pop()
++
++    text = fill(to_html(body), values, include)
++    layout = header.get("layout") or default_layout(src)
++    if layout:
++        values["body"] = text
++        text = include("layout-" + layout)
++    return text.rstrip("\n") + "\n"
+ 
+ 
+
+[tool edit_file] gristmill/site.py
+@@ -59,4 +59,8 @@
+ 
+ 
++def default_layout(src):
++    return "default" if os.path.exists(os.path.join(src, "partials", "layout-default.html")) else None
++
++
+ def fill(text, values, include):
+     def one(m):
+
+[tool edit_file] tests/test_site.py
+@@ -34,4 +34,21 @@
+             build(self.src, self.out)
+ 
++    def test_layouts(self):
++        self.put("partials/layout-default.html", "<main>{{body}}</main>\n")
++        self.put("partials/layout-wide.html", "<div>{{include nav}}{{body}}</div>\n")
++        self.put("partials/nav.html", "<nav>{{title}}</nav>")
++        self.put("content/a.md", "text\n")
++        self.put("content/b.md", "title: B\nlayout: wide\n---\ntext\n")
++        build(self.src, self.out)
++        self.assertEqual(self.page("a.html"), "<main><p>text</p></main>\n")
++        self.assertEqual(self.page("b.html"), "<div><nav>B</nav><p>text</p></div>\n")
++
++    def test_circle(self):
++        self.put("partials/x.html", "{{include y}}")
++        self.put("partials/y.html", "{{include x}}")
++        self.put("content/a.md", "{{include x}}\n")
++        with self.assertRaisesRegex(BuildError, "a > x > y > x"):
++            build(self.src, self.out)
++
+     def test_page_in_page(self):
+         self.put("content/b/c.md", "title: C\n---\nsome *text*\n")
+
+[tool bash]
+$ python3 -m unittest 2>&1
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.01s
+
+OK
+
+[tool bash]
+$ python3 -m gristmill build site /tmp/gm-out
+gristmill: nothing to include for layout-wide
+(exit 1)
+
+[assistant]
+`prices.md` asks for `layout: wide` and the site has no such partial, so the real site doesn't build any more. That's right according to the plan, the site just lacks the file. I'll add a minimal one.
+
+[tool write_file] site/partials/layout-wide.html
+<div class="wide">
+{{include nav}}
+{{body}}
+{{include footer}}
+</div>
+
+[tool bash]
+$ python3 -m gristmill build site /tmp/gm-out && cat /tmp/gm-out/prices.html /tmp/gm-out/guides/setup.html
+4 pages
+<div class="wide">
+<nav><a href="/index.html">Harbour Tools</a> <a href="/guides/setup.html">Guides</a></nav>
+
+<h1>Prices</h1>
+<p>All prices without tax.</p>
+<footer>Write to post@example.org</footer>
+
+</div>
+<nav><a href="/index.html">Harbour Tools</a> <a href="/guides/setup.html">Guides</a></nav>
+
+<h1>Setting up</h1>
+<ul><li>Unpack the box</li><li>Connect <strong>power</strong> first</li></ul>
+<h2>Before you start</h2>
+<p>Keep the lid closed. <code>E4</code> means the lid is open.</p>
+<footer>Write to post@example.org</footer>
+
+[assistant]
+Good. Ticking off stage 1, then the look ahead.
+
+[tool edit_file] TODO.md
+@@ -2,5 +2,5 @@
+ 
+ ## Stage 1
+-- [ ] Layouts: a page with `layout: wide` in its header is rendered into
++- [x] Layouts: a page with `layout: wide` in its header is rendered into
+       `partials/layout-wide.html`, where `{{body}}` is the page. Without a
+       `layout` line use `layout-default`, if there is one.
+
+[tool edit_file] TODO.md
+@@ -5,5 +5,5 @@
+       `partials/layout-wide.html`, where `{{body}}` is the page. Without a
+       `layout` line use `layout-default`, if there is one.
+-- [ ] An include inside a partial works too. A loop of includes raises
++- [x] An include inside a partial works too. A loop of includes raises
+       `BuildError` and names the files.
+ 
+
+[tool bash]
+$ cat -n gristmill/site.py | sed -n "45,140p"
+    45	def load_site(src):
+    46	    path = os.path.join(src, "site.json")
+    47	    return json.loads(read(path)) if os.path.exists(path) else {}
+    48	
+    49	
+    50	def find_partial(src, name):
+    51	    """Text of an include. A page can be included as well, then without its header."""
+    52	    path = os.path.join(src, "partials", name + ".html")
+    53	    if os.path.exists(path):
+    54	        return read(path)
+    55	    path = os.path.join(src, "content", name + ".md")
+    56	    if os.path.exists(path):
+    57	        return to_html(split_header(read(path))[1])
+    58	    raise BuildError(f"nothing to include for {name}")
+    59	
+    60	
+    61	def default_layout(src):
+    62	    return "default" if os.path.exists(os.path.join(src, "partials", "layout-default.html")) else None
+    63	
+    64	
+    65	def fill(text, values, include):
+    66	    def one(m):
+    67	        if m[1]:
+    68	            return include(m[2])
+    69	        if m[2] not in values:
+    70	            raise BuildError(f"no value for {m[2]}")
+    71	        return str(values[m[2]])
+    72	
+    73	    return TAG.sub(one, text)
+    74	
+    75	
+    76	def render_page(src, name, site):
+    77	    """The finished HTML of one page."""
+    78	    header, body = split_header(read(os.path.join(src, "content", name + ".md")))
+    79	    values = {f"site.{k}": v for k, v in site.items()} | {"title": name} | header
+    80	    stack = [name]
+    81	
+    82	    def include(n):
+    83	        if n in stack:
+    84	            raise BuildError("includes go in a circle: " + " > ".join(stack + [n]))
+    85	        stack.append(n)
+    86	        try:
+    87	            return fill(find_partial(src, n), values, include)
+    88	        finally:
+    89	            stack.pop()
+    90	
+    91	    text = fill(to_html(body), values, include)
+    92	    layout = header.get("layout") or default_layout(src)
+    93	    if layout:
+    94	        values["body"] = text
+    95	        text = include("layout-" + layout)
+    96	    return text.rstrip("\n") + "\n"
+    97	
+    98	
+    99	def build(src, out):
+   100	    site = load_site(src)
+   101	    done = []
+   102	    for name in pages(src):
+   103	        target = os.path.join(out, name + ".html")
+   104	        os.makedirs(os.path.dirname(target), exist_ok=True)
+   105	        with open(target, "w", encoding="utf-8") as f:
+   106	            f.write(render_page(src, name, site))
+   107	        done.append(name + ".html")
+   108	    return done
+
+[assistant]
+Checking a few corner cases of the Markdown part while I'm here, because layouts now put whole pages through `fill` a second time.
+
+[tool bash]
+$ python3 - <<'P'
+from gristmill.markup import to_html
+for t in ('# One\ntext\nmore', '- a\n- b\n\ntext', '```\nif a < b: {{x}}\n```', 'a & b < c', '**bold *both* bold**', '`a*b*c`', '[x](/y) and [z](mailto:a@b)', '#### Four\n##### Five', '<div>\nraw\n</div>', '- a\ntext right after', '1. one\n2. two'):
+    print(repr(t), '->', repr(to_html(t)))
+P
+'# One\ntext\nmore' -> '<h1>One</h1>\n<p>text more</p>'
+'- a\n- b\n\ntext' -> '<ul><li>a</li><li>b</li></ul>\n<p>text</p>'
+'```\nif a < b: {{x}}\n```' -> '<pre>if a &lt; b: {{x}}</pre>'
+'a & b < c' -> '<p>a &amp; b &lt; c</p>'
+'**bold *both* bold**' -> '<p><strong>bold <em>both</em> bold</strong></p>'
+'`a*b*c`' -> '<p><code>a<em>b</em>c</code></p>'
+'[x](/y) and [z](mailto:a@b)' -> '<p><a href="/y">x</a> and <a href="mailto:a@b">z</a></p>'
+'#### Four\n##### Five' -> '<h4>Four</h4>\n<p>##### Five</p>'
+'<div>\nraw\n</div>' -> '<div>\n<p>raw</p>\n</div>'
+'- a\ntext right after' -> '<p>text right after</p>\n<ul><li>a</li></ul>'
+'1. one\n2. two' -> '<p>1. one 2. two</p>'
+
+[assistant]
+Two things I notice: `{{x}}` inside a code block is still treated as a value, so a page that explains our own templates can't be written, and code with stars gets emphasis inside it. Both were like that before
+and aren't in the plan. Do you want them fixed?
+
+[user]
+No, nobody writes that on our site. Leave markup.py alone please, I know its quirks.
+
+[assistant]
+Fine, untouched.
+
+[tool bash]
+$ python3 -m unittest -v 2>&1; python3 -m gristmill build site/content /tmp/gm-none; ls /tmp/gm-none; python3 -m gristmill build; rm -rf /tmp/gm-none
+test_circle (tests.test_site.SiteTest.test_circle) ... ok
+test_layouts (tests.test_site.SiteTest.test_layouts) ... ok
+test_missing_value (tests.test_site.SiteTest.test_missing_value) ... ok
+test_page_in_page (tests.test_site.SiteTest.test_page_in_page) ... ok
+test_values_and_include (tests.test_site.SiteTest.test_values_and_include) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.01s
+
+OK
+0 pages
+ls: cannot access '/tmp/gm-none': No such file or directory
+usage: gristmill build [-h] src out
+gristmill build: error: the following arguments are required: src, out
+
+[assistant]
+The wrong folder gives "0 pages" and no error. Not nice, but not mine to change now.
+
+[tool bash]
+$ cat site/partials/*.html | wc -c; grep -rn "mtime\|hash" gristmill tools; wc -l gristmill/*.py
+201
+   3 gristmill/__init__.py
+  24 gristmill/__main__.py
+  58 gristmill/markup.py
+ 108 gristmill/site.py
+ 193 total
+
+[assistant]
+For stage 2 the usual thing is make's rule: render a page when a source is newer than its output. I'll put that in a scratch
+script and run it the way the web host does it, with `tools/pull.py` between two versions.
+
+[tool bash]
+$ mkdir -p /tmp/gm && cat > /tmp/gm/mt.py <<'P'
+import os, sys
+sys.path.insert(0, '.'); sys.path.insert(0, 'tools')
+from gristmill.site import *
+from pull import pull
+def newest(src): return max(os.stat(os.path.join(a, n)).st_mtime for a, _, ns in os.walk(src) for n in ns)
+def inc(src, out):
+    done = []
+    for name in pages(src):
+        t = os.path.join(out, name + '.html')
+        if os.path.exists(t) and os.stat(t).st_mtime >= newest(src): continue
+        os.makedirs(os.path.dirname(t), exist_ok=True); open(t, 'w').write(render_page(src, name, load_site(src))); done.append(name)
+    return done
+import shutil; shutil.rmtree('/tmp/gm/v', True); shutil.copytree('site', '/tmp/gm/v')
+pull('/tmp/gm/v', '/tmp/gm/host'); print('first ', inc('/tmp/gm/host', '/tmp/gm/out'))
+p = '/tmp/gm/v/content/prices.md'; s = open(p).read(); open(p, 'w').write(s.replace('without tax', 'with tax'))
+pull('/tmp/gm/v', '/tmp/gm/host'); print('second', inc('/tmp/gm/host', '/tmp/gm/out'))
+print(open('/tmp/gm/out/prices.html').read())
+P
+python3 -W ignore /tmp/gm/mt.py
+first  ['guides/safety', 'guides/setup', 'index', 'prices']
+second []
+<div class="wide">
+<nav><a href="/index.html">Harbour Tools</a> <a href="/guides/setup.html">Guides</a></nav>
+
+<h1>Prices</h1>
+<p>All prices without tax.</p>
+<footer>Write to post@example.org</footer>
+
+</div>
+
+[assistant]
+There it is. The new page says "with tax", but the second build renders nothing and the site keeps "without tax". The pull script
+gives every file the same old date, so file dates say nothing on the host. Adding the size to the check would only hide it: a typo
+fix often keeps the length. So: hashes of the content, no dates.
+
+[assistant]
+Next question is what a page depends on. Let me list what a render really reads, instead of guessing.
+
+[tool bash]
+$ python3 - <<'P'
+import sys; sys.path.insert(0, '.')
+from gristmill import site
+seen = []; old = site.read
+site.read = lambda p: (seen.append('read   ' + p), old(p))[1]
+import os
+real = os.path.exists
+os.path.exists = lambda p: (seen.append(('exists ' if real(p) else 'ABSENT ') + p), real(p))[1]
+site.render_page('site', 'guides/setup', site.load_site('site')); os.path.exists = real
+print('\n'.join(seen))
+P
+exists site/site.json
+read   site/site.json
+read   site/content/guides/setup.md
+exists site/partials/nav.html
+read   site/partials/nav.html
+ABSENT site/partials/guides/safety.html
+exists site/content/guides/safety.md
+read   site/content/guides/safety.md
+exists site/partials/footer.html
+read   site/partials/footer.html
+ABSENT site/partials/layout-default.html
+
+[assistant]
+Useful. `guides/safety` is included although it is a page: `find_partial` looks for `partials/guides/safety.html` first and falls back to
+`content/guides/safety.md`. So a page depends on other pages, on `site.json`, and also on files that are NOT there: if somebody adds
+`partials/guides/safety.html` or a `layout-default.html` tomorrow, pages change although none of the files they read did. The record per
+page has to hold the absent names too.
+
+[user]
+sounds right. one more from experience: we update gristmill itself with git pull on the host, and last year after an update half the
+pages had the old look and half the new one until somebody touched every file. so if gristmill's own code changes, everything
+has to be rendered again, on its own, nobody will think of --full.
+
+[assistant]
+Noted, I'll put a hash of the package's own source files into the record, not a version number that someone has to remember to raise.
+
+[assistant]
+Then where the record lives. Not in out, that's published. And not in the site folder either: `tools/pull.py` deletes and copies that folder
+each time, a record in there would be gone after every pull. Next to out is the simplest, `<out>.gristmill.json` beside the folder.
+
+[tool bash]
+$ rm -rf /tmp/gm /tmp/gm-out; git status 2>&1 | head -1; python3 -m unittest 2>&1 | tail -3; ls
+fatal: not a git repository (or any of the parent directories): .git
+Ran 5 tests in 0.01s
+
+OK
+README.md
+TODO.md
+gristmill
+site
+tests
+tools
+
+[assistant]
+Experiments are deleted, the code has only stage 1. Stage 2 can start with the record of what each page used.
