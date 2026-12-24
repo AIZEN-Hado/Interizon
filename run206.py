@@ -2,6 +2,7 @@
 
 run206.py SITE PACKAGE OUT.json.gz collect LIMIT      record memories from their own docstrings, with line traces
 run206.py SITE PACKAGE OUT.json.gz replay MEMORIES    run the same code again
+run206.py SITE PACKAGE OUT.json.gz retrace MEMORIES   the same, with line traces (used from 207 on)
 Each memory runs in its own forked process, directory and time limit.
 """
 import sys
@@ -148,7 +149,7 @@ if __name__=='__main__':
     result=[]
     begin=time.time()
     for m in memories:
-        r=isolated(m,mode=='collect')
+        r=isolated(m,mode!='replay')
         result.append(dict({k:m[k] for k in (m if mode=='collect' else ('id',))},**r))
         if time.time()-begin>1500: break
     with gzip.open(out,'wt') as f: json.dump(result,f)
