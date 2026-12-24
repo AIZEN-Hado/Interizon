@@ -108,3 +108,22 @@ the hidden tests: check its commands, or keep the repository out of reach.
 - characters/4 is an estimate, not a tokenizer.
 - Handover notes and session summaries are common practice; the idea is not
   ours.
+
+## 211. Frozen before any agent was run
+24 fresh agents: six tasks, four conditions, one run each, model alias
+"sonnet" for all. Prompts are those printed by run211.py, plus the same
+closing lines for all (which Python to use, stay in the folder, no other
+agents). "Memory" is c. Lost knowledge = the hidden tests in the
+categories constraint, known failure and decision or fact; 37 per
+condition. A task counts once; intervals resample the six tasks. Commands
+are searched afterwards for reads outside the job folder; a run that
+opened the hidden tests is void and is repeated once.
+1. Without notes (a) agents pass at most .60 of the lost knowledge tests.
+2. Main: with memory (c) at least .30 more than without, lower limit
+   above 0.
+3. Memory and the plain summary (b) differ by less than .10. If so, on
+   short jobs our memory has no advantage over a good summary.
+4. Memory is within .10 of the whole log (d).
+5. Function tests differ by less than .10 between all conditions.
+If 2 fails, the handover does not carry what is needed. If 3 holds, the
+barrier is crossed on short jobs, but not because of anything we invented.
