@@ -80,3 +80,10 @@ model209.json, trained on the thirteen design projects.
 6. At 10% the longest function is within .03 of fading edits.
 7. When room is counted in lines, 10%: the simple per-line rule meets .14
    to .24 and learned leads it by less than .02.
+
+### Amendment before any outcome was opened
+Mining printed the number of commits per sealed project. httpx has 782,
+too few for the side measure "needed within 1000 commits"; a project with
+no needs to count was scored as zero (it already happened to click in
+design). Such projects are now left out of that side measure. The model,
+rules, predictions and main measures did not change.

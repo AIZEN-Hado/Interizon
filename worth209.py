@@ -238,7 +238,7 @@ def score(folder,p,model):
     return out
 
 def report(counts,by):
-    part=lambda k:{p:v[k] for p,v in by.items()}
+    part=lambda k:{p:v[k] for p,v in by.items() if any(v[k][BEST if k!='lines' else 'learned']['all'])}   # too short a history has no needs to count
     return dict(counts=counts,by_project=by,items=summary(part('items'),PAIRS),lines=summary(part('lines'),LINE_PAIRS),
                 **{k:summary(part(k),PAIRS[:1]+[(BEST,'fading edits'),(BEST,'most recent')]) for k in VARIANTS})
 
