@@ -17,7 +17,7 @@ next step. A replaced decision stays as history and is not shown as current.
 | User rules | Always whole, before anything else. If they do not all fit, the brief starts with a warning and shows nothing of lower rank. |
 | Order | next step, questions, decisions, failures, facts, finished steps. The newest three of each kind go before the fourth of any. Titles for as many as fit first, then more text. |
 | Validity | A record can name files; their hashes are kept. If one changed, the record moves to "recheck first". A step is "done" only if its command ran, passed, and its files are unchanged. `recheck` runs the commands again. |
-| Crash | One record is one transaction. Tested for every prefix of operations, every kind of cut in the write-ahead log, and killed processes. |
+| Crash | One record is one transaction. Tested after every prefix of operations, with the write-ahead log cut before, inside and after every frame, and with killed processes. |
 | Safety | All text passes gate.py: secrets are blanked, planted instructions are stopped and counted. Outside text can never become a rule or a decision, and no text can imitate a heading. |
 
 Unlike the gate's worth check, a goal, step or next step is never dropped as
