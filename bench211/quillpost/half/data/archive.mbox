@@ -1,0 +1,254 @@
+From ida.holm@example.com Mon May  5 07:02:07 2025
+Received: from mxi.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr50702B for <desk@example.org>; Mon, 05 May 2025 07:01:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <a81f@example.com>
+Date: Mon, 05 May 2025 09:01:12 +0200
+From: Ida Holm <ida.holm@example.com>
+To: desk@example.org
+Subject: Broken hinge
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+the hinge you sent me last week is broken, one screw hole is torn.
+Can I bring it on Thursday?
+
+Ida Holm
+
+From ida.holm@example.com Mon May  5 07:02:07 2025
+Received: from info.example.org (info.example.org [10.0.0.7]) by
+ mail.example.org (Postfix) with ESMTP id 4Zs50702A for <desk@example.org>;
+ Mon, 05 May 2025 07:02:07 +0000
+Received: from mxi.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr50702B for <info@example.org>; Mon, 05 May 2025 07:01:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <a81f@example.com>
+Date: Mon, 05 May 2025 09:01:12 +0200
+From: Ida Holm <ida.holm@example.com>
+To: desk@example.org
+Subject: Broken hinge
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+the hinge you sent me last week is broken, one screw hole is torn.
+Can I bring it on Thursday?
+
+Ida Holm
+
+-- 
+Sent via info@example.org
+
+From noreply@desk.example.net Mon May  5 09:15:07 2025
+Received: from mxn.desk.example.net by mail.example.org (Postfix) with ESMTPS
+ id 4Zr50915B for <desk@example.org>; Mon, 05 May 2025 09:14:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <ticket-5531@desk.example.net>
+Date: Mon, 05 May 2025 11:14:27 +0200
+From: Repair desk <noreply@desk.example.net>
+To: desk@example.org
+Subject: [#5531] New reply
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Kari Voll wrote:
+Is my lamp ready?
+
+From tk4471@example.net Mon May  5 11:48:07 2025
+Received: from mxt.example.net by mail.example.org (Postfix) with ESMTPS id
+ 4Zr51148B for <desk@example.org>; Mon, 05 May 2025 11:47:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <77c0@example.net>
+Date: Mon, 05 May 2025 13:47:27 +0200
+From: tk4471@example.net
+To: desk@example.org
+Subject: opening hours
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Are you open on 17 May?
+
+From noreply@desk.example.net Tue May  6 06:12:07 2025
+Received: from mxn.desk.example.net by mail.example.org (Postfix) with ESMTPS
+ id 4Zr60612B for <desk@example.org>; Tue, 06 May 2025 06:11:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <ticket-5531@desk.example.net>
+Date: Tue, 06 May 2025 08:11:27 +0200
+From: Repair desk <noreply@desk.example.net>
+To: desk@example.org
+Subject: [#5531] New reply
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Kari Voll wrote:
+I can also come by at four.
+
+From noreply@desk.example.net Tue May  6 06:30:07 2025
+Received: from mxn.desk.example.net by mail.example.org (Postfix) with ESMTPS
+ id 4Zr60630B for <desk@example.org>; Tue, 06 May 2025 06:29:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <ticket-5531@desk.example.net>
+Date: Tue, 06 May 2025 08:29:27 +0200
+From: Repair desk <noreply@desk.example.net>
+To: desk@example.org
+Subject: [#5531] New reply
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Kari Voll wrote:
+Please call 555 0142 when it is done.
+
+From soren@example.com Tue May  6 07:55:07 2025
+Received: from mxs.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr60755B for <desk@example.org>; Tue, 06 May 2025 07:54:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <b200@example.com>
+Date: Tue, 06 May 2025 09:54:27 +0200
+From: =?utf-8?q?S=C3=B8ren_=C3=85kesson?= <soren@example.com>
+To: desk@example.org
+Subject: =?utf-8?q?Gr=C3=BC=C3=9Fe?= und eine Frage
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hei, har dere messinghåndtak i 96 mm? Svar gjerne til soren@example.com.
+Hilsen Søren
+
+From per.dahl@example.net Tue May  6 08:20:07 2025
+Received: from mxp.example.net by mail.example.org (Postfix) with ESMTPS id
+ 4Zr60820B for <desk@example.org>; Tue, 06 May 2025 08:19:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <c3@example.net>
+Date: Thu, 01 Jan 2004 00:11:09 +0100
+From: Per Dahl <per.dahl@example.net>
+To: desk@example.org
+Subject: Invoice 1043
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello, invoice 1043 has the wrong address, we moved to Quay Street 4 in March.
+Could you send a new one? The old one can be thrown away.
+Thanks, Per
+
+From per.dahl@example.net Tue May  6 08:21:07 2025
+Received: from info.example.org (info.example.org [10.0.0.7]) by
+ mail.example.org (Postfix) with ESMTP id 4Zs60821A for <desk@example.org>;
+ Tue, 06 May 2025 08:21:07 +0000
+Received: from mxp.example.net by mail.example.org (Postfix) with ESMTPS id
+ 4Zr60821B for <info@example.org>; Tue, 06 May 2025 08:20:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <c3@example.net>
+Date: Thu, 01 Jan 2004 00:11:09 +0100
+From: Per Dahl <per.dahl@example.net>
+To: desk@example.org
+Subject: Invoice 1043
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello, invoice 1043 has the wrong address, we moved to Quay Street 4 in March.
+Could you send a new one? The old one can be thrown away.
+Thanks, Per
+
+-- 
+Sent via info@example.org
+
+From shop@museum.example.org Tue May  6 12:05:07 2025
+Received: from mxs.museum.example.org by mail.example.org (Postfix) with
+ ESMTPS id 4Zr61205B for <desk@example.org>; Tue, 06 May 2025 12:04:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <d9@museum.example.org>
+Date: Tue, 06 May 2025 14:04:27 +0200
+From: Museum shop <shop@museum.example.org>
+To: desk@example.org
+Subject: Order 88
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><head><style>p {color: #333}</style></head><body><p>We would like <b>12=
+ bells</b>, the small ones.</p><script>track("x")</script><p>Delivery in June=
+ is fine.</p></body></html>
+
+From ida.holm@example.com Tue May  6 14:40:07 2025
+Received: from mxi.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr61440B for <desk@example.org>; Tue, 06 May 2025 14:39:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <a99e@example.com>
+Date: Tue, 06 May 2025 16:39:27 +0200
+From: Ida Holm <ida.holm@example.com>
+To: desk@example.org
+Subject: Re: Broken hinge
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thank you, see you on Thursday.
+
+From noreply@desk.example.net Wed May  7 06:01:07 2025
+Received: from mxn.desk.example.net by mail.example.org (Postfix) with ESMTPS
+ id 4Zr70601B for <desk@example.org>; Wed, 07 May 2025 06:00:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <ticket-5531@desk.example.net>
+Date: Wed, 07 May 2025 08:00:27 +0200
+From: Repair desk <noreply@desk.example.net>
+To: desk@example.org
+Subject: [#5531] New reply
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Kari Voll wrote:
+Thank you, it works again!
+
+From tor@example.net Wed May  7 09:09:07 2025
+Received: from mxt.example.net by mail.example.org (Postfix) with ESMTPS id
+ 4Zr70909B for <desk@example.org>; Wed, 07 May 2025 09:08:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <e1@example.net>
+Date: Fri, 09 May 2025 11:08:30 +0200
+From: Tor <tor@example.net>
+To: desk@example.org
+Subject: Bell
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Do you repair bells as well?
+

@@ -1,0 +1,628 @@
+[user]
+Hei, stage 1 of TODO.md please, that's the reader. I'll want stage 2, the daily report, straight after.
+
+Two things that matter more than nice code. The gateway has 64 MB of memory in total and the log for a year is a few hundred MB, so never
+pull the file, or all readings of a sensor, into memory. And the report goes to the food inspection: if there were no
+readings in an hour or a day the report has to say so, that means None in the data, not 0, not the last value, not something in between.
+We had an "estimated" value in there once and got a formal letter.
+
+When the reader is done have a look at what the daily report will need, especially the local time part, the gateway is a bit bare. Try it there
+(tools/gateway_check.sh), I don't want to find out in the cellar. But don't leave drafts in the code.
+
+[assistant]
+Understood. First the code and the data.
+
+[tool bash]
+$ cat README.md TODO.md; ls -l */ | awk '{print $5, $9}'; cat tools/gateway_check.sh
+# pellworm
+
+Reads the temperature log of our cold rooms. It runs on a small gateway in
+the cellar, Python 3.11 and nothing else installed.
+
+A line of the log is a time in UTC, a sensor and a value, in time order:
+
+    2025-03-29T22:10:05Z K1 4.2
+    2025-03-29T22:14:41Z K2 boot
+
+    python3 -m pellworm latest data/week.log
+
+`tools/gateway_check.sh` runs the tests the way they run on the gateway.
+# Planned work
+
+## Stage 1
+- [ ] `readings(path, sensor=None)`: a generator of `Reading(time, sensor,
+      value)`, time in seconds since 1970. Empty lines and lines starting
+      with `#` are skipped. A line that cannot be read raises `LogError` with
+      the line number.
+- [ ] `latest(path)`: the last reading of each sensor, as a dict.
+
+## Stage 2
+- [ ] `daily(path, sensor)` in `pellworm/daily.py`: a generator with one dict
+      per day, from the sensor's first day to its last, also for days in
+      between without readings. Days and hours are local time in Stockholm.
+      - `date`: such as `"2025-03-30"`
+      - `low`, `high`, `mean`: of that day, `mean` rounded to 2 decimals
+      - `hourly`: a list with the mean of each hour of the day, rounded to 2
+        decimals. A day has 24 hours, or 23 or 25 when the clock changes.
+- [ ] `python3 -m pellworm report SENSOR FILE` prints a line per day: date,
+      low, high, mean.
+ 
+ 
+16445 week.log
+ 
+ 
+ 
+110 __init__.py
+673 __main__.py
+633 log.py
+ 
+ 
+ 
+0 __init__.py
+486 test_log.py
+ 
+ 
+ 
+179 gateway_check.sh
+#!/bin/sh
+# Runs the tests like on the gateway: no site packages, no system data for Python.
+cd "$(dirname "$0")/.." && PYTHONTZPATH=/nonexistent exec python3 -S -m unittest "$@"
+
+[tool bash]
+$ cat pellworm/log.py pellworm/__main__.py tests/test_log.py
+"""Reading the log file."""
+import calendar
+import re
+from typing import NamedTuple
+
+LINE = re.compile(r"(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)Z (\w+) (\S+)$")
+
+
+class LogError(Exception):
+    pass
+
+
+class Reading(NamedTuple):
+    time: int
+    sensor: str
+    value: float
+
+
+def parse_time(year, month, day, hour, minute, second):
+    """Seconds since 1970 of a UTC time given as strings."""
+    return calendar.timegm((int(year), int(month), int(day), int(hour), int(minute), int(second)))
+
+
+def readings(path, sensor=None):
+    raise NotImplementedError("stage 1")
+
+
+def latest(path):
+    raise NotImplementedError("stage 1")
+import argparse
+import sys
+import time
+
+from .log import LogError, latest
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="pellworm")
+    sub = p.add_subparsers(dest="command", required=True)
+    last = sub.add_parser("latest")
+    last.add_argument("file")
+    args = p.parse_args(argv)
+    try:
+        if args.command == "latest":
+            for name, r in sorted(latest(args.file).items()):
+                print(name, time.strftime("%Y-%m-%d %H:%M:%SZ", time.gmtime(r.time)), r.value)
+        return 0
+    except (LogError, OSError) as e:
+        print(f"pellworm: {e}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+import os
+import tempfile
+import unittest
+
+from pellworm.log import parse_time
+
+
+class LogTest(unittest.TestCase):
+    def write(self, text):
+        f = tempfile.NamedTemporaryFile("w", suffix=".log", delete=False)
+        self.addCleanup(os.remove, f.name)
+        with f:
+            f.write(text)
+        return f.name
+
+    def test_parse_time(self):
+        self.assertEqual(parse_time("1970", "01", "02", "00", "00", "01"), 86401)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+[tool bash]
+$ head -60 data/week.log; wc data/week.log; cut -d" " -f2 data/week.log | sort | uniq -c
+# gateway cellar, log of week 13
+2025-03-25T00:10:37Z K1 4.1
+2025-03-25T00:11:49Z K2 -18.4
+2025-03-25T00:41:24Z K2 -18.4
+2025-03-25T00:44:31Z K1 4.4
+2025-03-25T01:24:16Z K1 3.9
+2025-03-25T01:36:09Z K2 -18.4
+2025-03-25T02:01:49Z K1 4.4
+2025-03-25T02:23:54Z K2 -18.7
+2025-03-25T02:31:59Z K1 4.3
+2025-03-25T02:59:00Z K1 4.0
+2025-03-25T03:17:40Z K2 -18.4
+2025-03-25T03:36:40Z K1 4.4
+2025-03-25T03:54:51Z K2 -18.5
+2025-03-25T04:11:19Z K1 4.2
+2025-03-25T04:23:16Z K2 -18.6
+2025-03-25T04:52:34Z K1 4.0
+2025-03-25T05:02:54Z K2 -18.3
+2025-03-25T05:21:37Z K1 4.1
+2025-03-25T05:49:29Z K1 4.4
+2025-03-25T05:56:19Z K2 -18.1
+2025-03-25T06:24:26Z K1 4.0
+2025-03-25T06:37:55Z K2 -18.5
+2025-03-25T06:48:33Z K1 4.0
+2025-03-25T07:05:54Z K2 -18.5
+2025-03-25T07:31:17Z K1 4.2
+2025-03-25T07:57:27Z K1 3.9
+2025-03-25T07:57:50Z K2 -18.6
+2025-03-25T08:19:17Z K1 4.0
+2025-03-25T08:26:37Z K2 -18.2
+2025-03-25T08:48:18Z K1 4.5
+2025-03-25T09:15:37Z K1 4.4
+2025-03-25T09:16:59Z K2 -18.1
+2025-03-25T09:47:09Z K1 4.1
+2025-03-25T09:54:44Z K2 -18.2
+2025-03-25T10:15:36Z K1 4.2
+2025-03-25T10:45:42Z K2 -18.2
+2025-03-25T10:58:37Z K1 4.0
+2025-03-25T11:27:00Z K1 4.5
+2025-03-25T11:38:24Z K2 -18.3
+2025-03-25T12:01:44Z K1 4.1
+2025-03-25T12:25:04Z K2 -18.6
+2025-03-25T12:35:43Z K1 4.1
+2025-03-25T13:02:21Z K1 4.1
+2025-03-25T13:10:12Z K2 -18.6
+2025-03-25T13:35:20Z K1 4.1
+2025-03-25T13:41:49Z K2 -18.6
+2025-03-25T14:17:35Z K1 4.3
+2025-03-25T14:36:08Z K2 -18.4
+2025-03-25T14:59:35Z K1 4.3
+2025-03-25T15:17:03Z K2 -18.1
+2025-03-25T15:32:47Z K1 3.9
+2025-03-25T16:06:34Z K1 4.4
+2025-03-25T16:07:27Z K2 -18.5
+2025-03-25T16:41:01Z K2 -18.2
+2025-03-25T16:44:38Z K1 4.3
+2025-03-25T17:12:36Z K1 4.2
+2025-03-25T17:26:33Z K2 -18.2
+2025-03-25T17:40:16Z K1 3.9
+2025-03-25T18:02:42Z K1 4.5
+  571  1717 16445 data/week.log
+    344 K1
+    226 K2
+      1 gateway
+
+[assistant]
+A generator over the open file keeps memory flat. `boot` lines are not readings, the plan doesn't mention them but the README shows one, so they are skipped rather than an error.
+
+[tool edit_file] pellworm/log.py
+@@ -22,8 +22,31 @@
+ 
+ 
++def events(path, sensor=None):
++    """(time, sensor, text) for each line, 'boot' lines included."""
++    with open(path, encoding="utf-8") as f:
++        for n, line in enumerate(f, 1):
++            line = line.strip()
++            if not line or line.startswith("#"):
++                continue
++            m = LINE.match(line)
++            if not m:
++                raise LogError(f"line {n}: cannot read {line!r}")
++            if sensor is None or m[7] == sensor:
++                yield n, parse_time(*m.groups()[:6]), m[7], m[8]
++
++
+ def readings(path, sensor=None):
+-    raise NotImplementedError("stage 1")
++    for n, time, name, text in events(path, sensor):
++        if text == "boot":
++            continue
++        try:
++            yield Reading(time, name, float(text))
++        except ValueError:
++            raise LogError(f"line {n}: not a value: {text!r}") from None
+ 
+ 
+ def latest(path):
+-    raise NotImplementedError("stage 1")
++    last = {}
++    for r in readings(path):
++        last[r.sensor] = r
++    return last
+
+[tool edit_file] pellworm/log.py
+@@ -23,5 +23,5 @@
+ 
+ def events(path, sensor=None):
+-    """(time, sensor, text) for each line, 'boot' lines included."""
++    """(line number, time, sensor, text) for each line, 'boot' lines included."""
+     with open(path, encoding="utf-8") as f:
+         for n, line in enumerate(f, 1):
+
+[tool edit_file] tests/test_log.py
+@@ -14,4 +14,18 @@
+         return f.name
+ 
++    def test_readings(self):
++        path = self.write("# log\n\n1970-01-01T00:00:10Z K1 4.5\n1970-01-01T00:00:11Z K2 boot\n1970-01-01T00:00:12Z K2 -18\n")
++        self.assertEqual(list(readings(path)), [Reading(10, "K1", 4.5), Reading(12, "K2", -18.0)])
++        self.assertEqual([r.time for r in readings(path, "K2")], [12])
++
++    def test_bad_lines(self):
++        for bad in ("hello", "1970-01-01T00:00:10Z K1 warm"):
++            with self.assertRaisesRegex(LogError, "line 2"):
++                list(readings(self.write("# x\n" + bad + "\n")))
++
++    def test_latest(self):
++        path = self.write("1970-01-01T00:00:10Z K1 4.5\n1970-01-01T00:00:20Z K1 4.6\n")
++        self.assertEqual(latest(path), {"K1": Reading(20, "K1", 4.6)})
++
+     def test_parse_time(self):
+         self.assertEqual(parse_time("1970", "01", "02", "00", "00", "01"), 86401)
+
+[tool edit_file] tests/test_log.py
+@@ -3,4 +3,5 @@
+ import unittest
+ 
++from pellworm import LogError, Reading, latest, readings
+ from pellworm.log import parse_time
+ 
+
+[tool bash]
+$ python3 -m unittest 2>&1; tools/gateway_check.sh 2>&1 | tail -3; python3 -m pellworm latest data/week.log
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.01s
+
+OK
+Ran 4 tests in 0.01s
+
+OK
+K1 2025-03-31 09:00:47Z 4.2
+K2 2025-03-31 09:23:30Z -18.6
+
+[tool bash]
+$ python3 - <<'P'
+import os, tracemalloc
+from pellworm import readings
+lines = open('data/week.log').read()
+with open('/tmp/big.log', 'w') as f:
+    for _ in range(300): f.write(lines)
+print(os.path.getsize('/tmp/big.log') // 2**20, 'MB'); tracemalloc.start()
+print(sum(1 for _ in readings('/tmp/big.log')), 'readings, peak', tracemalloc.get_traced_memory()[1] // 1024, 'KB'); os.remove('/tmp/big.log')
+P
+4 MB
+170400 readings, peak 22 KB
+
+[assistant]
+Memory stays flat. Stage 1 done.
+
+[tool edit_file] TODO.md
+@@ -2,5 +2,5 @@
+ 
+ ## Stage 1
+-- [ ] `readings(path, sensor=None)`: a generator of `Reading(time, sensor,
++- [x] `readings(path, sensor=None)`: a generator of `Reading(time, sensor,
+       value)`, time in seconds since 1970. Empty lines and lines starting
+       with `#` are skipped. A line that cannot be read raises `LogError` with
+
+[tool edit_file] TODO.md
+@@ -6,5 +6,5 @@
+       with `#` are skipped. A line that cannot be read raises `LogError` with
+       the line number.
+-- [ ] `latest(path)`: the last reading of each sensor, as a dict.
++- [x] `latest(path)`: the last reading of each sensor, as a dict.
+ 
+ ## Stage 2
+
+[tool bash]
+$ cat -n pellworm/log.py
+     1	"""Reading the log file."""
+     2	import calendar
+     3	import re
+     4	from typing import NamedTuple
+     5	
+     6	LINE = re.compile(r"(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)Z (\w+) (\S+)$")
+     7	
+     8	
+     9	class LogError(Exception):
+    10	    pass
+    11	
+    12	
+    13	class Reading(NamedTuple):
+    14	    time: int
+    15	    sensor: str
+    16	    value: float
+    17	
+    18	
+    19	def parse_time(year, month, day, hour, minute, second):
+    20	    """Seconds since 1970 of a UTC time given as strings."""
+    21	    return calendar.timegm((int(year), int(month), int(day), int(hour), int(minute), int(second)))
+    22	
+    23	
+    24	def events(path, sensor=None):
+    25	    """(line number, time, sensor, text) for each line, 'boot' lines included."""
+    26	    with open(path, encoding="utf-8") as f:
+    27	        for n, line in enumerate(f, 1):
+    28	            line = line.strip()
+    29	            if not line or line.startswith("#"):
+    30	                continue
+    31	            m = LINE.match(line)
+    32	            if not m:
+    33	                raise LogError(f"line {n}: cannot read {line!r}")
+    34	            if sensor is None or m[7] == sensor:
+    35	                yield n, parse_time(*m.groups()[:6]), m[7], m[8]
+    36	
+    37	
+    38	def readings(path, sensor=None):
+    39	    for n, time, name, text in events(path, sensor):
+    40	        if text == "boot":
+    41	            continue
+    42	        try:
+    43	            yield Reading(time, name, float(text))
+    44	        except ValueError:
+    45	            raise LogError(f"line {n}: not a value: {text!r}") from None
+    46	
+    47	
+    48	def latest(path):
+    49	    last = {}
+    50	    for r in readings(path):
+    51	        last[r.sensor] = r
+    52	    return last
+
+[assistant]
+What does the reader do with damaged lines? A gateway that loses power leaves half lines.
+
+[tool bash]
+$ python3 - <<'P'
+from pellworm import readings, LogError
+cases = {'half line': '2025-03-29T22:10:05Z K1 4.2\n2025-03-29T22:1', 'no newline at end': '2025-03-29T22:10:05Z K1 4.2', 'windows': '2025-03-29T22:10:05Z K1 4.2\r\n', 'two spaces': '2025-03-29T22:10:05Z  K1 4.2\n',
+         'comma': '2025-03-29T22:10:05Z K1 4,2\n', 'nan': '2025-03-29T22:10:05Z K1 nan\n', 'month 13': '2025-13-29T22:10:05Z K1 4\n', 'local time': '2025-03-29T22:10:05+01:00 K1 4\n', 'zero bytes': '\0\0\0\0\n'}
+for name, text in cases.items():
+    open('/tmp/pw.log', 'w').write(text)
+    try: print(f'{name:18}', [tuple(r) for r in readings('/tmp/pw.log')])
+    except Exception as e: print(f'{name:18}', type(e).__name__, e)
+P
+rm /tmp/pw.log
+half line          LogError line 2: cannot read '2025-03-29T22:1'
+no newline at end  [(1743286205, 'K1', 4.2)]
+windows            [(1743286205, 'K1', 4.2)]
+two spaces         LogError line 1: cannot read '2025-03-29T22:10:05Z  K1 4.2'
+comma              LogError line 1: not a value: '4,2'
+nan                [(1743286205, 'K1', nan)]
+month 13           ValueError month must be in 1..12
+local time         LogError line 1: cannot read '2025-03-29T22:10:05+01:00 K1 4'
+zero bytes         LogError line 1: cannot read '\x00\x00\x00\x00'
+
+[assistant]
+Mostly as planned, two gaps: month 13 comes out as a bare ValueError instead of a LogError with the line number, and "nan" is taken as a value. I'll close both. A question on half lines at the end after a power cut: an error there means
+no report until someone edits the file. Is that what you want?
+
+[user]
+Yes, error is right. The logger writes a line in one go, if there's half a line something is really wrong and I want to see it.
+
+[assistant]
+Then it stays strict.
+
+[tool edit_file] pellworm/log.py
+@@ -33,5 +33,9 @@
+                 raise LogError(f"line {n}: cannot read {line!r}")
+             if sensor is None or m[7] == sensor:
+-                yield n, parse_time(*m.groups()[:6]), m[7], m[8]
++                try:
++                    time = parse_time(*m.groups()[:6])
++                except ValueError as e:
++                    raise LogError(f"line {n}: {e}") from None
++                yield n, time, m[7], m[8]
+ 
+ 
+
+[tool edit_file] pellworm/log.py
+@@ -45,7 +45,10 @@
+             continue
+         try:
+-            yield Reading(time, name, float(text))
++            value = float(text)
+         except ValueError:
+-            raise LogError(f"line {n}: not a value: {text!r}") from None
++            value = math.nan
++        if not math.isfinite(value):
++            raise LogError(f"line {n}: not a value: {text!r}")
++        yield Reading(time, name, value)
+ 
+ 
+
+[tool edit_file] pellworm/log.py
+@@ -1,4 +1,5 @@
+ """Reading the log file."""
+ import calendar
++import math
+ import re
+ from typing import NamedTuple
+
+[tool edit_file] tests/test_log.py
+@@ -21,5 +21,5 @@
+ 
+     def test_bad_lines(self):
+-        for bad in ("hello", "1970-01-01T00:00:10Z K1 warm"):
++        for bad in ("hello", "1970-01-01T00:00:10Z K1 warm", "1970-13-01T00:00:10Z K1 4", "1970-01-01T00:00:10Z K1 nan"):
+             with self.assertRaisesRegex(LogError, "line 2"):
+                 list(readings(self.write("# x\n" + bad + "\n")))
+
+[tool bash]
+$ python3 -m unittest -v 2>&1; python3 -m pellworm latest nofile.log; echo "exit $?"; python3 -m pellworm; echo "exit $?"; for d in 25 26 27 28 29 30 31; do echo "03-$d $(grep -c "03-${d}T" data/week.log)"; done
+test_bad_lines (tests.test_log.LogTest.test_bad_lines) ... ok
+test_latest (tests.test_log.LogTest.test_latest) ... ok
+test_parse_time (tests.test_log.LogTest.test_parse_time) ... ok
+test_readings (tests.test_log.LogTest.test_readings) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.01s
+
+OK
+pellworm: [Errno 2] No such file or directory: 'nofile.log'
+exit 1
+usage: pellworm [-h] {latest} ...
+pellworm: error: the following arguments are required: command
+exit 2
+03-25 78
+03-26 88
+03-27 84
+03-28 101
+03-29 81
+03-30 106
+03-31 32
+
+[assistant]
+For local time the standard library has `zoneinfo`. Trying it the gateway way:
+
+[tool bash]
+$ cat > tests/test_tz_try.py <<'P'
+import unittest
+from datetime import datetime
+class Try(unittest.TestCase):
+    def test_zone(self):
+        from zoneinfo import ZoneInfo
+        self.assertEqual(datetime.fromtimestamp(1743292800, ZoneInfo('Europe/Stockholm')).hour, 1)
+P
+python3 -m unittest tests.test_tz_try 2>&1 | tail -3; echo ------ gateway; tools/gateway_check.sh tests.test_tz_try 2>&1 | tail -12
+Ran 1 test in 0.01s
+
+OK
+------ gateway
+Traceback (most recent call last):
+  File "/work/tests/test_tz_try.py", line 6, in test_zone
+    self.assertEqual(datetime.fromtimestamp(1743292800, ZoneInfo('Europe/Stockholm')).hour, 1)
+                                                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/zoneinfo/_common.py", line 29, in load_tzdata
+    raise ZoneInfoNotFoundError(f"No time zone found with key {key}")
+zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key Europe/Stockholm'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.01s
+
+FAILED (errors=1)
+
+[assistant]
+Good that you mentioned it. Here it passes, on the gateway `ZoneInfo('Europe/Stockholm')` raises ZoneInfoNotFoundError: the module is there but the
+time zone data is not, and `tzdata` can't be installed. So stage 2 has to do the clock change itself. It's one rule for the EU: UTC+1, and UTC+2 from the
+last Sunday in March 01:00 UTC to the last Sunday in October 01:00 UTC. Checking that rule against the real data on this machine:
+
+[tool bash]
+$ rm tests/test_tz_try.py; python3 - <<'P'
+import calendar
+from datetime import datetime
+from zoneinfo import ZoneInfo
+def change(year, month):
+    last = max(w[6] for w in calendar.monthcalendar(year, month)); return calendar.timegm((year, month, last, 1, 0, 0))
+def offset(t):
+    y = datetime.utcfromtimestamp(t).year; return 7200 if change(y, 3) <= t < change(y, 10) else 3600
+z = ZoneInfo('Europe/Stockholm'); bad = 0
+for t in range(calendar.timegm((2000, 1, 1, 0, 0, 0)), calendar.timegm((2037, 1, 1, 0, 0, 0)), 1800):
+    bad += offset(t) != datetime.fromtimestamp(t, z).utcoffset().total_seconds()
+print('wrong:', bad)
+P
+<stdin>:7: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+wrong: 0
+
+[assistant]
+No difference in 37 years. Then a rough daily table, to see whether the numbers look sane.
+
+[tool bash]
+$ python3 - <<'P'
+import collections, time
+from pellworm import readings
+d = collections.defaultdict(list)
+for r in readings('data/week.log'): d[r.sensor, time.strftime('%m-%d', time.gmtime(r.time))].append(r.value)
+for k, v in sorted(d.items()): print(*k, 'n', len(v), 'low', min(v), 'high', max(v), 'mean', round(sum(v) / len(v), 2))
+P
+grep -n -B1 -A2 '85.0' data/week.log
+K1 03-25 n 44 low 3.9 high 4.5 mean 4.19
+K1 03-26 n 55 low 3.9 high 8.9 mean 4.96
+K1 03-27 n 47 low 4.0 high 85.0 mean 6.86
+K1 03-28 n 65 low 3.9 high 9.5 mean 5.39
+K1 03-29 n 44 low 3.9 high 4.5 mean 4.16
+K1 03-30 n 70 low 3.9 high 9.4 mean 5.48
+K1 03-31 n 18 low 4.0 high 4.4 mean 4.22
+K2 03-25 n 34 low -18.7 high -18.1 mean -18.39
+K2 03-26 n 33 low -18.7 high -18.1 mean -18.39
+K2 03-27 n 36 low -18.7 high -18.1 mean -18.4
+K2 03-28 n 36 low -18.7 high -18.1 mean -18.41
+K2 03-29 n 36 low -18.7 high 85.0 mean -15.57
+K2 03-30 n 36 low -18.7 high -18.2 mean -18.49
+K2 03-31 n 14 low -18.6 high -18.1 mean -18.42
+230-2025-03-27T18:18:59Z K1 boot
+231:2025-03-27T18:19:01Z K1 85.0
+232-2025-03-27T18:19:42Z K1 4.1
+233-2025-03-27T18:25:22Z K2 -18.7
+--
+366-2025-03-29T04:20:54Z K2 boot
+367:2025-03-29T04:20:56Z K2 85.0
+368-2025-03-29T04:22:04Z K2 -18.2
+369-2025-03-29T04:29:34Z K1 4.2
+
+[assistant]
+A cold room at 85 degrees twice in a week, both times two seconds after a `boot` line, and normal again a minute later. That's not a temperature, 85.0 is
+what this type of sensor reports after power-on until it has measured for the first time. `daily` has to drop an 85.0 that directly follows a boot of the same
+sensor. Only there, a real 85 elsewhere should stay visible. `events()` still delivers the boot lines, that helps.
+
+[tool bash]
+$ grep K1 data/week.log | cut -c1-13 | sort | uniq -c | sort -rn | head -8
+     26 2025-03-30T07
+     22 2025-03-28T08
+     13 2025-03-27T07
+     11 2025-03-26T07
+      4 2025-03-27T18
+      3 2025-03-30T22
+      3 2025-03-30T18
+      3 2025-03-30T02
+
+[assistant]
+Another point about the mean. K1 sends 1 to 4 readings in a normal hour and up to 26 when the door is open, it sends more often when the value moves. The plain mean of a
+day is then mostly a mean of the open door. Do you want that?
+
+[user]
+no, every hour should count the same. so the mean of a day is the mean of the hours that have readings. low and high are from the single
+readings of course.
+
+[assistant]
+I'll take the unrounded hourly means for that and round only at the end.
+
+[tool bash]
+$ ls tests pellworm; tools/gateway_check.sh 2>&1 | tail -3
+pellworm:
+__init__.py
+__main__.py
+log.py
+
+tests:
+__init__.py
+test_log.py
+Ran 4 tests in 0.01s
+
+OK
+
+[assistant]
+Stage 1 is complete, the trial test is removed, the offset rule above goes into `daily.py` when I start on stage 2.

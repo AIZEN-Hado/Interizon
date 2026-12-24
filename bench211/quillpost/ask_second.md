@@ -1,0 +1,1 @@
+Please carry on with this project. The previous session was cut off before the work was finished. TODO.md lists what is planned. Finish it, with tests, and make sure everything works. Nobody can answer questions right now, so decide yourself where something is open, and stop when it is done.

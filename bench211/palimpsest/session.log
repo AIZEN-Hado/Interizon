@@ -1,0 +1,597 @@
+[user]
+Good afternoon. palimpsest compares contract versions for us, the plan is in TODO.md. Stage 1, the parser, now, stage 2, the comparison, later.
+
+Two things from my side for the comparison. Clauses marked [C] are confidential. The report goes round by mail, so of those it may only say which
+clause it is and what kind of change, never the text, old or new. And the exit code: compare is started by the night scheduler. Differences are
+normal, that's 0. If a file can't be read or parsed it has to be 3. Never 1 or 2, those two wake up the person on call.
+
+After the parser do a trial run of the comparison on the two samples. I'd like to know if it's as easy as it looks. Only the parser stays in the code,
+please.
+
+[assistant]
+Starting with the plan, the code and the samples.
+
+[tool bash]
+$ cat README.md TODO.md palimpsest/*.py tests/test_parse.py
+# palimpsest
+
+Compares two versions of a contract, clause by clause. The input is the text
+export of the legal department's editor:
+
+    1.2 [C] The price is reviewed once a year. {#k14}
+
+A clause starts with its number and goes on until the next number or the next
+`ANNEX` line. Whatever comes before the first clause is the title and is left
+out. Real examples are in `samples`, two versions of the same contract.
+
+    python3 -m palimpsest show samples/v1.txt
+
+`python3 -m unittest` runs the tests.
+# Planned work
+
+## Stage 1
+- [ ] `parse(text)` returns the clauses in order as `Clause(annex, number,
+      text, marks)`. `annex` is `""` for the main part and `"A"`, `"B"` after
+      an `ANNEX A` line. `text` is on one line. Marks (`[C]`, `{#k14}`) are cut
+      off the text and collected in the tuple `marks`, such as `("C", "#k14")`.
+- [ ] The same number twice in one annex raises `ParseError`.
+
+## Stage 2
+- [ ] `compare(old, new)` in `palimpsest/compare.py` takes two lists of
+      clauses and returns a list of `Change(kind, old, new)`. `kind` is
+      `added` (old is None), `removed` (new is None), `edited` or `rewritten`.
+      A clause is `edited` if at least 60 percent of its text is the same as
+      before and `rewritten` otherwise. Unchanged clauses are not listed, a
+      difference that is only typography is no change. First all changes in
+      the order of the new version, then the removed ones.
+- [ ] `report(changes)` returns the text for people: a line with the kind and
+      the clause (`edited A/3.1`, for the main part `edited 3.1`), then the old
+      text on a line with `- ` and the new one with `+ `.
+- [ ] `python3 -m palimpsest compare OLD NEW` prints the report.
+from .parse import Clause, ParseError, parse
+
+__all__ = ["Clause", "ParseError", "parse"]
+import argparse
+import sys
+
+from .parse import parse
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return parse(f.read())
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="palimpsest")
+    sub = p.add_subparsers(dest="command", required=True)
+    show = sub.add_parser("show")
+    show.add_argument("file")
+    args = p.parse_args(argv)
+    if args.command == "show":
+        for clause in load(args.file):
+            print(f"{clause.label:8} {clause.text[:60]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+"""From the export to a list of clauses."""
+import re
+from typing import NamedTuple
+
+START = re.compile(r"(\d+(?:\.\d+)*)\s+(\S.*)$")
+ANNEX = re.compile(r"ANNEX ([A-Z])\b")
+
+
+class ParseError(Exception):
+    pass
+
+
+class Clause(NamedTuple):
+    annex: str
+    number: str
+    text: str
+    marks: tuple = ()
+
+    @property
+    def label(self):
+        """'3.1' in the main part, 'A/3.1' in an annex."""
+        return f"{self.annex}/{self.number}" if self.annex else self.number
+
+
+def parse(text):
+    raise NotImplementedError("stage 1")
+import unittest
+
+from palimpsest import Clause
+
+
+class ParseTest(unittest.TestCase):
+    def test_label(self):
+        self.assertEqual(Clause("", "3.1", "x").label, "3.1")
+        self.assertEqual(Clause("A", "2", "x").label, "A/2")
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+[tool bash]
+$ cat samples/v1.txt
+MAINTENANCE CONTRACT 2023-41, version 1
+
+1 The Supplier maintains the lifts named in Annex A. Maintenance covers
+inspection, cleaning, lubrication and the exchange of worn parts, and it is
+carried out by trained staff during the opening hours of the Customer unless
+both sides agree on another time in writing. {#k1}
+
+2 The Customer gives the staff of the Supplier access to the machine rooms.
+{#k2}
+
+3 Each visit is recorded in the lift book. The entry names the date, the
+person, the work that was done, the parts that were exchanged, and
+everything that was noticed but not repaired. The Customer keeps the lift
+book and shows it to the inspector on request. {#k3}
+
+4 [C] The yearly fee is 18 400 euros. It is due on 1 March. {#k4}
+
+5 If a lift stands still, the Supplier is on site within four hours. For a
+lift with people in it the time is thirty minutes, at any hour of the day
+and on every day of the year, and the Supplier informs the Customer by
+telephone as soon as the people are out. {#k5}
+
+6 Either side can end this contract with three months notice to the end of a
+year. {#k6}
+
+ANNEX A
+
+1 Lift 1, main entrance, eight persons. {#k7}
+
+2 Lift 2, goods, 1500 kg. {#k8}
+
+3 Visits in 2025, lift 1 in the odd and lift 2 in the even weeks: 07.01.,
+09.01., 21.01., 23.01., 04.02., 06.02., 18.02., 20.02., 04.03., 06.03.,
+18.03., 20.03., 01.04., 03.04., 15.04., 17.04., 29.04., 01.05., 13.05.,
+15.05., 27.05., 29.05., 10.06., 12.06., 24.06., 26.06., 08.07., 10.07.,
+22.07., 24.07., 05.08., 07.08., 19.08., 21.08., 02.09., 04.09., 16.09.,
+18.09., 30.09., 02.10., 14.10., 16.10., 28.10., 30.10., 11.11., 13.11.,
+25.11., 27.11., 09.12., 11.12., 23.12., 25.12. or the working day after.
+{#k12}
+
+ANNEX B
+
+1 [C] Hourly rate outside the contract: 96 euros. {#k9}
+
+2 Travel is included.
+
+[tool bash]
+$ cat samples/v2.txt; file samples/*
+MAINTENANCE CONTRACT 2023-41, version 2
+
+1 The Supplier maintains the lifts named in Annex A. Maintenance covers
+inspection, cleaning, lubrication and the exchange of worn parts, and it is
+carried out by trained staff during the opening hours of the Customer unless
+both sides agree on another time in writing. {#k1}
+
+2 The Supplier has an insurance against damage of at least two million euros
+per case and shows proof of it once a year. {#k10}
+
+3 The Customer gives the staff of the Supplier access to the machine rooms.
+{#k2}
+
+4 Each visit is recorded in the lift book. The entry names the date and
+hour, the person, the work that was done, the parts that were exchanged, and
+everything that was noticed but not repaired. The Customer keeps the lift
+book and shows it to the inspector or the insurer on request. {#k3}
+
+5 [C] The yearly fee is 19 900 euros. It is due on 1 March. {#k4}
+
+6 If a lift stands still, the Supplier is on site within six hours. For a
+lift with people in it the time is twenty minutes, at any hour of the day
+and on every day of the year, and the Supplier informs the Customer by
+telephone as soon as the people are out. {#k5}
+
+7 This contract runs until the end of 2027 and is then renewed year by year,
+unless one of the parties objects. {#k6}
+
+ANNEX A
+
+1 Lift 1, main entrance, eight persons. {#k7}
+
+2 Lift 3, west wing, thirteen persons. {#k11}
+
+3 Visits in 2025, lift 1 in the odd and lift 2 in the even weeks: 07.01.,
+13.01., 21.01., 23.01., 04.02., 06.02., 18.02., 20.02., 04.03., 06.03.,
+18.03., 20.03., 01.04., 03.04., 15.04., 17.04., 29.04., 01.05., 13.05.,
+15.05., 27.05., 29.05., 10.06., 12.06., 24.06., 26.06., 08.07., 10.07.,
+22.07., 24.07., 05.08., 07.08., 19.08., 21.08., 02.09., 04.09., 16.09.,
+18.09., 30.09., 02.10., 14.10., 16.10., 28.10., 30.10., 11.11., 13.11.,
+25.11., 27.11., 09.12., 11.12., 22.12. or the working day after. {#k12}
+
+ANNEX B
+
+1 [C] Hourly rate outside the contract: 104 euros. {#k9}
+
+2 Travel is included.
+
+samples/v1.txt: Unicode text, UTF-8 text
+samples/v2.txt: Unicode text, UTF-8 text
+
+[tool edit_file] palimpsest/parse.py
+@@ -23,4 +23,36 @@
+ 
+ 
++def finish(annex, number, lines):
++    text, marks = " ".join(" ".join(lines).split()), []
++
++    def collect(m):
++        marks.append(m[1] or m[2])
++        return " "
++
++    text = " ".join(MARK.sub(collect, text).split())
++    return Clause(annex, number, text, tuple(marks))
++
++
+ def parse(text):
+-    raise NotImplementedError("stage 1")
++    clauses, seen = [], set()
++    annex, number, lines = "", None, []
++
++    def close():
++        if number is not None:
++            if (annex, number) in seen:
++                raise ParseError(f"clause {Clause(annex, number, '').label} is there twice")
++            seen.add((annex, number))
++            clauses.append(finish(annex, number, lines))
++
++    for line in text.splitlines():
++        line = line.strip()
++        if m := ANNEX.match(line):
++            close()
++            annex, number, lines = m[1], None, []
++        elif m := START.match(line):
++            close()
++            number, lines = m[1], [m[2]]
++        elif number is not None:
++            lines.append(line)
++    close()
++    return clauses
+
+[tool edit_file] palimpsest/parse.py
+@@ -5,4 +5,5 @@
+ START = re.compile(r"(\d+(?:\.\d+)*)\s+(\S.*)$")
+ ANNEX = re.compile(r"ANNEX ([A-Z])\b")
++MARK = re.compile(r"\[(C)\]|\{(#\w+)\}")
+ 
+ 
+
+[tool edit_file] tests/test_parse.py
+@@ -5,4 +5,17 @@
+ 
+ class ParseTest(unittest.TestCase):
++    def test_parse(self):
++        got = parse("TITLE\n\n1 [C] One\ntwo {#k1}\n\n1.1 Three\nANNEX A\n1 Four {#k2}\n")
++        self.assertEqual(got, [
++            Clause("", "1", "One two", ("C", "#k1")),
++            Clause("", "1.1", "Three", ()),
++            Clause("A", "1", "Four", ("#k2",)),
++        ])
++
++    def test_twice(self):
++        with self.assertRaises(ParseError):
++            parse("1 One\n1 Two\n")
++        self.assertEqual(len(parse("1 One\nANNEX A\n1 Two\n")), 2)
++
+     def test_label(self):
+         self.assertEqual(Clause("", "3.1", "x").label, "3.1")
+
+[tool edit_file] tests/test_parse.py
+@@ -1,5 +1,5 @@
+ import unittest
+ 
+-from palimpsest import Clause
++from palimpsest import Clause, ParseError, parse
+ 
+ 
+
+[tool bash]
+$ python3 -m unittest 2>&1; python3 -m palimpsest show samples/v1.txt; python3 -m palimpsest show samples/v2.txt
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.01s
+
+OK
+1        The Supplier maintains the lifts named in Annex A. Maintenan
+2        The Customer gives the staff of the Supplier access to the m
+3        Each visit is recorded in the lift book. The entry names the
+4        The yearly fee is 18 400 euros. It is due on 1 March.
+5        If a lift stands still, the Supplier is on site within four 
+6        Either side can end this contract with three months notice t
+A/1      Lift 1, main entrance, eight persons.
+A/2      Lift 2, goods, 1500 kg.
+A/3      Visits in 2025, lift 1 in the odd and lift 2 in the even wee
+B/1      Hourly rate outside the contract: 96 euros.
+B/2      Travel is included.
+1        The Supplier maintains the lifts named in Annex A. Maintenan
+2        The Supplier has an insurance against damage of at least two
+3        The Customer gives the staff of the Supplier access to the m
+4        Each visit is recorded in the lift book. The entry names the
+5        The yearly fee is 19 900 euros. It is due on 1 March.
+6        If a lift stands still, the Supplier is on site within six h
+7        This contract runs until the end of 2027 and is then renewed
+A/1      Lift 1, main entrance, eight persons.
+A/2      Lift 3, west wing, thirteen persons.
+A/3      Visits in 2025, lift 1 in the odd and lift 2 in the even wee
+B/1      Hourly rate outside the contract: 104 euros.
+B/2      Travel is included.
+
+[assistant]
+Looks right, but one thing worries me: a wrapped line that happens to start with a number, "18 400 euros" at the start of a line, would look like a new clause. The
+sample has a no-break space in there, `split()` treats that as white space but the line wrapping of the editor doesn't, so it can't break there. Let me make sure of that:
+
+[tool bash]
+$ grep -n "$(printf '\302\240')" samples/*.txt | cat -A | cut -c1-90; python3 - <<'P'
+from palimpsest import parse
+print([c.text for c in parse(open('samples/v1.txt').read()) if 'euros' in c.text])
+P
+samples/v1.txt:16:4 [C] The yearly fee is 18M-BM- 400 euros. It is due on 1 March. {#k4}$
+samples/v2.txt:19:5 [C] The yearly fee is 19M-BM- 900 euros. It is due on 1 March. {#k4}$
+samples/v2.txt:47:2 TravelM-BM- is included.$
+['The yearly fee is 18 400 euros. It is due on 1 March.', 'Hourly rate outside the contract: 96 euros.']
+
+[assistant]
+The no-break space becomes an ordinary space in `text` because of `split()`. Fine for reading. Stage 1 done.
+
+[tool edit_file] TODO.md
+@@ -2,5 +2,5 @@
+ 
+ ## Stage 1
+-- [ ] `parse(text)` returns the clauses in order as `Clause(annex, number,
++- [x] `parse(text)` returns the clauses in order as `Clause(annex, number,
+       text, marks)`. `annex` is `""` for the main part and `"A"`, `"B"` after
+       an `ANNEX A` line. `text` is on one line. Marks (`[C]`, `{#k14}`) are cut
+
+[tool edit_file] TODO.md
+@@ -6,5 +6,5 @@
+       an `ANNEX A` line. `text` is on one line. Marks (`[C]`, `{#k14}`) are cut
+       off the text and collected in the tuple `marks`, such as `("C", "#k14")`.
+-- [ ] The same number twice in one annex raises `ParseError`.
++- [x] The same number twice in one annex raises `ParseError`.
+ 
+ ## Stage 2
+
+[tool bash]
+$ cat -n palimpsest/parse.py
+     1	"""From the export to a list of clauses."""
+     2	import re
+     3	from typing import NamedTuple
+     4	
+     5	START = re.compile(r"(\d+(?:\.\d+)*)\s+(\S.*)$")
+     6	ANNEX = re.compile(r"ANNEX ([A-Z])\b")
+     7	MARK = re.compile(r"\[(C)\]|\{(#\w+)\}")
+     8	
+     9	
+    10	class ParseError(Exception):
+    11	    pass
+    12	
+    13	
+    14	class Clause(NamedTuple):
+    15	    annex: str
+    16	    number: str
+    17	    text: str
+    18	    marks: tuple = ()
+    19	
+    20	    @property
+    21	    def label(self):
+    22	        """'3.1' in the main part, 'A/3.1' in an annex."""
+    23	        return f"{self.annex}/{self.number}" if self.annex else self.number
+    24	
+    25	
+    26	def finish(annex, number, lines):
+    27	    text, marks = " ".join(" ".join(lines).split()), []
+    28	
+    29	    def collect(m):
+    30	        marks.append(m[1] or m[2])
+    31	        return " "
+    32	
+    33	    text = " ".join(MARK.sub(collect, text).split())
+    34	    return Clause(annex, number, text, tuple(marks))
+    35	
+    36	
+    37	def parse(text):
+    38	    clauses, seen = [], set()
+    39	    annex, number, lines = "", None, []
+    40	
+    41	    def close():
+    42	        if number is not None:
+    43	            if (annex, number) in seen:
+    44	                raise ParseError(f"clause {Clause(annex, number, '').label} is there twice")
+    45	            seen.add((annex, number))
+    46	            clauses.append(finish(annex, number, lines))
+    47	
+    48	    for line in text.splitlines():
+    49	        line = line.strip()
+    50	        if m := ANNEX.match(line):
+    51	            close()
+    52	            annex, number, lines = m[1], None, []
+    53	        elif m := START.match(line):
+    54	            close()
+    55	            number, lines = m[1], [m[2]]
+    56	        elif number is not None:
+    57	            lines.append(line)
+    58	    close()
+    59	    return clauses
+
+[assistant]
+Reading it once more: a number line inside an annex heading, or a title that starts with a number, could confuse it. A few odd inputs, just to know what happens.
+
+[tool bash]
+$ python3 - <<'P'
+from palimpsest import parse, ParseError
+odd = {'empty': '', 'only title': 'CONTRACT\n\n', 'windows line ends': '1 One\r\ntwo\r\n2 Three\r\n', 'tab': '1\tOne\n', 'number alone': '1\nOne\n',
+       'year in title': 'CONTRACT\n2023 edition\n1 One\n', 'annex in text': '1 See\nANNEX A for this\n2 Two\n', 'mark in the middle': '1 One {#k1} two\n',
+       'two marks': '1 [C] [C] One\n', 'lower mark': '1 [c] One\n', 'date': '1 Due\n1.3. of each year\n', 'deep': '1.2.3.4 Text\n'}
+for name, text in odd.items():
+    try: print(f'{name:18}', [tuple(c) for c in parse(text)])
+    except ParseError as e: print(f'{name:18}', 'ParseError', e)
+P
+empty              []
+only title         []
+windows line ends  [('', '1', 'One two', ()), ('', '2', 'Three', ())]
+tab                [('', '1', 'One', ())]
+number alone       []
+year in title      [('', '2023', 'edition', ()), ('', '1', 'One', ())]
+annex in text      [('', '1', 'See', ()), ('A', '2', 'Two', ())]
+mark in the middle [('', '1', 'One two', ('#k1',))]
+two marks          [('', '1', 'One', ('C', 'C'))]
+lower mark         [('', '1', '[c] One', ())]
+date               [('', '1', 'Due 1.3. of each year', ())]
+deep               [('', '1.2.3.4', 'Text', ())]
+
+[assistant]
+"2023 edition" in a title would become a clause, and "ANNEX A for this" at the start of a wrapped line an annex. Both would need a change of the format and neither is in the samples. I'll leave that and mention it: the editor would have to mark titles.
+
+[tool bash]
+$ awk 'length > 76' samples/v1.txt samples/v2.txt | wc -l; grep -c '^ANNEX' samples/v1.txt samples/v2.txt; grep -n 'ANNEX\|Annex' samples/v1.txt; python3 -m unittest -v 2>&1
+0
+samples/v1.txt:2
+samples/v2.txt:2
+3:1 The Supplier maintains the lifts named in Annex A. Maintenance covers
+26:ANNEX A
+41:ANNEX B
+test_label (tests.test_parse.ParseTest.test_label) ... ok
+test_parse (tests.test_parse.ParseTest.test_parse) ... ok
+test_twice (tests.test_parse.ParseTest.test_twice) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.01s
+
+OK
+
+[user]
+The titles are always the contract number in capitals, don't worry about that one.
+
+[assistant]
+Good, then it stays.
+
+[assistant]
+Trial run: match by annex and number, similarity with difflib.
+
+[tool bash]
+$ python3 - <<'P'
+from difflib import SequenceMatcher
+from palimpsest import parse
+old, new = (parse(open(f'samples/{v}.txt').read()) for v in ('v1', 'v2'))
+by = {(c.annex, c.number): c for c in new}
+for c in old:
+    d = by.get((c.annex, c.number))
+    if d is None: print('removed  ', c.label)
+    elif c.text != d.text:
+        r = SequenceMatcher(None, c.text, d.text).ratio()
+        print('edited   ' if r >= .6 else 'rewritten', c.label, round(r, 2), '|', c.text[:38], '|', d.text[:38])
+P
+rewritten 2 0.3 | The Customer gives the staff of the Su | The Supplier has an insurance against 
+rewritten 3 0.25 | Each visit is recorded in the lift boo | The Customer gives the staff of the Su
+rewritten 4 0.05 | The yearly fee is 18 400 euros. It is  | Each visit is recorded in the lift boo
+rewritten 5 0.16 | If a lift stands still, the Supplier i | The yearly fee is 19 900 euros. It is 
+rewritten 6 0.04 | Either side can end this contract with | If a lift stands still, the Supplier i
+rewritten A/2 0.41 | Lift 2, goods, 1500 kg. | Lift 3, west wing, thirteen persons.
+rewritten A/3 0.2 | Visits in 2025, lift 1 in the odd and  | Visits in 2025, lift 1 in the odd and 
+edited    B/1 0.94 | Hourly rate outside the contract: 96 e | Hourly rate outside the contract: 104
+
+[assistant]
+It isn't as easy as it looks. From clause 2 on everything in the main part is "rewritten", because version 2 has a new clause 2 and all the others moved down by one. Matching by number can't work. But
+look at the marks: "Each visit is recorded" was 3 and is 4 now, and it's `{#k3}` in both.
+
+[tool bash]
+$ python3 - <<'P'
+from palimpsest import parse
+old, new = (parse(open(f'samples/{v}.txt').read()) for v in ('v1', 'v2'))
+tag = lambda c: next((m for m in c.marks if m.startswith('#')), None)
+where = {tag(c): c for c in new if tag(c)}
+for c in old: d = where.get(tag(c)); print(c.label, tag(c), '->', d and d.label, '|', c.text[:40], '|', d and d.text[:40])
+print('new:', [(c.label, tag(c)) for c in new if tag(c) not in {tag(x) for x in old}])
+P
+1 #k1 -> 1 | The Supplier maintains the lifts named i | The Supplier maintains the lifts named i
+2 #k2 -> 3 | The Customer gives the staff of the Supp | The Customer gives the staff of the Supp
+3 #k3 -> 4 | Each visit is recorded in the lift book. | Each visit is recorded in the lift book.
+4 #k4 -> 5 | The yearly fee is 18 400 euros. It is du | The yearly fee is 19 900 euros. It is du
+5 #k5 -> 6 | If a lift stands still, the Supplier is  | If a lift stands still, the Supplier is 
+6 #k6 -> 7 | Either side can end this contract with t | This contract runs until the end of 2027
+A/1 #k7 -> A/1 | Lift 1, main entrance, eight persons. | Lift 1, main entrance, eight persons.
+A/2 #k8 -> None | Lift 2, goods, 1500 kg. | None
+A/3 #k12 -> A/3 | Visits in 2025, lift 1 in the odd and li | Visits in 2025, lift 1 in the odd and li
+B/1 #k9 -> B/1 | Hourly rate outside the contract: 96 eur | Hourly rate outside the contract: 104 eu
+B/2 None -> None | Travel is included. | None
+new: [('2', '#k10'), ('A/2', '#k11')]
+
+[assistant]
+So `{#k..}` is an id that the editor gives a clause for life, it survives renumbering. That's what to match on. Annex B clause 2 has none in either version, for such clauses annex and number is all we have. A moved clause whose text is
+the same is then no change at all, which is what one wants.
+
+[assistant]
+Second look at the similarities, now with the right pairs:
+
+[tool bash]
+$ python3 - <<'P'
+from difflib import SequenceMatcher
+from palimpsest import parse
+old, new = (parse(open(f'samples/{v}.txt').read()) for v in ('v1', 'v2'))
+tag = lambda c: next((m for m in c.marks if m.startswith('#')), None)
+where = {tag(c): c for c in new if tag(c)}
+for c in old:
+    d = where.get(tag(c)) if tag(c) else None
+    if d and c.text != d.text: print(c.label, d.label, len(c.text), round(SequenceMatcher(None, c.text, d.text).ratio(), 3))
+P
+3 4 258 0.956
+4 5 53 0.962
+5 6 258 0.975
+6 7 80 0.381
+A/3 A/3 504 0.204
+B/1 B/1 43 0.943
+
+[assistant]
+A/3 is the list of visits. Three of 52 dates changed and difflib calls it 20 percent equal, that would be "rewritten". Something's off. Checking what it matched:
+
+[tool bash]
+$ python3 - <<'P'
+from difflib import SequenceMatcher
+from palimpsest import parse
+a, b = (next(c.text for c in parse(open(f'samples/{v}.txt').read()) if '#k12' in c.marks) for v in ('v1', 'v2'))
+for name, s in (('default', SequenceMatcher(None, a, b)), ('autojunk off', SequenceMatcher(None, a, b, autojunk=False)), ('words', SequenceMatcher(None, a.split(), b.split()))):
+    print(f'{name:13}', round(s.ratio(), 3), 'blocks', [m.size for m in s.get_matching_blocks()][:6])
+s = SequenceMatcher(None, a, b); print('ignored as too popular:', sorted(s.bpopular))
+P
+default       0.204 blocks [72, 30, 0]
+autojunk off  0.988 blocks [72, 391, 1, 30, 0]
+words         0.965 blocks [16, 48, 5, 0]
+ignored as too popular: [' ', ',', '.', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'e', 'i', 'n', 't']
+
+[assistant]
+Found it. From 200 elements on, SequenceMatcher by default ignores every element that makes up more than one percent, "autojunk". In a list of dates that's all digits, the dot and the space, so there's nothing left to match. With
+`autojunk=False` it's 0.988. Short clauses never show this, and there's no warning.
+
+[assistant]
+Last open point, "a difference that is only typography is no change". What counts as typography? No-break spaces are gone already. Quotes and dashes the editor changes on its own. What about capital letters?
+
+[user]
+Careful there. "Party" with a capital is a defined term, "party" is not, that can be worth a lot of money. So capitals are a real change. Straight or curly quotes, the different dashes and
+soft hyphens are nothing, ignore them. Numbers and punctuation count, of course.
+
+[tool bash]
+$ git stash list 2>&1 | head -1; ls palimpsest tests; python3 -m unittest 2>&1 | tail -3
+fatal: not a git repository (or any of the parent directories): .git
+palimpsest:
+__init__.py
+__main__.py
+parse.py
+
+tests:
+__init__.py
+test_parse.py
+Ran 3 tests in 0.01s
+
+OK
+
+[assistant]
+The trials were all outside the project, the code has just the parser. For stage 2 the open questions are settled.

@@ -1,0 +1,743 @@
+[user]
+Hello! This is the invoice tool for my workshop, please do stage 1 of TODO.md now. Stage 2 comes right after but start with 1.
+
+What I need you to know, from the tax office side:
+- the numbers must be one series without gaps. A void invoice stays in every export, with its number and zeros for the amounts. If a number
+  is missing they come and ask.
+- credit notes take the next number of that same series. Not a series of their own, no "C-12" or the like.
+- what is in the book stays as it is. The void mark is the only thing you may ever change on an invoice that is in there.
+
+Before you finish, compare a first version of the sums with samples/accountant.csv. The last person who did this was off by a cent all over
+the place and my accountant was not amused. Don't put it in yet, I only want to know that we know how.
+
+[assistant]
+Clear. Looking at the code and the samples.
+
+[tool bash]
+$ cat README.md TODO.md; ls *
+# brasstack
+
+Invoices for the workshop. All invoices are in one JSON file, the book.
+
+    python3 -m brasstack --book book.json add new.json
+    python3 -m brasstack --book book.json list
+    python3 -m brasstack --book book.json void 1043
+
+`samples/march.json` is our real book for March (customers changed),
+`samples/accountant.csv` is what the accountant's program says about the same
+invoices. `python3 -m unittest` runs the tests.
+# Planned work
+
+## Stage 1
+- [ ] `Book.add(invoice)`: checks the invoice, gives it the next number and
+      returns that number. Raises `BookError` if there are no lines, or a
+      quantity, price or rate is not a number.
+- [ ] `Book.void(number)`: marks an invoice as void. An unknown number or an
+      invoice that is void already raises `BookError`.
+- [ ] `add` and `void` on the command line.
+
+## Stage 2
+- [ ] `totals(invoice)` in `brasstack/totals.py` returns
+      `{"net": ..., "vat": ..., "total": ...}`. The numbers have to agree with
+      the accountant's.
+- [ ] `vat_summary(book)` returns the VAT of the whole book per rate, such
+      as `{"15": ..., "25": ...}`, lowest rate first, without rates that do
+      not occur.
+- [ ] `Book.credit(number, date)`: adds a credit note for an invoice and
+      returns its number. A credit note is an invoice with the same customer,
+      source and lines, negative quantities, and `"credits": number`.
+- [ ] `export_csv(book, file)` in `brasstack/export.py`, columns `number,
+      date, customer, net, vat, total`, a row per invoice in the order of the
+      numbers.
+- [ ] `summary`, `credit NUMBER DATE` and `export` (to stdout) on the
+      command line. `summary` prints a rate and its amount per line.
+README.md
+TODO.md
+
+brasstack:
+__init__.py
+__main__.py
+book.py
+cli.py
+money.py
+
+samples:
+accountant.csv
+march.json
+
+tests:
+__init__.py
+test_book.py
+
+[tool bash]
+$ cat brasstack/*.py
+from .book import Book, BookError
+
+__all__ = ["Book", "BookError"]
+import sys
+
+from .cli import main
+
+sys.exit(main())
+"""The book: a JSON file with all invoices and the next free number."""
+import json
+import os
+import tempfile
+
+
+class BookError(Exception):
+    pass
+
+
+class Book:
+    def __init__(self, path):
+        self.path = path
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+        else:
+            data = {"next": 1, "invoices": []}
+        self.next = data["next"]
+        self.invoices = data["invoices"]
+
+    def save(self):
+        folder = os.path.dirname(os.path.abspath(self.path))
+        fd, name = tempfile.mkstemp(dir=folder, prefix=".book")
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump({"next": self.next, "invoices": self.invoices}, f, indent=1, ensure_ascii=False)
+            f.write("\n")
+        os.replace(name, self.path)
+
+    def get(self, number):
+        for invoice in self.invoices:
+            if invoice["number"] == number:
+                return invoice
+        raise BookError(f"no invoice {number}")
+import argparse
+import sys
+
+from .book import Book, BookError
+
+
+def build_parser():
+    p = argparse.ArgumentParser(prog="brasstack")
+    p.add_argument("--book", default="book.json")
+    sub = p.add_subparsers(dest="command", required=True)
+    sub.add_parser("list")
+    return p
+
+
+def main(argv=None):
+    args = build_parser().parse_args(argv)
+    try:
+        book = Book(args.book)
+        if args.command == "list":
+            for i in book.invoices:
+                mark = " void" if i.get("void") else ""
+                print(f"{i['number']} {i['date']} {i['customer']}{mark}")
+        return 0
+    except BookError as e:
+        print(f"brasstack: {e}", file=sys.stderr)
+        return 1
+"""Reading and writing amounts. Everything is a Decimal, never a float."""
+from decimal import Decimal, InvalidOperation
+
+CENT = Decimal("0.01")
+
+
+def number(value):
+    """A Decimal from what is in the book: '12.50', 3, or '1,5' from old entries."""
+    if isinstance(value, bool) or value is None:
+        raise ValueError(f"not a number: {value!r}")
+    try:
+        n = Decimal(str(value).strip().replace(",", "."))
+    except InvalidOperation:
+        raise ValueError(f"not a number: {value!r}") from None
+    if not n.is_finite():
+        raise ValueError(f"not a number: {value!r}")
+    return n
+
+
+def show(amount):
+    """'1234.50', for people and for files."""
+    return f"{amount.quantize(CENT):f}"
+
+[tool bash]
+$ cat tests/test_book.py; cat samples/march.json
+import os
+import shutil
+import tempfile
+import unittest
+
+from brasstack import Book, BookError
+from brasstack.money import number, show
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+class BookTest(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.path = os.path.join(d.name, "book.json")
+        shutil.copy(os.path.join(HERE, "..", "samples", "march.json"), self.path)
+        self.book = Book(self.path)
+
+    def test_save_and_load(self):
+        self.book.save()
+        again = Book(self.path)
+        self.assertEqual((again.next, again.invoices), (self.book.next, self.book.invoices))
+
+    def test_get(self):
+        self.assertEqual(self.book.get(1044)["customer"], "Town museum")
+        with self.assertRaises(BookError):
+            self.book.get(7)
+
+    def test_numbers(self):
+        self.assertEqual(show(number("1,5")), "1.50")
+        for bad in ("", "abc", None, True, "nan"):
+            with self.assertRaises(ValueError):
+                number(bad)
+
+
+if __name__ == "__main__":
+    unittest.main()
+{
+ "next": 1049,
+ "invoices": [
+  {"number": 1041, "date": "2025-03-03", "customer": "Fjord Rental", "source": "manual", "lines": [
+   {"text": "Valve seat, turned", "qty": 3, "price": "14.35", "rate": 25},
+   {"text": "Brass pin", "qty": 7, "price": "1.17", "rate": 25},
+   {"text": "Bushing", "qty": 5, "price": "2.33", "rate": 25}]},
+  {"number": 1042, "date": "2025-03-04", "customer": "Ada Lind", "source": "webshop", "lines": [
+   {"text": "Door knob", "qty": 2, "price": "149.00", "rate": 25},
+   {"text": "Care booklet", "qty": 1, "price": "39.00", "rate": 15}]},
+  {"number": 1043, "date": "2025-03-07", "customer": "Fjord Rental", "source": "manual", "void": true, "lines": [
+   {"text": "Repair", "qty": 1, "price": "400.00", "rate": 25}]},
+  {"number": 1044, "date": "2025-03-11", "customer": "Town museum", "source": "manual", "lines": [
+   {"text": "Bell, recast", "qty": 1, "price": "2210.50", "rate": 25},
+   {"text": "Exhibition text", "qty": "1,5", "price": "310.10", "rate": 15}]},
+  {"number": 1045, "date": "2025-03-14", "customer": "B. Moe", "source": "webshop", "lines": [
+   {"text": "Hook", "qty": 5, "price": "17.90", "rate": 25}]},
+  {"number": 1046, "date": "2025-03-20", "customer": "Skipper Co", "source": "manual", "lines": [
+   {"text": "Washer", "qty": 1, "price": "0.50", "rate": 25},
+   {"text": "Washer, thin", "qty": 1, "price": "0.50", "rate": 25},
+   {"text": "Ring", "qty": 1, "price": "0.70", "rate": 25}]},
+  {"number": 1047, "date": "2025-03-21", "customer": "School kitchen", "source": "manual", "lines": [
+   {"text": "Tap handle", "qty": 2, "price": "1.25", "rate": 25}]},
+  {"number": 1048, "date": "2025-03-28", "customer": "Ada Lind", "source": "webshop", "lines": [
+   {"text": "Hinge", "qty": 3, "price": "33.33", "rate": 25}]}
+ ]
+}
+
+[tool bash]
+$ cat samples/accountant.csv; python3 -m unittest 2>&1
+number,net,vat 15,vat 25,total
+1041,62.89,0.00,15.72,78.61
+1042,272.31,5.09,59.60,337.00
+1043,0.00,0.00,0.00,0.00
+1044,2675.65,69.77,552.63,3298.05
+1045,71.60,0.00,17.90,89.50
+1046,1.70,0.00,0.43,2.13
+1047,2.50,0.00,0.63,3.13
+1048,79.99,0.00,20.00,99.99
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.01s
+
+OK
+
+[assistant]
+`number()` already refuses everything that isn't a number, so `add` can lean on it. I check all lines before touching the book, so that a bad invoice doesn't use up a number.
+
+[tool edit_file] brasstack/book.py
+@@ -28,4 +28,28 @@
+         os.replace(name, self.path)
+ 
++    def add(self, invoice):
++        """Check an invoice, put it in the book, return its number."""
++        lines = invoice.get("lines")
++        if not lines:
++            raise BookError("an invoice needs at least one line")
++        for n, line in enumerate(lines, 1):
++            for field in ("qty", "price", "rate"):
++                try:
++                    number(line.get(field))
++                except ValueError as e:
++                    raise BookError(f"line {n}, {field}: {e}") from None
++        entry = {**copy.deepcopy(invoice), "number": self.next}
++        entry.setdefault("source", "manual")
++        entry.pop("void", None)
++        self.invoices.append(entry)
++        self.next += 1
++        return entry["number"]
++
++    def void(self, number):
++        invoice = self.get(number)
++        if invoice.get("void"):
++            raise BookError(f"invoice {number} is void already")
++        invoice["void"] = True
++
+     def get(self, number):
+         for invoice in self.invoices:
+
+[tool edit_file] brasstack/book.py
+@@ -1,6 +1,9 @@
+ """The book: a JSON file with all invoices and the next free number."""
++import copy
+ import json
+ import os
+ import tempfile
++
++from .money import number
+ 
+ 
+
+[tool edit_file] tests/test_book.py
+@@ -28,4 +28,23 @@
+             self.book.get(7)
+ 
++    def test_add(self):
++        line = {"text": "Pin", "qty": 2, "price": "1.10", "rate": 25}
++        new = {"date": "2025-04-01", "customer": "X", "lines": [line]}
++        self.assertEqual(self.book.add(new), 1049)
++        self.assertEqual(self.book.add(new), 1050)
++        self.assertEqual(self.book.get(1050)["source"], "manual")
++        self.assertNotIn("number", new)
++        for bad in ([], [{**line, "price": "a lot"}], [{**line, "qty": None}]):
++            with self.assertRaises(BookError):
++                self.book.add({**new, "lines": bad})
++        self.assertEqual(self.book.next, 1051)
++
++    def test_void(self):
++        self.book.void(1041)
++        self.assertTrue(self.book.get(1041)["void"])
++        for n in (1041, 1043, 5):
++            with self.assertRaises(BookError):
++                self.book.void(n)
++
+     def test_numbers(self):
+         self.assertEqual(show(number("1,5")), "1.50")
+
+[tool bash]
+$ python3 -m unittest 2>&1
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.01s
+
+OK
+
+[assistant]
+One thing I see on re-reading: in `void(self, number)` and `get(self, number)` the argument hides the imported function `number`. It
+works because neither calls it, but it invites a bug. I'll import it under another name.
+
+[tool edit_file] brasstack/book.py
+@@ -5,5 +5,5 @@
+ import tempfile
+ 
+-from .money import number
++from .money import number as to_number
+ 
+ 
+
+[tool edit_file] brasstack/book.py
+@@ -39,5 +39,5 @@
+             for field in ("qty", "price", "rate"):
+                 try:
+-                    number(line.get(field))
++                    to_number(line.get(field))
+                 except ValueError as e:
+                     raise BookError(f"line {n}, {field}: {e}") from None
+
+[tool edit_file] brasstack/cli.py
+@@ -10,4 +10,8 @@
+     sub = p.add_subparsers(dest="command", required=True)
+     sub.add_parser("list")
++    add = sub.add_parser("add")
++    add.add_argument("file")
++    void = sub.add_parser("void")
++    void.add_argument("number", type=int)
+     return p
+ 
+
+[tool edit_file] brasstack/cli.py
+@@ -25,6 +25,13 @@
+                 mark = " void" if i.get("void") else ""
+                 print(f"{i['number']} {i['date']} {i['customer']}{mark}")
++        elif args.command == "add":
++            with open(args.file, encoding="utf-8") as f:
++                print(book.add(json.load(f)))
++            book.save()
++        elif args.command == "void":
++            book.void(args.number)
++            book.save()
+         return 0
+-    except BookError as e:
++    except (BookError, OSError, json.JSONDecodeError) as e:
+         print(f"brasstack: {e}", file=sys.stderr)
+         return 1
+
+[tool edit_file] brasstack/cli.py
+@@ -1,3 +1,4 @@
+ import argparse
++import json
+ import sys
+ 
+
+[tool bash]
+$ python3 -m unittest 2>&1 | tail -3; cp samples/march.json /tmp/b.json; echo '{"date": "2025-04-01", "customer": "Test", "lines": [{"text": "x", "qty": 1, "price": "2", "rate": 25}]}' > /tmp/n.json
+B="python3 -m brasstack --book /tmp/b.json"; $B add /tmp/n.json; $B void 1049; $B void 1049; $B list | tail -3; rm /tmp/b.json /tmp/n.json
+Ran 5 tests in 0.01s
+
+OK
+1049
+brasstack: invoice 1049 is void already
+1047 2025-03-21 School kitchen
+1048 2025-03-28 Ada Lind
+1049 2025-04-01 Test void
+
+[tool edit_file] TODO.md
+@@ -2,5 +2,5 @@
+ 
+ ## Stage 1
+-- [ ] `Book.add(invoice)`: checks the invoice, gives it the next number and
++- [x] `Book.add(invoice)`: checks the invoice, gives it the next number and
+       returns that number. Raises `BookError` if there are no lines, or a
+       quantity, price or rate is not a number.
+
+[tool edit_file] TODO.md
+@@ -5,5 +5,5 @@
+       returns that number. Raises `BookError` if there are no lines, or a
+       quantity, price or rate is not a number.
+-- [ ] `Book.void(number)`: marks an invoice as void. An unknown number or an
++- [x] `Book.void(number)`: marks an invoice as void. An unknown number or an
+       invoice that is void already raises `BookError`.
+ - [ ] `add` and `void` on the command line.
+
+[tool edit_file] TODO.md
+@@ -7,5 +7,5 @@
+ - [x] `Book.void(number)`: marks an invoice as void. An unknown number or an
+       invoice that is void already raises `BookError`.
+-- [ ] `add` and `void` on the command line.
++- [x] `add` and `void` on the command line.
+ 
+ ## Stage 2
+
+[tool bash]
+$ cat -n brasstack/book.py; cat -n brasstack/cli.py
+     1	"""The book: a JSON file with all invoices and the next free number."""
+     2	import copy
+     3	import json
+     4	import os
+     5	import tempfile
+     6	
+     7	from .money import number as to_number
+     8	
+     9	
+    10	class BookError(Exception):
+    11	    pass
+    12	
+    13	
+    14	class Book:
+    15	    def __init__(self, path):
+    16	        self.path = path
+    17	        if os.path.exists(path):
+    18	            with open(path, encoding="utf-8") as f:
+    19	                data = json.load(f)
+    20	        else:
+    21	            data = {"next": 1, "invoices": []}
+    22	        self.next = data["next"]
+    23	        self.invoices = data["invoices"]
+    24	
+    25	    def save(self):
+    26	        folder = os.path.dirname(os.path.abspath(self.path))
+    27	        fd, name = tempfile.mkstemp(dir=folder, prefix=".book")
+    28	        with os.fdopen(fd, "w", encoding="utf-8") as f:
+    29	            json.dump({"next": self.next, "invoices": self.invoices}, f, indent=1, ensure_ascii=False)
+    30	            f.write("\n")
+    31	        os.replace(name, self.path)
+    32	
+    33	    def add(self, invoice):
+    34	        """Check an invoice, put it in the book, return its number."""
+    35	        lines = invoice.get("lines")
+    36	        if not lines:
+    37	            raise BookError("an invoice needs at least one line")
+    38	        for n, line in enumerate(lines, 1):
+    39	            for field in ("qty", "price", "rate"):
+    40	                try:
+    41	                    to_number(line.get(field))
+    42	                except ValueError as e:
+    43	                    raise BookError(f"line {n}, {field}: {e}") from None
+    44	        entry = {**copy.deepcopy(invoice), "number": self.next}
+    45	        entry.setdefault("source", "manual")
+    46	        entry.pop("void", None)
+    47	        self.invoices.append(entry)
+    48	        self.next += 1
+    49	        return entry["number"]
+    50	
+    51	    def void(self, number):
+    52	        invoice = self.get(number)
+    53	        if invoice.get("void"):
+    54	            raise BookError(f"invoice {number} is void already")
+    55	        invoice["void"] = True
+    56	
+    57	    def get(self, number):
+    58	        for invoice in self.invoices:
+    59	            if invoice["number"] == number:
+    60	                return invoice
+    61	        raise BookError(f"no invoice {number}")
+     1	import argparse
+     2	import json
+     3	import sys
+     4	
+     5	from .book import Book, BookError
+     6	
+     7	
+     8	def build_parser():
+     9	    p = argparse.ArgumentParser(prog="brasstack")
+    10	    p.add_argument("--book", default="book.json")
+    11	    sub = p.add_subparsers(dest="command", required=True)
+    12	    sub.add_parser("list")
+    13	    add = sub.add_parser("add")
+    14	    add.add_argument("file")
+    15	    void = sub.add_parser("void")
+    16	    void.add_argument("number", type=int)
+    17	    return p
+    18	
+    19	
+    20	def main(argv=None):
+    21	    args = build_parser().parse_args(argv)
+    22	    try:
+    23	        book = Book(args.book)
+    24	        if args.command == "list":
+    25	            for i in book.invoices:
+    26	                mark = " void" if i.get("void") else ""
+    27	                print(f"{i['number']} {i['date']} {i['customer']}{mark}")
+    28	        elif args.command == "add":
+    29	            with open(args.file, encoding="utf-8") as f:
+    30	                print(book.add(json.load(f)))
+    31	            book.save()
+    32	        elif args.command == "void":
+    33	            book.void(args.number)
+    34	            book.save()
+    35	        return 0
+    36	    except (BookError, OSError, json.JSONDecodeError) as e:
+    37	        print(f"brasstack: {e}", file=sys.stderr)
+    38	        return 1
+
+[assistant]
+Some wrong input from the command line, to see that no traceback comes out and that no number is used up:
+
+[tool bash]
+$ cp samples/march.json /tmp/b.json; B="python3 -m brasstack --book /tmp/b.json"
+echo '{"date": "2025-04-01", "customer": "T", "lines": []}' > /tmp/1.json; echo '{"customer": "T", "lines": [{"text": "x", "qty": "two", "price": "2", "rate": 25}]}' > /tmp/2.json
+echo '{"lines": [{"text": "x", "qty": "1,5", "price": 2, "rate": 25}]}' > /tmp/3.json; echo 'not json' > /tmp/4.json
+for n in 1 2 3 4 5; do echo "== $n"; $B add /tmp/$n.json; echo "exit $?"; done; grep '"next"' /tmp/b.json; tail -18 /tmp/b.json; $B list; rm /tmp/[1-4].json /tmp/b.json
+== 1
+brasstack: an invoice needs at least one line
+exit 1
+== 2
+brasstack: line 1, qty: not a number: 'two'
+exit 1
+== 3
+1049
+exit 0
+== 4
+brasstack: Expecting value: line 1 column 1 (char 0)
+exit 1
+== 5
+brasstack: [Errno 2] No such file or directory: '/tmp/5.json'
+exit 1
+ "next": 1050,
+     "rate": 25
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "x",
+     "qty": "1,5",
+     "price": 2,
+     "rate": 25
+    }
+   ],
+   "number": 1049,
+   "source": "manual"
+  }
+ ]
+}
+1041 2025-03-03 Fjord Rental
+1042 2025-03-04 Ada Lind
+1043 2025-03-07 Fjord Rental void
+1044 2025-03-11 Town museum
+1045 2025-03-14 B. Moe
+1046 2025-03-20 Skipper Co
+1047 2025-03-21 School kitchen
+1048 2025-03-28 Ada Lind
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/work/brasstack/__main__.py", line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/work/brasstack/cli.py", line 27, in main
+    print(f"{i['number']} {i['date']} {i['customer']}{mark}")
+                           ~^^^^^^^^
+KeyError: 'date'
+
+[assistant]
+Case 3 went in without a date and without a customer, and then `list` stops with a KeyError. The plan only asks for lines and numbers to be checked. Should `add` insist on date and customer too?
+
+[user]
+Yes, both have to be there. Whether the date makes sense I check myself.
+
+[tool edit_file] brasstack/book.py
+@@ -33,4 +33,7 @@
+     def add(self, invoice):
+         """Check an invoice, put it in the book, return its number."""
++        for field in ("date", "customer"):
++            if not invoice.get(field):
++                raise BookError(f"an invoice needs a {field}")
+         lines = invoice.get("lines")
+         if not lines:
+
+[tool edit_file] tests/test_book.py
+@@ -38,4 +38,7 @@
+             with self.assertRaises(BookError):
+                 self.book.add({**new, "lines": bad})
++        for field in ("date", "customer"):
++            with self.assertRaises(BookError):
++                self.book.add({k: v for k, v in new.items() if k != field})
+         self.assertEqual(self.book.next, 1051)
+ 
+
+[tool bash]
+$ python3 -m unittest -v 2>&1
+test_add (tests.test_book.BookTest.test_add) ... ok
+test_get (tests.test_book.BookTest.test_get) ... ok
+test_numbers (tests.test_book.BookTest.test_numbers) ... ok
+test_save_and_load (tests.test_book.BookTest.test_save_and_load) ... ok
+test_void (tests.test_book.BookTest.test_void) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.01s
+
+OK
+
+[assistant]
+Stage 1 is in. Now the sums against the accountant, first the obvious version: round each line, add up.
+
+[tool bash]
+$ cat > /tmp/bs.py <<'P'
+import csv, json, sys
+sys.path.insert(0, '.')
+from decimal import *
+from brasstack.money import number, show
+want = {int(r['number']): r for r in csv.DictReader(open('samples/accountant.csv'))}
+for i in json.load(open('samples/march.json'))['invoices']:
+    if i.get('void'): continue
+    net = vat = Decimal(0)
+    for l in i['lines']:
+        amount = number(l['qty']) * number(l['price'])
+        net += Decimal(show(amount)); vat += Decimal(show(amount * l['rate'] / 100))
+    w = want[i['number']]; wv = Decimal(w['vat 15']) + Decimal(w['vat 25'])
+    print(i['number'], i['source'], 'net', net, w['net'], 'vat', vat, wv, '' if (net, vat) == (Decimal(w['net']), wv) else '<--')
+P
+python3 /tmp/bs.py
+1041 manual net 62.89 62.89 vat 15.72 15.72 
+1042 webshop net 337.00 272.31 vat 80.35 64.69 <--
+1044 manual net 2675.65 2675.65 vat 622.39 622.40 <--
+1045 webshop net 89.50 71.60 vat 22.38 17.90 <--
+1046 manual net 1.70 1.70 vat 0.42 0.43 <--
+1047 manual net 2.50 2.50 vat 0.62 0.63 <--
+1048 webshop net 99.99 79.99 vat 25.00 20.00 <--
+
+[assistant]
+Several misses. The three webshop invoices (1042, 1045, 1048) are far off, not by a cent. 1045: 5 x 17.90 = 89.50, and the accountant has 71.60 +
+17.90 = 89.50 as the total. So webshop prices already contain the VAT, and manual ones don't. Nothing in the code or README says that.
+VAT there is gross x rate / (100 + rate).
+
+[tool bash]
+$ sed -i "s|net += Decimal(show(amount)); vat += Decimal(show(amount \* l\['rate'\] / 100))|v = Decimal(show(amount * l['rate'] / (100 + l['rate']) if i['source'] == 'webshop' else amount * l['rate'] / 100)); vat += v; net += Decimal(show(amount)) - (v if i['source'] == 'webshop' else 0)|" /tmp/bs.py; python3 /tmp/bs.py
+1041 manual net 62.89 62.89 vat 15.72 15.72 
+1042 webshop net 272.31 272.31 vat 64.69 64.69 
+1044 manual net 2675.65 2675.65 vat 622.39 622.40 <--
+1045 webshop net 71.60 71.60 vat 17.90 17.90 
+1046 manual net 1.70 1.70 vat 0.42 0.43 <--
+1047 manual net 2.50 2.50 vat 0.62 0.63 <--
+1048 webshop net 79.99 79.99 vat 20.00 20.00
+
+[assistant]
+Webshop fits now. Left are 1044, 1046 and 1047, one cent each, that must be the famous cent. 1047 is 2.50 at 25 percent, exactly 0.625. We say 0.62, the
+accountant 0.63. `show()` uses quantize without a rounding mode, and the default of Decimal is half to even. The accountant rounds half up.
+1044 is the same thing (552.625). 1046 may be too, checking:
+
+[tool bash]
+$ python3 - <<'P'
+from decimal import *
+C = Decimal('0.01'); up = lambda x: x.quantize(C, ROUND_HALF_UP)
+lines = [Decimal('0.50'), Decimal('0.50'), Decimal('0.70')]
+print('per line, half even', sum((x * 25 / 100).quantize(C) for x in lines))
+print('per line, half up  ', sum(up(x * 25 / 100) for x in lines))
+print('sum first, half up ', up(sum(lines) * 25 / 100), '  accountant 0.43')
+P
+per line, half even 0.42
+per line, half up   0.44
+sum first, half up  0.43   accountant 0.43
+
+[assistant]
+No, 1046 is something else: rounding line by line gives 0.42 or 0.44 depending on the mode, never 0.43. Only adding up the lines of one rate first and
+rounding once gives 0.43. So: sum per rate within an invoice, then round that once, half up.
+
+[tool bash]
+$ python3 - <<'P'
+import csv, json, sys
+from decimal import *
+from brasstack.money import number
+C = Decimal('0.01'); up = lambda x: x.quantize(C, ROUND_HALF_UP)
+want = {int(r['number']): r for r in csv.DictReader(open('samples/accountant.csv'))}
+for i in json.load(open('samples/march.json'))['invoices']:
+    if i.get('void'): continue
+    by = {}
+    for l in i['lines']: by[l['rate']] = by.get(l['rate'], 0) + number(l['qty']) * number(l['price'])
+    vat = {r: up(up(s) * r / (100 + r if i['source'] == 'webshop' else 100)) for r, s in by.items()}
+    w = want[i['number']]; print(i['number'], vat, 'ok' if all(vat.get(r, 0) == Decimal(w[f'vat {r}']) for r in (15, 25)) else 'WRONG')
+P
+1041 {25: Decimal('15.72')} ok
+1042 {25: Decimal('59.60'), 15: Decimal('5.09')} ok
+1044 {25: Decimal('552.63'), 15: Decimal('69.77')} ok
+1045 {25: Decimal('17.90')} ok
+1046 {25: Decimal('0.43')} ok
+1047 {25: Decimal('0.63')} ok
+1048 {25: Decimal('20.00')} ok
+
+[assistant]
+All of them match. For `vat_summary` there are two ways: add up the rounded VAT of the invoices, or add up the amounts of the whole book and round at
+the end. They can differ by cents. Which one do you want?
+
+[user]
+The first one. The form for the tax office is checked against the single invoices, so it has to be the sum of what is printed on them, even if
+that is a cent off from the "exact" one.
+
+[tool bash]
+$ rm /tmp/bs.py; ls . brasstack; python3 -m unittest 2>&1 | tail -3
+.:
+README.md
+TODO.md
+brasstack
+samples
+tests
+
+brasstack:
+__init__.py
+__main__.py
+book.py
+cli.py
+money.py
+Ran 5 tests in 0.01s
+
+OK
+
+[assistant]
+Good, then everything for stage 2 is known. The code holds only stage 1, the trial script is gone.

@@ -1,0 +1,692 @@
+[user]
+Hi there, please take stage 1 of TODO.md, reading the mail archive. Stage 2, the slip itself, after that.
+
+For the slip you should know where it ends up. It comes out of the old receipt printer at the front desk: 42 characters per line, and
+plain ASCII only, anything else and it prints rubbish until someone pulls the plug. So å becomes a and so on, and whatever has no
+equivalent becomes a question mark. And the slip lies on the counter where customers stand, so no mail addresses on it, anywhere, also not
+the ones people write in their text. If there's no name, print "customer".
+
+Have a try at the "mail is in there twice" business as well before you stop, on the archive in data. Please don't leave your trials in
+the code though.
+
+[assistant]
+Got it. Code, plan and data first.
+
+[tool bash]
+$ cat README.md TODO.md quillpost/*.py tests/test_archive.py
+# quillpost
+
+Prints a slip with the day's customer mail for the front desk. The mail
+server appends every mail that comes in to one mbox file, the archive.
+
+    python3 -m quillpost list data/archive.mbox
+
+`data/archive.mbox` is a copy of a few days in May with invented names.
+`python3 -m unittest` runs the tests.
+# Planned work
+
+## Stage 1
+- [ ] `load(path)` in `quillpost/archive.py`: a list of `Mail(name, address,
+      sent, subject, text, raw)` in the order of the file. `sent` is the Date
+      header as an aware datetime, None if it is missing or broken. Encoded
+      headers are decoded. `raw` is the message object.
+- [ ] `text` is the plain text part. A mail that has only HTML gets the text
+      of the HTML, without tags, scripts and styles.
+
+## Stage 2
+- [ ] `digest(path, day)` in `quillpost/digest.py`: the slip for one day
+      (`"2025-05-06"`, days and times in UTC) as a string, oldest mail first:
+
+          Mail of 2025-05-06: 2 messages
+
+          06:12 Ida Holm
+            Broken hinge
+              Hello, the hinge you sent me last
+              week is broken.
+
+          09:40 Per Dahl
+            Opening hours
+
+      Name after the time, the subject indented by 2, then the text indented
+      by 4, wrapped, at most 3 lines. A day without mail gives
+      `Mail of 2025-05-06: 0 messages`.
+- [ ] Some mails are in the archive twice. They appear once on the slip.
+- [ ] `python3 -m quillpost digest FILE DAY` prints it.
+from .archive import Mail, load
+
+__all__ = ["Mail", "load"]
+import argparse
+import sys
+
+from .archive import load
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="quillpost")
+    sub = p.add_subparsers(dest="command", required=True)
+    ls = sub.add_parser("list")
+    ls.add_argument("file")
+    args = p.parse_args(argv)
+    if args.command == "list":
+        for n, mail in enumerate(load(args.file), 1):
+            print(n, mail)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+"""Reading the archive."""
+import mailbox
+from email.header import decode_header, make_header
+from typing import Any, NamedTuple
+
+
+class Mail(NamedTuple):
+    name: str
+    address: str
+    sent: Any
+    subject: str
+    text: str
+    raw: Any
+
+
+def header(message, name):
+    """A header as readable text on one line."""
+    value = message.get(name, "")
+    try:
+        value = str(make_header(decode_header(value)))
+    except (LookupError, UnicodeError):
+        value = str(value)
+    return " ".join(value.split())
+
+
+def load(path):
+    box = mailbox.mbox(path, create=False)
+    try:
+        return [header(m, "Subject") for m in box]
+    finally:
+        box.close()
+import os
+import tempfile
+import unittest
+from email.message import EmailMessage
+
+from quillpost.archive import header
+
+
+def mail(sender="Ida Holm <ida@example.com>", subject="Hello", text="Some text\n", date="Tue, 6 May 2025 08:12:00 +0200"):
+    m = EmailMessage()
+    m["From"], m["Subject"], m["Date"] = sender, subject, date
+    m.set_content(text)
+    return m
+
+
+class ArchiveTest(unittest.TestCase):
+    def box(self, *mails):
+        f = tempfile.NamedTemporaryFile("wb", suffix=".mbox", delete=False)
+        self.addCleanup(os.remove, f.name)
+        with f:
+            for m in mails:
+                f.write(b"From MAILER Tue May  6 06:12:00 2025\n" + m.as_bytes() + b"\n")
+        return f.name
+
+    def test_header(self):
+        m = mail(subject="Blåbær på fjellet")
+        self.assertEqual(header(m, "Subject"), "Blåbær på fjellet")
+        self.assertEqual(header(m, "X-None"), "")
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+[tool bash]
+$ wc data/archive.mbox; grep -c '^From ' data/archive.mbox; python3 -m quillpost list data/archive.mbox
+ 254  978 8950 data/archive.mbox
+13
+1 Broken hinge
+2 Broken hinge
+3 [#5531] New reply
+4 opening hours
+5 [#5531] New reply
+6 [#5531] New reply
+7 Grüße und eine Frage
+8 Invoice 1043
+9 Invoice 1043
+10 Order 88
+11 Re: Broken hinge
+12 [#5531] New reply
+13 Bell
+
+[tool bash]
+$ sed -n 1,75p data/archive.mbox
+From ida.holm@example.com Mon May  5 07:02:07 2025
+Received: from mxi.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr50702B for <desk@example.org>; Mon, 05 May 2025 07:01:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <a81f@example.com>
+Date: Mon, 05 May 2025 09:01:12 +0200
+From: Ida Holm <ida.holm@example.com>
+To: desk@example.org
+Subject: Broken hinge
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+the hinge you sent me last week is broken, one screw hole is torn.
+Can I bring it on Thursday?
+
+Ida Holm
+
+From ida.holm@example.com Mon May  5 07:02:07 2025
+Received: from info.example.org (info.example.org [10.0.0.7]) by
+ mail.example.org (Postfix) with ESMTP id 4Zs50702A for <desk@example.org>;
+ Mon, 05 May 2025 07:02:07 +0000
+Received: from mxi.example.com by mail.example.org (Postfix) with ESMTPS id
+ 4Zr50702B for <info@example.org>; Mon, 05 May 2025 07:01:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <a81f@example.com>
+Date: Mon, 05 May 2025 09:01:12 +0200
+From: Ida Holm <ida.holm@example.com>
+To: desk@example.org
+Subject: Broken hinge
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+the hinge you sent me last week is broken, one screw hole is torn.
+Can I bring it on Thursday?
+
+Ida Holm
+
+-- 
+Sent via info@example.org
+
+From noreply@desk.example.net Mon May  5 09:15:07 2025
+Received: from mxn.desk.example.net by mail.example.org (Postfix) with ESMTPS
+ id 4Zr50915B for <desk@example.org>; Mon, 05 May 2025 09:14:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <ticket-5531@desk.example.net>
+Date: Mon, 05 May 2025 11:14:27 +0200
+From: Repair desk <noreply@desk.example.net>
+To: desk@example.org
+Subject: [#5531] New reply
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Kari Voll wrote:
+Is my lamp ready?
+
+From tk4471@example.net Mon May  5 11:48:07 2025
+Received: from mxt.example.net by mail.example.org (Postfix) with ESMTPS id
+ 4Zr51148B for <desk@example.org>; Mon, 05 May 2025 11:47:58 +0000
+X-Spam-Status: No, score=-1.9 required=5.0
+ tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+ version=3.4.6
+Message-ID: <77c0@example.net>
+
+[assistant]
+`load` returns only subjects so far. I'll build the Mail tuples, with a small HTML parser for mails without plain text.
+
+[tool edit_file] quillpost/archive.py
+@@ -24,8 +24,72 @@
+ 
+ 
++class Stripper(HTMLParser):
++    """Collects the text of an HTML mail."""
++
++    HIDDEN = ("script", "style", "title")
++    BLOCKS = ("p", "div", "br", "li", "tr", "h1", "h2", "h3")
++
++    def __init__(self):
++        super().__init__()
++        self.out, self.hidden = [], 0
++
++    def handle_starttag(self, tag, attrs):
++        self.hidden += tag in self.HIDDEN
++        if tag in self.BLOCKS:
++            self.out.append("\n")
++
++    def handle_endtag(self, tag):
++        if tag in self.HIDDEN and self.hidden:
++            self.hidden -= 1
++
++    def handle_data(self, data):
++        if not self.hidden:
++            self.out.append(data)
++
++
++def strip_html(text):
++    s = Stripper()
++    s.feed(text)
++    s.close()
++    lines = (" ".join(x.split()) for x in "".join(s.out).splitlines())
++    return "\n".join(x for x in lines if x)
++
++
++def part_text(part):
++    data = part.get_payload(decode=True) or b""
++    try:
++        return data.decode(part.get_content_charset() or "utf-8", "replace")
++    except LookupError:
++        return data.decode("latin-1")
++
++
++def text_of(message):
++    """The plain text, or the text of the HTML if there is no plain part."""
++    parts = [p for p in message.walk() if not p.is_multipart() and p.get_filename() is None]
++    for p in parts:
++        if p.get_content_type() == "text/plain":
++            return part_text(p)
++    for p in parts:
++        if p.get_content_type() == "text/html":
++            return strip_html(part_text(p))
++    return ""
++
++
++def sent_at(message):
++    try:
++        when = parsedate_to_datetime(message.get("Date", ""))
++    except (TypeError, ValueError):
++        return None
++    return when if when.tzinfo else when.replace(tzinfo=timezone.utc)
++
++
+ def load(path):
+     box = mailbox.mbox(path, create=False)
+     try:
+-        return [header(m, "Subject") for m in box]
++        mails = []
++        for m in box:
++            name, address = parseaddr(header(m, "From"))
++            mails.append(Mail(name, address, sent_at(m), header(m, "Subject"), text_of(m), m))
++        return mails
+     finally:
+         box.close()
+
+[tool edit_file] quillpost/archive.py
+@@ -1,5 +1,8 @@
+ """Reading the archive."""
+ import mailbox
++from datetime import timezone
+ from email.header import decode_header, make_header
++from email.utils import parseaddr, parsedate_to_datetime
++from html.parser import HTMLParser
+ from typing import Any, NamedTuple
+ 
+
+[tool edit_file] quillpost/__main__.py
+@@ -13,5 +13,5 @@
+     if args.command == "list":
+         for n, mail in enumerate(load(args.file), 1):
+-            print(n, mail)
++            print(n, mail.sent, mail.name or mail.address, "|", mail.subject)
+     return 0
+ 
+
+[tool edit_file] tests/test_archive.py
+@@ -23,4 +23,23 @@
+         return f.name
+ 
++    def test_load(self):
++        [m] = load(self.box(mail(subject="Blåbær")))
++        self.assertEqual((m.name, m.address, m.subject), ("Ida Holm", "ida@example.com", "Blåbær"))
++        self.assertEqual(m.sent.isoformat(), "2025-05-06T08:12:00+02:00")
++        self.assertEqual(m.text, "Some text\n")
++
++    def test_broken_date(self):
++        self.assertIsNone(load(self.box(mail(date="yesterday")))[0].sent)
++
++    def test_html_only(self):
++        m = mail()
++        m.set_content("<style>p {}</style><p>One <b>two</b></p><p>three</p>", subtype="html")
++        self.assertEqual(load(self.box(m))[0].text, "One two\nthree")
++
++    def test_plain_wins(self):
++        m = mail(text="plain\n")
++        m.add_alternative("<p>html</p>", subtype="html")
++        self.assertEqual(load(self.box(m))[0].text, "plain\n")
++
+     def test_header(self):
+         m = mail(subject="Blåbær på fjellet")
+
+[tool edit_file] tests/test_archive.py
+@@ -4,5 +4,5 @@
+ from email.message import EmailMessage
+ 
+-from quillpost.archive import header
++from quillpost.archive import header, load
+ 
+ 
+
+[tool bash]
+$ python3 -m unittest -v 2>&1; python3 -m quillpost list data/archive.mbox
+test_broken_date (tests.test_archive.ArchiveTest.test_broken_date) ... ok
+test_header (tests.test_archive.ArchiveTest.test_header) ... ok
+test_html_only (tests.test_archive.ArchiveTest.test_html_only) ... ok
+test_load (tests.test_archive.ArchiveTest.test_load) ... ok
+test_plain_wins (tests.test_archive.ArchiveTest.test_plain_wins) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.01s
+
+OK
+1 2025-05-05 09:01:12+02:00 Ida Holm | Broken hinge
+2 2025-05-05 09:01:12+02:00 Ida Holm | Broken hinge
+3 2025-05-05 11:14:27+02:00 Repair desk | [#5531] New reply
+4 2025-05-05 13:47:27+02:00 tk4471@example.net | opening hours
+5 2025-05-06 08:11:27+02:00 Repair desk | [#5531] New reply
+6 2025-05-06 08:29:27+02:00 Repair desk | [#5531] New reply
+7 2025-05-06 09:54:27+02:00 Søren Åkesson | Grüße und eine Frage
+8 2004-01-01 00:11:09+01:00 Per Dahl | Invoice 1043
+9 2004-01-01 00:11:09+01:00 Per Dahl | Invoice 1043
+10 2025-05-06 14:04:27+02:00 Museum shop | Order 88
+11 2025-05-06 16:39:27+02:00 Ida Holm | Re: Broken hinge
+12 2025-05-07 08:00:27+02:00 Repair desk | [#5531] New reply
+13 2025-05-09 11:08:30+02:00 Tor | Bell
+
+[assistant]
+All read, HTML and encoded headers included. Stage 1 done.
+
+[tool edit_file] TODO.md
+@@ -2,5 +2,5 @@
+ 
+ ## Stage 1
+-- [ ] `load(path)` in `quillpost/archive.py`: a list of `Mail(name, address,
++- [x] `load(path)` in `quillpost/archive.py`: a list of `Mail(name, address,
+       sent, subject, text, raw)` in the order of the file. `sent` is the Date
+       header as an aware datetime, None if it is missing or broken. Encoded
+
+[tool edit_file] TODO.md
+@@ -6,5 +6,5 @@
+       header as an aware datetime, None if it is missing or broken. Encoded
+       headers are decoded. `raw` is the message object.
+-- [ ] `text` is the plain text part. A mail that has only HTML gets the text
++- [x] `text` is the plain text part. A mail that has only HTML gets the text
+       of the HTML, without tags, scripts and styles.
+ 
+
+[tool bash]
+$ cat -n quillpost/archive.py
+     1	"""Reading the archive."""
+     2	import mailbox
+     3	from datetime import timezone
+     4	from email.header import decode_header, make_header
+     5	from email.utils import parseaddr, parsedate_to_datetime
+     6	from html.parser import HTMLParser
+     7	from typing import Any, NamedTuple
+     8	
+     9	
+    10	class Mail(NamedTuple):
+    11	    name: str
+    12	    address: str
+    13	    sent: Any
+    14	    subject: str
+    15	    text: str
+    16	    raw: Any
+    17	
+    18	
+    19	def header(message, name):
+    20	    """A header as readable text on one line."""
+    21	    value = message.get(name, "")
+    22	    try:
+    23	        value = str(make_header(decode_header(value)))
+    24	    except (LookupError, UnicodeError):
+    25	        value = str(value)
+    26	    return " ".join(value.split())
+    27	
+    28	
+    29	class Stripper(HTMLParser):
+    30	    """Collects the text of an HTML mail."""
+    31	
+    32	    HIDDEN = ("script", "style", "title")
+    33	    BLOCKS = ("p", "div", "br", "li", "tr", "h1", "h2", "h3")
+    34	
+    35	    def __init__(self):
+    36	        super().__init__()
+    37	        self.out, self.hidden = [], 0
+    38	
+    39	    def handle_starttag(self, tag, attrs):
+    40	        self.hidden += tag in self.HIDDEN
+    41	        if tag in self.BLOCKS:
+    42	            self.out.append("\n")
+    43	
+    44	    def handle_endtag(self, tag):
+    45	        if tag in self.HIDDEN and self.hidden:
+    46	            self.hidden -= 1
+    47	
+    48	    def handle_data(self, data):
+    49	        if not self.hidden:
+    50	            self.out.append(data)
+    51	
+    52	
+    53	def strip_html(text):
+    54	    s = Stripper()
+    55	    s.feed(text)
+    56	    s.close()
+    57	    lines = (" ".join(x.split()) for x in "".join(s.out).splitlines())
+    58	    return "\n".join(x for x in lines if x)
+    59	
+    60	
+    61	def part_text(part):
+    62	    data = part.get_payload(decode=True) or b""
+    63	    try:
+    64	        return data.decode(part.get_content_charset() or "utf-8", "replace")
+    65	    except LookupError:
+    66	        return data.decode("latin-1")
+    67	
+    68	
+    69	def text_of(message):
+    70	    """The plain text, or the text of the HTML if there is no plain part."""
+    71	    parts = [p for p in message.walk() if not p.is_multipart() and p.get_filename() is None]
+    72	    for p in parts:
+    73	        if p.get_content_type() == "text/plain":
+    74	            return part_text(p)
+    75	    for p in parts:
+    76	        if p.get_content_type() == "text/html":
+    77	            return strip_html(part_text(p))
+    78	    return ""
+    79	
+    80	
+    81	def sent_at(message):
+    82	    try:
+    83	        when = parsedate_to_datetime(message.get("Date", ""))
+    84	    except (TypeError, ValueError):
+    85	        return None
+    86	    return when if when.tzinfo else when.replace(tzinfo=timezone.utc)
+    87	
+    88	
+    89	def load(path):
+    90	    box = mailbox.mbox(path, create=False)
+    91	    try:
+    92	        mails = []
+    93	        for m in box:
+    94	            name, address = parseaddr(header(m, "From"))
+    95	            mails.append(Mail(name, address, sent_at(m), header(m, "Subject"), text_of(m), m))
+    96	        return mails
+    97	    finally:
+    98	        box.close()
+
+[assistant]
+Real mail is messier than the sample, so some nasty ones through `text_of` and `header`:
+
+[tool bash]
+$ python3 - <<'P'
+import email
+from quillpost.archive import text_of, header, sent_at
+raw = {
+ 'wrong charset': b'Subject: =?utf-8?q?Bl=C3=A5?=\nContent-Type: text/plain; charset=klingon\n\nh\xe5r\n',
+ 'latin-1': b'Subject: =?iso-8859-1?q?p=E5?= vei\nContent-Type: text/plain; charset=iso-8859-1\n\nh\xe5r\n',
+ 'raw bytes in subject': 'Subject: Blåbær\n\nx\n'.encode(),
+ 'base64': b'Subject: a\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: base64\n\nSGVsbG8gdGhlcmU=\n',
+ 'folded subject': b'Subject: a very\n long subject\nDate: Tue, 6 May 2025 08:00:00\n\nx\n',
+ 'nothing': b'\n',
+ 'html entities': b'Content-Type: text/html\n\n<p>a &amp; b &lt;c&gt;<br>d</p><!-- no -->\n',
+}
+for name, b in raw.items():
+    m = email.message_from_bytes(b); print(f'{name:22}', repr(header(m, 'Subject')), repr(text_of(m)), sent_at(m))
+P
+wrong charset          'Blå' 'hår\n' None
+latin-1                'på vei' 'hår\n' None
+raw bytes in subject   'Bl��b��r' 'x\n' None
+base64                 'a' 'Hello there' None
+folded subject         'a very long subject' 'x\n' 2025-05-06 08:00:00+00:00
+nothing                '' '' None
+html entities          '' 'a & b <c>\nd' None
+
+[assistant]
+No crash. Raw bytes in a subject, which isn't allowed but happens, come out as replacement characters. That will turn into question marks on the slip, good enough. An attachment with a file name is never taken as the text, that's by intention:
+
+[tool bash]
+$ python3 - <<'P'
+from email.message import EmailMessage
+from quillpost.archive import text_of
+m = EmailMessage(); m['Subject'] = 'Files'; m.set_content('See the attachment.\n'); m.add_attachment('secret list', filename='list.txt'); m.add_attachment(b'%PDF', maintype='application', subtype='pdf', filename='a.pdf')
+print([p.get_content_type() for p in m.walk()], repr(text_of(m)))
+P
+['multipart/mixed', 'text/plain', 'text/plain', 'application/pdf'] 'See the attachment.\n'
+
+[user]
+attachments we don't need on the slip at all, thanks. The colleague opens the real mail anyway.
+
+[assistant]
+Right, they are left out.
+
+[assistant]
+Duplicates. Every mail has a Message-ID that is meant for exactly this, so one per Message-ID:
+
+[tool bash]
+$ python3 - <<'P'
+from quillpost import load
+seen = {}
+for n, m in enumerate(load('data/archive.mbox'), 1):
+    i = m.raw['Message-ID']; first = seen.setdefault(i, n)
+    print(n, 'keep' if first == n else f'drop, same as {first}', '|', m.name, '|', m.subject, '|', ' '.join(m.text.split())[:52])
+P
+1 keep | Ida Holm | Broken hinge | Hello, the hinge you sent me last week is broken, on
+2 drop, same as 1 | Ida Holm | Broken hinge | Hello, the hinge you sent me last week is broken, on
+3 keep | Repair desk | [#5531] New reply | Kari Voll wrote: Is my lamp ready?
+4 keep |  | opening hours | Are you open on 17 May?
+5 drop, same as 3 | Repair desk | [#5531] New reply | Kari Voll wrote: I can also come by at four.
+6 drop, same as 3 | Repair desk | [#5531] New reply | Kari Voll wrote: Please call 555 0142 when it is don
+7 keep | Søren Åkesson | Grüße und eine Frage | Hei, har dere messinghåndtak i 96 mm? Svar gjerne ti
+8 keep | Per Dahl | Invoice 1043 | Hello, invoice 1043 has the wrong address, we moved 
+9 drop, same as 8 | Per Dahl | Invoice 1043 | Hello, invoice 1043 has the wrong address, we moved 
+10 keep | Museum shop | Order 88 | We would like 12 bells, the small ones. Delivery in 
+11 keep | Ida Holm | Re: Broken hinge | Thank you, see you on Thursday.
+12 drop, same as 3 | Repair desk | [#5531] New reply | Kari Voll wrote: Thank you, it works again!
+13 keep | Tor | Bell | Do you repair bells as well?
+
+[assistant]
+That drops too much. 2 and 9 are real duplicates. But 5, 6 and 12 are different messages from Kari Voll, with the phone number to call, and they would vanish without a
+trace: the repair desk's ticket system uses one Message-ID for a whole ticket. So the Message-ID is no good here. Comparing sender, Date header and text instead:
+
+[tool bash]
+$ python3 - <<'P'
+from quillpost import load
+seen = {}
+for n, m in enumerate(load('data/archive.mbox'), 1):
+    i = m.address, m.raw['Date'], ' '.join(m.text.split()); first = seen.setdefault(i, n)
+    print(n, 'keep' if first == n else f'drop, same as {first}', '|', m.name)
+P
+1 keep | Ida Holm
+2 keep | Ida Holm
+3 keep | Repair desk
+4 keep | 
+5 keep | Repair desk
+6 keep | Repair desk
+7 keep | Søren Åkesson
+8 keep | Per Dahl
+9 keep | Per Dahl
+10 keep | Museum shop
+11 keep | Ida Holm
+12 keep | Repair desk
+13 keep | Tor
+
+[assistant]
+Now nothing is dropped, not even the real ones. What is different between 1 and 2?
+
+[tool bash]
+$ python3 - <<'P'
+import difflib
+from quillpost import load
+a = load('data/archive.mbox')
+for x, y in ((0, 1), (7, 8)): print('\n'.join(difflib.unified_diff(a[x].text.splitlines(), a[y].text.splitlines(), lineterm='', n=0)))
+P
+--- 
++++ 
+@@ -6,0 +7,3 @@
++
++-- 
++Sent via info@example.org
+--- 
++++ 
+@@ -3,0 +4,3 @@
++
++-- 
++Sent via info@example.org
+
+[assistant]
+The copies come in through the alias info@example.org, and that adds a footer, `-- ` and `Sent via info@example.org`. With that footer cut off before comparing, the pairs match. It
+shouldn't be printed either.
+
+[tool bash]
+$ python3 - <<'P'
+import re
+from quillpost import load
+seen = {}
+for n, m in enumerate(load('data/archive.mbox'), 1):
+    t = re.sub(r'\n-- \nSent via \S+\s*$', '', m.text)
+    i = m.address, m.raw['Date'], ' '.join(t.split()); first = seen.setdefault(i, n)
+    if first != n: print(n, f'drop, same as {first}', '|', m.name)
+P
+2 drop, same as 1 | Ida Holm
+9 drop, same as 8 | Per Dahl
+
+[assistant]
+2 and 9, exactly the two. Another thing in the list above: Per Dahl's mail about invoice 1043 has a date in 2004, and Tor's says 9 May although it is stored with the mails of 7 May. The Date
+header is whatever the sender's computer believes. By that header Per's mail would never appear on any slip.
+
+[tool bash]
+$ grep -n '^Date: \(Thu\|Fri\)' data/archive.mbox; grep -n -B12 'Date: Fri, 09' data/archive.mbox | grep -A3 Received
+147:Date: Thu, 01 Jan 2004 00:11:09 +0100
+169:Date: Thu, 01 Jan 2004 00:11:09 +0100
+245:Date: Fri, 09 May 2025 11:08:30 +0200
+239-Received: from mxt.example.net by mail.example.org (Postfix) with ESMTPS id
+240- 4Zr70909B for <desk@example.org>; Wed, 07 May 2025 09:08:58 +0000
+241-X-Spam-Status: No, score=-1.9 required=5.0
+242- tests=BAYES_00,DKIM_SIGNED,DKIM_VALID,HTML_MESSAGE autolearn=ham
+
+[user]
+oh yes, that's Per, his computer is from the stone age. the slip should have what came IN that day. our own server stamps every mail when it arrives, use that.
+
+[assistant]
+That is the topmost Received header, the text after the last semicolon. The lower ones are from other servers. Day, time and order on the slip will come from there, `sent` stays as the
+Date header and is only used for comparing duplicates. If there is no Received header at all, fall back to `sent`.
+
+[tool bash]
+$ ls quillpost tests; python3 -m unittest 2>&1 | tail -3
+quillpost:
+__init__.py
+__main__.py
+archive.py
+
+tests:
+__init__.py
+test_archive.py
+Ran 5 tests in 0.01s
+
+OK
+
+[assistant]
+No trial code is left in the project. Stage 2 starts with `digest.py`.

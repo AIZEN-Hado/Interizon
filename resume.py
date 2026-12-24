@@ -216,9 +216,9 @@ class Journal:
             if e['changed']: s+=f" | changed: {cut(', '.join(e['changed']),10**9 if full else 60)}"
             if e['broken']: s+=' | it no longer fails when rerun' if e['kind']=='failed' else ' | its proof FAILED when rerun'
             if e['command']: s+=f" | rerun: {e['command']}" if full else f" | rerun: recheck {e['id']}"
-        elif full and e['kind']!='next' and e['proof']: s+=f" | proof: {flat(e['command']+' -> ' if e['command'] else '')}{flat(e['proof'])}"
+        elif full and e['kind']!='next' and e['proof']: s+=' | proof: '+flat((e['command']+' -> ' if e['command'] else '')+e['proof'])
         if e['source']=='user' and e['kind'] not in USER: s+=' (the user said so)'
-        elif where=='fact' and not e['proof']: s+=' (not proven)'
+        elif where=='fact' and not e['proof']: s+=' (no proof recorded)'
         if where=='fact' and full and not e['files']: s+=' (no files named, may be out of date)'
         if e['kind']=='next' and later: s+=f' (written before {plural(later,"later step")} finished: check it is still next)'
         return s

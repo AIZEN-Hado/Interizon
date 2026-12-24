@@ -1,0 +1,27 @@
+{
+ "next": 1049,
+ "invoices": [
+  {"number": 1041, "date": "2025-03-03", "customer": "Fjord Rental", "source": "manual", "lines": [
+   {"text": "Valve seat, turned", "qty": 3, "price": "14.35", "rate": 25},
+   {"text": "Brass pin", "qty": 7, "price": "1.17", "rate": 25},
+   {"text": "Bushing", "qty": 5, "price": "2.33", "rate": 25}]},
+  {"number": 1042, "date": "2025-03-04", "customer": "Ada Lind", "source": "webshop", "lines": [
+   {"text": "Door knob", "qty": 2, "price": "149.00", "rate": 25},
+   {"text": "Care booklet", "qty": 1, "price": "39.00", "rate": 15}]},
+  {"number": 1043, "date": "2025-03-07", "customer": "Fjord Rental", "source": "manual", "void": true, "lines": [
+   {"text": "Repair", "qty": 1, "price": "400.00", "rate": 25}]},
+  {"number": 1044, "date": "2025-03-11", "customer": "Town museum", "source": "manual", "lines": [
+   {"text": "Bell, recast", "qty": 1, "price": "2210.50", "rate": 25},
+   {"text": "Exhibition text", "qty": "1,5", "price": "310.10", "rate": 15}]},
+  {"number": 1045, "date": "2025-03-14", "customer": "B. Moe", "source": "webshop", "lines": [
+   {"text": "Hook", "qty": 5, "price": "17.90", "rate": 25}]},
+  {"number": 1046, "date": "2025-03-20", "customer": "Skipper Co", "source": "manual", "lines": [
+   {"text": "Washer", "qty": 1, "price": "0.50", "rate": 25},
+   {"text": "Washer, thin", "qty": 1, "price": "0.50", "rate": 25},
+   {"text": "Ring", "qty": 1, "price": "0.70", "rate": 25}]},
+  {"number": 1047, "date": "2025-03-21", "customer": "School kitchen", "source": "manual", "lines": [
+   {"text": "Tap handle", "qty": 2, "price": "1.25", "rate": 25}]},
+  {"number": 1048, "date": "2025-03-28", "customer": "Ada Lind", "source": "webshop", "lines": [
+   {"text": "Hinge", "qty": 3, "price": "33.33", "rate": 25}]}
+ ]
+}
