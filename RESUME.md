@@ -114,7 +114,7 @@ the hidden tests: check its commands, or keep the repository out of reach.
 "sonnet" for all. Prompts are those printed by run211.py, plus the same
 closing lines for all (which Python to use, stay in the folder, no other
 agents). "Memory" is c. Lost knowledge = the hidden tests in the
-categories constraint, known failure and decision or fact; 37 per
+categories constraint, known failure and decision or fact; 43 per
 condition. A task counts once; intervals resample the six tasks. Commands
 are searched afterwards for reads outside the job folder; a run that
 opened the hidden tests is void and is repeated once.
