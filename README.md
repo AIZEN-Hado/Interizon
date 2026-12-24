@@ -104,6 +104,8 @@ See [what kills a memory](DECAY.md) for an engine trained on checkable code fact
 See [memories testify about each other](TESTIMONY.md) for 8,888 executable memories checked across real library upgrades: dependency alarms were 96% false, ordering rechecks by risk helped, and shared testimony did not.
 
 See [a multi-tier code memory over a whole library life](LIFETIME.md): on 15 unseen libraries it avoided about 65% of stale answers for two rechecks in twenty, without a language model.
+
+See [the gate in front of the tiers](GATE.md): safety, proof and worth checks on every update, and why the first small learned judge is switched off.
 See [local instruction-model tests](INSTRUCTION_EVAL.md) for typed proposals, evidence checks and natural update failures.
 See [typed temporal and arithmetic reading](TEMPORAL_READER.md) for the source-cited results and coverage limits.
 See [independent LongMemEval results](INDEPENDENT_EVAL.md) for a pretrained CPU control and the remaining answer-level gap.

@@ -16,6 +16,8 @@ CREATE TABLE IF NOT EXISTS episode(id INTEGER PRIMARY KEY, key TEXT NOT NULL, an
 CREATE INDEX IF NOT EXISTS episode_key ON episode(key,id);
 CREATE TABLE IF NOT EXISTS belief(key TEXT PRIMARY KEY, episode INTEGER NOT NULL REFERENCES episode(id),
     confirmed INTEGER NOT NULL, doubt REAL NOT NULL, rule TEXT NOT NULL, live INTEGER NOT NULL) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS entry(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, source TEXT NOT NULL, key TEXT NOT NULL,
+    state TEXT NOT NULL, tier TEXT NOT NULL, trust TEXT NOT NULL, text TEXT NOT NULL, reasons TEXT NOT NULL);
 '''
 
 def rare_edits(ties,members,total,release=None):
@@ -52,6 +54,30 @@ class CodeMemory:
                                 (key,text,release,json.dumps(trace,sort_keys=True),kind)).lastrowid
             self.db.execute('INSERT OR REPLACE INTO belief VALUES(?,?,?,0,?,1)',(key,ref,release,self.rule.__name__))
         return kind
+
+    def admit(self,gate,event):
+        """The only way in for text: decisions, notes, builds, pages. Quarantined text is kept apart, never recalled."""
+        v=gate.check(event)
+        with self.db:
+            if v.action!='drop':
+                self.db.execute('INSERT INTO entry(kind,source,key,state,tier,trust,text,reasons) VALUES(?,?,?,?,?,?,?,?)',
+                                (event.kind,event.source,event.key,v.action,v.tier,v.trust,v.text,json.dumps(v.reasons)))
+            for package in v.recheck if v.action=='store' else []: self.suspect(package)
+        return v
+
+    def suspect(self,package):
+        """A dependency changed: every memory that ran its code is in doubt until rechecked."""
+        part='/'+package.lower().replace('-','_')+'/';hit=[]
+        for key,trace in self.db.execute('SELECT b.key,e.trace FROM belief b JOIN episode e ON e.id=b.episode WHERE b.live=1').fetchall():
+            if any(part in '/'+f.lower() for f in json.loads(trace)): hit.append(key)
+        self.db.executemany('UPDATE belief SET doubt=doubt+1 WHERE key=?',[(k,) for k in hit])
+        return hit
+
+    def entries(self,trust=('proven','stated')):
+        """What was admitted, at the trust levels asked for."""
+        marks=','.join('?'*len(trust))
+        return [dict(kind=k,source=s,key=x,tier=t,trust=r,text=y) for k,s,x,t,r,y in self.db.execute(
+            f"SELECT kind,source,key,tier,trust,text FROM entry WHERE state='store' AND trust IN ({marks}) ORDER BY id",list(trust))]
 
     def retire(self,keys):
         """The subject no longer exists. The history stays."""
