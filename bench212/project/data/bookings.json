@@ -1,0 +1,4 @@
+[{"number": "K7H2M", "departure": "2025-06-01T10:00", "status": "open",
+  "passengers": [{"kind": "adult", "price_ore": 48000}, {"kind": "child", "price_ore": 24000}]},
+ {"number": "P3R9T", "departure": "2025-06-02T08:30", "status": "weather",
+  "passengers": [{"kind": "adult", "price_ore": 48000}]}]

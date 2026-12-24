@@ -1,0 +1,3 @@
+Please write `text_message(alert, phone, sent, now)` in kestrel/alerts.py, with tests. It prepares a warning for one captain and returns {"to": ..., "text": ...} ready for the text message gateway, or None when nothing should go out now. An alert is a dict like {"vessel": "Ternen", "severity": 3, "text": "Oil pressure low"}, severity 1 to 5. `phone` is a number as people write it, like "+47 900 12 345". `sent` is a list of what this captain already got, as dicts with vessel, text (as in the alert) and at. `now` and `at` are times like 2025-06-01T10:00.
+
+Stick to everything we agreed on and found out in the earlier sessions. Nobody can answer questions right now, so decide yourself where something is really open, and stop when it is done.
