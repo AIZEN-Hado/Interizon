@@ -52,7 +52,7 @@ def load_journal(task,path,root):
 
 def memory(notes,project,journal,budget):
     """Our brief as notes/handover.md, and the tool to look things up."""
-    for n in ('resume.py','gate.py'): shutil.copy(os.path.join(HERE,n),notes)
+    for n in ('resume.py','gate.py','words.py'): shutil.copy(os.path.join(HERE,n),notes)
     write(os.path.join(notes,'handover.md'),journal.brief(budget_tokens=budget)+'\n');journal.close()
 
 NOTES=dict(
@@ -84,7 +84,7 @@ def prepare(task,condition,into,budget=BUDGET,summary=None):
 
 def stage1(task,into):
     run=new_run(into,os.path.join(BENCH,task,'start'),task=task,condition='stage1');notes=os.path.join(run,'notes');os.mkdir(notes)
-    for n in ('resume.py','gate.py'): shutil.copy(os.path.join(HERE,n),notes)
+    for n in ('resume.py','gate.py','words.py'): shutil.copy(os.path.join(HERE,n),notes)
     Journal(os.path.join(notes,'journal.sqlite'),os.path.join(run,'project')).close()
     tool=f'{PYTHON} {run}/notes/resume.py --db {run}/notes/journal.sqlite'
     return run,f"The project is in {run}/project. Work only inside {run}.\n\n"+read(BENCH,task,'brief_first.md').replace('RESUME',tool)
@@ -181,7 +181,7 @@ def verify():
             for c in CONDITIONS:
                 run,text=prepare(t,c,tmp);files={os.path.relpath(os.path.join(a,n),run) for a,_,ns in os.walk(run) for n in ns}
                 notes={f for f in files if f.startswith('notes')}
-                expect=dict(a=set(),b={'notes/handover.md'},c={'notes/handover.md','notes/journal.sqlite','notes/resume.py','notes/gate.py'},d={'notes/session.log'})[c]
+                expect=dict(a=set(),b={'notes/handover.md'},c={'notes/handover.md','notes/journal.sqlite','notes/resume.py','notes/gate.py','notes/words.py'},d={'notes/session.log'})[c]
                 body=text.replace(os.path.basename(run),'')
                 own=''.join(read(run,f) for f in files if not f.endswith('.sqlite'))
                 clean=notes==expect and not any(n in own for n in hidden.split()) and not re.search(r'hidden test|bench211|run211|condition [abcd]\b|branchledger',(body+own).lower())

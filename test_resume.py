@@ -291,4 +291,22 @@ class Shell(Case):
         self.assertEqual(self.cli('brief','--budget','5').returncode,1)
         self.assertEqual(len(self.cli('log').stdout.splitlines()),5)
 
+class Focus(unittest.TestCase):
+    def setUp(self):
+        self.t=tempfile.TemporaryDirectory();self.addCleanup(self.t.cleanup)
+        for n in ('refunds.py','crew.py'): open(os.path.join(self.t.name,n),'w').close()
+        self.j=Journal(os.path.join(self.t.name,'j.sqlite'),self.t.name);self.addCleanup(self.j.close)
+        self.j.record('constraint','No third-party packages')
+        for i in range(60): self.j.record('constraint',f'Crew list number {i} is printed on yellow paper of size {i}',files=['crew.py'])
+        self.old=self.j.record('decision','Late refunds give back 60 percent',files=['refunds.py'])['id']
+        self.j.record('decision','Late refunds give back 75 percent',files=['refunds.py'],replaces=self.old)
+    def test_shows_what_the_request_is_about(self):
+        out=self.j.focus('Write refund_amount in refunds.py',budget_tokens=300)
+        self.assertIn('75 percent',out);self.assertNotIn('60 percent',out);self.assertIn('No third-party',out);self.assertNotIn('yellow',out)
+        self.assertIn('60 user rules',out)
+    def test_never_over_budget(self):
+        for b in (120,150,200,400,900): self.assertLessEqual(tokens(self.j.focus('crew paper refunds.py',budget_tokens=b)),b)
+    def test_short_journal_is_shown_whole(self):
+        self.assertEqual(self.j.focus('anything',budget_tokens=10**6),self.j.brief(budget_tokens=10**6))
+
 if __name__=='__main__': unittest.main()

@@ -74,7 +74,7 @@ class ProjectMemory:
         return self.watch.keep(share)
     def wake(self,request,budget_tokens=6000,task='main'):
         """What a fresh agent should read first. Never longer than the budget."""
-        brief=self.journal.brief(task,max(200,int(budget_tokens*HANDOVER)))
+        brief=self.journal.focus(request,task,max(200,int(budget_tokens*HANDOVER)))
         parts=[brief,'','CODE THIS REQUEST MOST LIKELY NEEDS (a guess from words, past tasks and edit history; look further if it does not fit)']
         goal=' '.join(e['text'] for e in self.journal.live(task) if e['kind'] in ('goal','next') and e['source']!='outside')
         room=budget_tokens-tokens('\n'.join(parts))-10

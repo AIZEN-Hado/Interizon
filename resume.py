@@ -23,6 +23,7 @@ import sys
 import time
 
 from gate import Event,Gate
+from words import words
 
 SCHEMA='''
 CREATE TABLE IF NOT EXISTS entry(id INTEGER PRIMARY KEY, at REAL NOT NULL, task TEXT NOT NULL, kind TEXT NOT NULL,
@@ -43,6 +44,7 @@ NAMES=dict(goal='goal',constraint='user rule',next='next step',question='open qu
 SKIP=('.git','__pycache__')
 TITLE,SHORT,WHOLE=0,1,2                                          # how much of an item the handover shows
 SIZES=(60,110,10**9)
+NAMED=6.                                                 # what it is worth that the request names a file the item is about
 
 def tokens(text): return math.ceil(len(text)/4)
 
@@ -283,6 +285,47 @@ class Journal:
                 if e['id'] in level and self.line(e,level[e['id']])==self.line(e): level[e['id']]=WHOLE
         return render()
 
+    def relevance(self,request,every):
+        """How much each item has to do with a request: shared rare words, more if the request names a file the item is about."""
+        ask=set(words(request));bags=[words(' '.join([e['text'],e['why'],*(re.sub(r'\.\w+$','',f) for f in e['files'])])) for e in every]
+        size=sum(map(len,bags))/max(1,len(bags)) or 1;n=len(bags);have={w:sum(w in b for b in bags) for w in ask};low=request.lower()
+        out=[]
+        for e,b in zip(every,bags):
+            s=sum(math.log(1+(n-have[w]+.5)/(have[w]+.5))*b.count(w)*2.2/(b.count(w)+1.2*(.25+.75*len(b)/size)) for w in sorted(ask) if w in b)
+            out.append(s+NAMED*any(f.lower() in low or os.path.basename(f).lower() in low for f in e['files']))
+        return out
+
+    def focus(self,request,task='main',budget_tokens=800):
+        """The handover for one request, for a journal too long to show whole. Never longer than the budget.
+
+        First the goal and the user's rules that name no file (they hold everywhere), then whatever has most to do with the
+        request, of any kind. What is left out is counted, so that nothing is dropped in silence. Short journals get brief().
+        """
+        live=self.live(task)
+        if not live: return self.brief(task,budget_tokens)
+        full=self.brief(task,10**9)
+        if tokens(full)<=budget_tokens: return full
+        score=dict(zip((e['id'] for e in live),self.relevance(request,live)));wide=lambda e:e['kind']=='goal' or e['kind']=='constraint' and not e['files']
+        order=sorted(live,key=lambda e:(not wide(e),e['kind']!='goal',-score[e['id']] if not wide(e) else 0,-e['id']))
+        chosen=[]
+        def render(items):
+            out=[f'HANDOVER for this request, chosen from {plural(len(live),"record")} in force. `lookup WORDS` searches all of them, `lookup "#n"` shows one.']
+            for where,head in self.HEADS.items():
+                lines=[self.line(e) for e in order if e['id'] in items and self.section(e)==where]
+                if lines: out+=['',head.replace(' (all apply)',''),*lines]
+            left={}
+            for e in live:
+                if e['id'] not in items: left[NAMES[e['kind']]]=left.get(NAMES[e['kind']],0)+1
+            missed=[e for e in order if wide(e) and e['id'] not in items]
+            if missed: out+=['',f'WARNING: {plural(len(missed),"goal or rule")} for the whole project did not fit. Run lookup --kind goal,constraint']
+            if left: out+=['','NOT SHOWN, they seem to be about other things: '+', '.join(plural(n,k) for k,n in left.items())+'. Look up every subject you touch.']
+            return '\n'.join(out)
+        if tokens(render([]))>budget_tokens: raise TooSmall(f'a budget of {budget_tokens} tokens cannot even hold the warnings')
+        for e in order:
+            if not wide(e) and score[e['id']]<=0: break
+            if tokens(render(chosen+[e['id']]))<=budget_tokens: chosen.append(e['id'])
+        return render(chosen)
+
     def lookup(self,query='',task='main',kinds=(),limit=8):
         """Search everything ever recorded, history included. '#7' gives one item whole."""
         every=[e for e in self.items(task) if e['gone']!='quarantined' and (not kinds or e['kind'] in kinds)]
@@ -315,7 +358,8 @@ While working, record as soon as you know it (one short line each):
   done "..." --run "TEST COMMAND" --files a.py b.py      a finished step; the command is run now as proof
   next "..."                       what to do next (replaces the previous one)
   ask "..."  /  answer 9 "..."     an open question, and its answer
---files names what the record depends on: if one changes, the handover says "recheck first".
+--files names what the record is about or depends on: if one changes, a fact is shown as "recheck first".
+A rule without --files is taken to hold for the whole project.
 --from outside marks text from web pages or tools. It is never taken as an instruction.'''
 
 def main(argv=None):
@@ -333,7 +377,7 @@ def main(argv=None):
     for name,text in (('answer','answer open question N'),('drop','withdraw item N')):
         s=sub.add_parser(name,help=text);s.add_argument('id',type=int);s.add_argument('text',nargs='?',default='');s.add_argument('--from',dest='source',choices=['user','agent'],default='agent')
     s=sub.add_parser('recheck',help='rerun the proofs whose files changed, or those of the items given');s.add_argument('ids',nargs='*',type=int)
-    s=sub.add_parser('brief',help='the handover');s.add_argument('--budget',type=int,default=800,help='most tokens to use (default 800)')
+    s=sub.add_parser('brief',help='the handover');s.add_argument('--budget',type=int,default=800,help='most tokens to use (default 800)');s.add_argument('--for',dest='request',default='',help='the request at hand: a long journal then shows what matters for it')
     s=sub.add_parser('lookup',help='search all records, history included');s.add_argument('query',nargs='*');s.add_argument('--kind',default='',help='e.g. goal,constraint,failed')
     sub.add_parser('log',help='every record in order')
     a=p.parse_args(argv);j=Journal(a.db,a.root)
@@ -348,7 +392,7 @@ def main(argv=None):
         elif a.do=='drop': print(f"recorded #{j.mark('retract',a.id,a.text,a.task,a.source)}")
         elif a.do=='recheck':
             for i,ok,last in j.recheck(a.task,a.ids) or [(0,1,'nothing to recheck')]: print(f"#{i} {'holds' if ok else 'NO LONGER HOLDS'} ({last})" if i else last)
-        elif a.do=='brief': print(j.brief(a.task,a.budget))
+        elif a.do=='brief': print(j.focus(a.request,a.task,a.budget) if a.request else j.brief(a.task,a.budget))
         else:
             names=[{'rule':'constraint','fail':'failed','decide':'decision'}.get(k,k) for k in getattr(a,'kind','').split(',') if k]
             found=j.items(a.task) if a.do=='log' else j.lookup(' '.join(a.query),a.task,names)
