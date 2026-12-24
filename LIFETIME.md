@@ -59,3 +59,11 @@ libraries.
    is not needed.
 5. At 2 of 20 rare edits avoid at least half of all mistakes.
 If 2 fails, plain dependency tracking is as good inside a real memory.
+
+### Amendment before any outcome was opened
+The harvest log, which shows only versions that would not install or
+import and the number of memories, made clear that about half of the
+twenty libraries could not be followed on this setup. Ten more were
+added, by name only: zarr pydicom obspy unyt biotite sktime passlib
+mapclassify category-encoders textblob. Same rules, same predictions,
+another 60 minutes. No simulation had been run on any of the thirty.
