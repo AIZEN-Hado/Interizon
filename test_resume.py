@@ -199,6 +199,15 @@ class Budget(Case):
         self.j.record('failed','zipped it',why='too slow');self.j.record('next','write it')
         text=self.j.brief(budget_tokens=200);self.assertIn('zipped it',text);self.assertIn('write it',text)
 
+    def test_many_of_one_kind_do_not_hide_the_others(self):
+        for i in range(3):
+            for kind in ('failed','fact','done'): self.j.record(kind,f'{kind} number{i}')
+        for i in range(200): self.j.record('decision',f'choice{i} '+'filler '*20,why='reason '*20)
+        text=self.j.brief(budget_tokens=500)
+        for i in range(3):
+            for kind in ('failed','fact','done'): self.assertIn(f'{kind} number{i}',text)
+        self.assertIn('choice199',text)
+
 class Crash(Case):
     OPS=[('record','goal','build it'),('record','constraint','never print names'),('record','decision','use json'),
          ('record','failed','csv','quotes'),('replace','decision','use sqlite',3),('record','question','port?'),('mark','answer',6,'80'),

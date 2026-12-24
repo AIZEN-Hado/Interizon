@@ -16,8 +16,8 @@
 
           06:12 Ida Holm
             Broken hinge
-              Hello, the hinge you sent me last
-              week is broken.
+              Hello, the hinge you sent me last week
+              is broken.
 
           09:40 Per Dahl
             Opening hours
